@@ -1,0 +1,14 @@
+{
+  "name": "01-short",
+  "created": "2026-11-28T12:46:43",
+  "language": "ta",
+  "format": "short",
+  "sources": [
+    "input/01-Short.mp4"
+  ],
+  "broll": [
+    "input/broll/WhatsApp Image 2026-11-28 at 12.24.55.jpeg",
+    "input/broll/WhatsApp Image 2026-11-28 at 12.24.56.jpeg",
+    "input/broll/WhatsApp Image 2026-11-28 at 12.24.57.jpeg"
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "items": [
+    {
+      "file": "whoosh_fast_1490.mp3",
+      "kind": "whoosh",
+      "title": "Fast whoosh transition",
+      "hit_offset": 0.708,
+      "gain_db": 0.0,
+      "source": "https://assets.mixkit.co/active_storage/sfx/1490/1490-preview.mp3",
+      "license": {
+        "name": "Mixkit Sound Effects Free License",
+        "url": "https://mixkit.co/license/#sfxFree"
+      },
+      "downloaded": "2026-11-28"
+    },
+    {
+      "file": "whoosh_cinematic_1492.mp3",
+      "kind": "whoosh",
+      "title": "Cinematic whoosh fast transition",
+      "hit_offset": 1.103,
+      "gain_db": 0.0,
+      "source": "https://assets.mixkit.co/active_storage/sfx/1492/1492-preview.mp3",
+      "license": {
+        "name": "Mixkit Sound Effects Free License",
+        "url": "https://mixkit.co/license/#sfxFree"
+      },
+      "downloaded": "2026-11-28"
+    },
+    {
+      "file": "pop_long_2358.mp3",
+      "kind": "pop",
+      "title": "Long pop",
+      "hit_offset": 0.058,
+      "gain_db": 0.0,
+      "source": "https://assets.mixkit.co/active_storage/sfx/2358/2358-preview.mp3",
+      "license": {
+        "name": "Mixkit Sound Effects Free License",
+        "url": "https://mixkit.co/license/#sfxFree"
+      },
+      "downloaded": "2026-11-28"
+    },
+    {
+      "file": "pop_message_2354.mp3",
+      "kind": "pop",
+      "title": "Message pop alert",
+      "hit_offset": 0.07,
+      "gain_db": 0.0,
+      "source": "https://assets.mixkit.co/active_storage/sfx/2354/2354-preview.mp3",
+      "license": {
+        "name": "Mixkit Sound Effects Free License",
+        "url": "https://mixkit.co/license/#sfxFree"
+      },
+      "downloaded": "2026-11-28"
+    },
+    {
+      "file": "click_interface_2568.mp3",
+      "kind": "click",
+      "title": "Cool interface click tone",
+      "hit_offset": 0.035,
+      "gain_db": 0.0,
+      "source": "https://assets.mixkit.co/active_storage/sfx/2568/2568-preview.mp3",
+      "license": {
+        "name": "Mixkit Sound Effects Free License",
+        "url": "https://mixkit.co/license/#sfxFree"
+      },
+      "downloaded": "2026-11-28"
+    },
+    {
+      "file": "click_select_1109.mp3",
+      "kind": "click",
+      "title": "Select click",
+      "hit_offset": 0.046,
+      "gain_db": 0.0,
+      "source": "https://assets.mixkit.co/active_storage/sfx/1109/1109-preview.mp3",
+      "license": {
+        "name": "Mixkit Sound Effects Free License",
+        "url": "https://mixkit.co/license/#sfxFree"
+      },
+      "downloaded": "2026-11-28"
+    },
+    {
+      "file": "ding_correct_2870.mp3",
+      "kind": "ding",
+      "title": "Correct answer tone",
+      "hit_offset": 0.046,
+      "gain_db": 0.0,
+      "source": "https://assets.mixkit.co/active_storage/sfx/2870/2870-preview.mp3",
+      "license": {
+        "name": "Mixkit Sound Effects Free License",
+        "url": "https://mixkit.co/license/#sfxFree"
+      },
+      "downloaded": "2026-11-28"
+    },
+    {
+      "file": "ding_positive_951.mp3",
+      "kind": "ding",
+      "title": "Positive notification",
+      "hit_offset": 0.209,
+      "gain_db": 0.0,
+      "source": "https://assets.mixkit.co/active_storage/sfx/951/951-preview.mp3",
+      "license": {
+        "name": "Mixkit Sound Effects Free License",
+        "url": "https://mixkit.co/license/#sfxFree"
+      },
+      "downloaded": "2026-11-28"
+    },
+    {
+      "file": "impact_blow_2655.mp3",
+      "kind": "impact",
+      "title": "Fast impact blow",
+      "hit_offset": 0.186,
+      "gain_db": 0.0,
+      "source": "https://assets.mixkit.co/active_storage/sfx/2655/2655-preview.mp3",
+      "license": {
+        "name": "Mixkit Sound Effects Free License",
+        "url": "https://mixkit.co/license/#sfxFree"
+      },
+      "downloaded": "2026-11-28"
+    },
+    {
+      "file": "impact_zoom_772.mp3",
+      "kind": "impact",
+      "title": "Quick zoom impact",
+      "hit_offset": 0.488,
+      "gain_db": 0.0,
+      "source": "https://assets.mixkit.co/active_storage/sfx/772/772-preview.mp3",
+      "license": {
+        "name": "Mixkit Sound Effects Free License",
+        "url": "https://mixkit.co/license/#sfxFree"
+      },
+      "downloaded": "2026-11-28"
+    },
+    {
+      "file": "riser_trailer_790.mp3",
+      "kind": "swoosh_up",
+      "title": "Cinematic trailer riser",
+      "hit_offset": 2.508,
+      "gain_db": 0.0,
+      "source": "https://assets.mixkit.co/active_storage/sfx/790/790-preview.mp3",
+      "license": {
+        "name": "Mixkit Sound Effects Free License",
+        "url": "https://mixkit.co/license/#sfxFree"
+      },
+      "downloaded": "2026-11-28"
+    },
+    {
+      "file": "sweep_futuristic_169.mp3",
+      "kind": "swoosh_up",
+      "title": "Futuristic sweep pass by",
+      "hit_offset": 0.778,
+      "gain_db": 0.0,
+      "source": "https://assets.mixkit.co/active_storage/sfx/169/169-preview.mp3",
+      "license": {
+        "name": "Mixkit Sound Effects Free License",
+        "url": "https://mixkit.co/license/#sfxFree"
+      },
+      "downloaded": "2026-11-28"
+    }
+  ]
+}

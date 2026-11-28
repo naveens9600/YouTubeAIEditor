@@ -1,0 +1,13 @@
+[
+  { "find": "GEO Cloud Game", "replace": "JioGames Cloud", "note": "brand name per screenshots" },
+  { "find": "கூடுதிருக்கான்", "replace": "குடுத்திருக்கேன்" },
+  { "find": "மணிக்கும்க", "replace": "பண்ணுங்க" },
+  { "find": "open மணி", "replace": "open பண்ணி" },
+  { "find": "ஆடமேடிகாவே", "replace": "ஆட்டோமேட்டிக்கா" },
+  { "find": "சீகிரம்", "replace": "சீக்கிரம்" },
+  { "find": "பண்ணீங்கலா", "replace": "பண்ணீங்கனா", "note": "please confirm" },
+  { "find": "பண்ணிட்டீங்களா", "replace": "பண்ணிட்டீங்கனா", "note": "please confirm" },
+  { "find": "auto pay வை", "replace": "AutoPay-ஐ" },
+  { "find": "auto pay", "replace": "AutoPay" },
+  { "find": "AutoPay செட்", "replace": "AutoPay set" }
+]

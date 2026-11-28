@@ -1,0 +1,114 @@
+{
+  "id": "tamil-tech-mix",
+  "version": 1,
+  "description": "Default Shorts style: Ref 1 (split-screen proof shots, highlight boxes, punch-ins) + Ref 2 (motion-graphic hooks, face bubble, glowing keyword titles). Measured from rC1SDjhHw-g and uM3jnQTgfKc; profiles in styles/refs/.",
+  "derived_from": ["styles/refs/rC1SDjhHw-g.json", "styles/refs/uM3jnQTgfKc.json"],
+
+  "canvas": { "width": 1080, "height": 1920, "fps": 30 },
+
+  "safe_zones": {
+    "note": "Fractions of frame. Keep text/graphics out of YouTube Shorts UI areas.",
+    "top": 0.08, "bottom": 0.20, "right": 0.13, "left": 0.04
+  },
+
+  "pacing": {
+    "measured": { "ref1_cuts_per_min": 19.6, "ref2_cuts_per_min": 21.1, "ref1_avg_shot_s": 2.96, "ref2_avg_shot_s": 2.64 },
+    "visual_change_every_s": [1.8, 3.2],
+    "max_static_s": 4.0,
+    "min_shot_s": 0.5,
+    "trim_gaps_longer_than_s": 0.18,
+    "keep_breath_s": 0.06
+  },
+
+  "hook": {
+    "duration_s": [1.2, 2.0],
+    "recipe": "Open on a motion-graphic title or the strongest proof shot with the face in a circular bubble; first spoken line as a big two-line keyword title. No logo-only intro.",
+    "title_style": "keyword_title"
+  },
+
+  "layouts": {
+    "talking_head_full": { "share": 0.35, "punch_in": true, "note": "Alternate framing on every jump cut: 100% / 112% / 120%, face kept on upper-third line." },
+    "split_proof": { "share": 0.25, "note": "Proof image/screen on top 55%, face cropped into bottom 45%, 8px accent divider (yellow #FFD400) between them (Ref 1)." },
+    "fullscreen_proof": { "share": 0.20, "note": "Screenshot/screen-record full frame, slow push-in 1.00->1.06, red highlight box draws around the key element (price, code, button)." },
+    "proof_with_bubble": { "share": 0.15, "note": "Proof full frame on white/blurred backdrop, face in circular bubble (white 6px ring, soft shadow) bottom-left above safe zone (Ref 2)." },
+    "graphic_card": { "share": 0.05, "note": "White canvas with logo/icon pop-ins and big keyword title; used for hook and summary beats." }
+  },
+
+  "captions": {
+    "mode": "phrase",
+    "language": "ta",
+    "note": "User chose full Tamil-script subtitles. Neither reference uses full subtitles (both use keyword captions), so we combine: compact phrase captions + separate big keyword titles on emphasis words.",
+    "words_per_caption": [2, 4],
+    "max_chars_per_line": 18,
+    "lines": 1,
+    "font": { "family": "Noto Sans Tamil", "weight": 800, "size_px": 76, "latin_family": "Poppins" },
+    "fill": "#FFFFFF",
+    "stroke": { "color": "#000000", "width_px": 10 },
+    "shadow": "0 6px 18px rgba(0,0,0,0.55)",
+    "active_word_color": "#FFD400",
+    "position": { "anchor": "center", "y": 0.66, "avoid_face": true, "fallback_y": 0.30 },
+    "animation": { "in": "pop", "in_ms": 120, "scale_from": 0.85 }
+  },
+
+  "keyword_title": {
+    "note": "Ref 2 style: white bold line + yellow subline, glow; Ref 1 style: coloured italic brand words.",
+    "font": { "family": "Poppins", "weight": 900, "size_px": 110 },
+    "primary": "#FFFFFF",
+    "secondary": "#FFD400",
+    "glow": { "color": "rgba(255,212,0,0.65)", "blur_px": 24 },
+    "position_y": 0.16,
+    "animation": { "in": "blur_pop", "in_ms": 220, "out": "fade", "out_ms": 150 },
+    "max_per_10s": 2
+  },
+
+  "highlight_box": { "color": "#E11D2E", "width_px": 8, "radius_px": 14, "draw_ms": 300 },
+
+  "palette": {
+    "accent_yellow": "#FFD400",
+    "accent_green": "#22C55E",
+    "accent_red": "#E11D2E",
+    "accent_cyan": "#22D3EE",
+    "canvas_white": "#FAF9FA",
+    "ink": "#0B0B0F",
+    "measured_ref1": ["#b3aea3", "#444a5d", "#867b77", "#f8f5f9", "#1e1a1f"],
+    "measured_ref2": ["#faf9fa", "#070505", "#d8a5be", "#494a48", "#bf6657"]
+  },
+
+  "transitions": {
+    "default": "hard_cut",
+    "on_layout_change": ["whip_blur", "slide_up", "zoom_through"],
+    "duration_ms": [180, 280],
+    "note": "Both refs mostly hard-cut; motion is carried by graphics and punch-ins, not by long transitions."
+  },
+
+  "motion": {
+    "punch_in_scale": [1.08, 1.2],
+    "ken_burns_scale": [1.0, 1.06],
+    "shake_on_emphasis": false,
+    "bw_drama_beats": "optional, max 1 per video"
+  },
+
+  "audio": {
+    "measured": { "ref1_lufs": -16.8, "ref2_lufs": -18.4, "ref2_true_peak": 0.0 },
+    "target_lufs": -14.0,
+    "true_peak_dbtp": -1.5,
+    "voice_chain": ["highpass 80Hz", "light denoise (only if SNR < 30 dB)", "presence +2dB @ 3.5kHz", "compressor 3:1", "loudnorm"],
+    "music": { "bed_db_under_voice": -9, "duck_db": -8, "note_level": "bed is the un-ducked level; sidechain ducking adds ~9 dB under speech, giving ~18 LU below voice while talking (measured on 01-short)", "attack_ms": 40, "release_ms": 350, "mood": "upbeat tech / lo-fi, 110-125 BPM (refs measured 123 and 117.5 BPM)" },
+    "sfx": {
+      "whoosh": "layout changes and transitions",
+      "pop": "keyword title in, highlight box",
+      "click": "on-screen tap/button moments",
+      "ding": "price / FREE / success beats",
+      "level_db": -10,
+      "min_gap_s": 1.2
+    }
+  },
+
+  "cta": { "duration_s": [1.0, 2.0], "note": "End on face with subscribe/comment prompt; no long end card." },
+
+  "do_not": [
+    "Reuse any footage, music, memes or movie clips from reference videos.",
+    "Place text in the bottom 20% or right 13% (Shorts UI).",
+    "Cover the speaker's face with captions."
+  ]
+}

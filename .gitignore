@@ -1,0 +1,32 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+
+# Node / Remotion
+remotion/node_modules/
+remotion/out/
+remotion/.remotion/
+
+# Media and generated work (large / regenerable)
+projects/*/work/
+projects/*/output/
+projects/*/input/
+New folder/
+models/
+cache/
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.m4a
+
+# Keep curated assets (music/sfx tracked via manifest only)
+assets/music/*
+assets/sfx/*
+!assets/music/manifest.json
+!assets/sfx/manifest.json
+
+# Secrets
+.env

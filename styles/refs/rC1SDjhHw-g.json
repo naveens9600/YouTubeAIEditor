@@ -1,0 +1,423 @@
+{
+  "source": {
+    "id": "rC1SDjhHw-g",
+    "title": "BUDGET விலையில் BLDC FAN.. Katomberg செய்த காரியம்🤣",
+    "channel": "Engineering Facts",
+    "duration": 86,
+    "upload_date": "20260917",
+    "view_count": 2007621,
+    "like_count": 56531,
+    "webpage_url": "https://www.youtube.com/watch?v=rC1SDjhHw-g"
+  },
+  "media": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 29.97,
+    "duration": 85.751293
+  },
+  "pacing": {
+    "shots": 29,
+    "cuts_per_min": 19.6,
+    "avg_shot_s": 2.96,
+    "median_shot_s": 2.37,
+    "min_shot_s": 0.5,
+    "max_shot_s": 7.43
+  },
+  "layout_time_share": {
+    "broll_or_graphic": 0.438,
+    "talking_head_full": 0.405,
+    "split_face_bottom": 0.064,
+    "face_small_or_bubble": 0.06,
+    "split_face_top": 0.033
+  },
+  "text_density_by_band": [
+    0.765,
+    0.471,
+    0.118,
+    0.412,
+    0.824,
+    0.706,
+    0.765,
+    0.529,
+    1.0,
+    0.353,
+    0.294,
+    0.294
+  ],
+  "palette": [
+    "#b3aea3",
+    "#444a5d",
+    "#867b77",
+    "#f8f5f9",
+    "#1e1a1f"
+  ],
+  "audio": {
+    "loudness": {
+      "integrated_lufs": -16.79,
+      "true_peak_dbtp": -2.93,
+      "lra_lu": 1.9,
+      "threshold_lufs": -26.79
+    },
+    "speech_level_dbfs": -18.0,
+    "noise_floor_dbfs": -29.5,
+    "tempo_bpm": 123.0,
+    "strong_hits": [
+      0.09,
+      0.16,
+      1.25,
+      1.95,
+      3.37,
+      5.06,
+      6.52,
+      8.27,
+      8.87,
+      10.33,
+      10.66,
+      11.66,
+      20.78,
+      21.69,
+      24.5,
+      25.84,
+      26.42,
+      28.75,
+      29.19,
+      29.95,
+      31.0,
+      31.76,
+      32.04,
+      32.6,
+      33.11,
+      33.48,
+      33.85,
+      39.94,
+      40.05,
+      40.22,
+      42.96,
+      43.72,
+      43.84,
+      44.03,
+      45.65,
+      46.7,
+      50.18,
+      51.25,
+      52.76,
+      52.92,
+      53.1,
+      55.31,
+      56.52,
+      56.75,
+      57.19,
+      57.45,
+      60.19,
+      63.07,
+      63.74,
+      64.76,
+      67.48,
+      67.9,
+      68.31,
+      68.73,
+      69.08,
+      69.59,
+      71.56,
+      72.19,
+      73.12,
+      76.88,
+      77.53,
+      79.48,
+      80.67,
+      80.92,
+      82.11
+    ],
+    "strong_hits_per_min": 45.5
+  },
+  "shots_detail": [
+    {
+      "start": 0.0,
+      "end": 0.5,
+      "dur": 0.5,
+      "face": {
+        "cx": 0.559,
+        "cy": 0.54,
+        "h": 0.267
+      },
+      "layout_guess": "talking_head_full",
+      "brightness": 0.496
+    },
+    {
+      "start": 0.5,
+      "end": 2.3,
+      "dur": 1.8,
+      "face": {
+        "cx": 0.331,
+        "cy": 0.64,
+        "h": 0.121
+      },
+      "layout_guess": "split_face_bottom",
+      "brightness": 0.625
+    },
+    {
+      "start": 2.3,
+      "end": 4.5,
+      "dur": 2.2,
+      "layout_guess": "broll_or_graphic",
+      "brightness": 0.912
+    },
+    {
+      "start": 4.5,
+      "end": 8.17,
+      "dur": 3.67,
+      "face": {
+        "cx": 0.659,
+        "cy": 0.608,
+        "h": 0.225
+      },
+      "layout_guess": "split_face_bottom",
+      "brightness": 0.526
+    },
+    {
+      "start": 8.17,
+      "end": 11.53,
+      "dur": 3.37,
+      "layout_guess": "broll_or_graphic",
+      "brightness": 0.533
+    },
+    {
+      "start": 11.53,
+      "end": 14.1,
+      "dur": 2.57,
+      "layout_guess": "broll_or_graphic",
+      "brightness": 0.366
+    },
+    {
+      "start": 14.1,
+      "end": 15.07,
+      "dur": 0.97,
+      "face": {
+        "cx": 0.579,
+        "cy": 0.529,
+        "h": 0.266
+      },
+      "layout_guess": "talking_head_full",
+      "brightness": 0.509
+    },
+    {
+      "start": 15.07,
+      "end": 16.77,
+      "dur": 1.7,
+      "face": {
+        "cx": 0.484,
+        "cy": 0.369,
+        "h": 0.136
+      },
+      "layout_guess": "talking_head_full",
+      "brightness": 0.381
+    },
+    {
+      "start": 16.77,
+      "end": 24.0,
+      "dur": 7.23,
+      "layout_guess": "broll_or_graphic",
+      "brightness": 0.925
+    },
+    {
+      "start": 24.0,
+      "end": 30.7,
+      "dur": 6.7,
+      "face": {
+        "cx": 0.591,
+        "cy": 0.494,
+        "h": 0.265
+      },
+      "layout_guess": "talking_head_full",
+      "brightness": 0.596
+    },
+    {
+      "start": 30.7,
+      "end": 33.73,
+      "dur": 3.03,
+      "layout_guess": "broll_or_graphic",
+      "brightness": 0.633
+    },
+    {
+      "start": 33.73,
+      "end": 38.87,
+      "dur": 5.13,
+      "face": {
+        "cx": 0.625,
+        "cy": 0.509,
+        "h": 0.257
+      },
+      "layout_guess": "talking_head_full",
+      "brightness": 0.5
+    },
+    {
+      "start": 38.87,
+      "end": 43.53,
+      "dur": 4.67,
+      "layout_guess": "broll_or_graphic",
+      "brightness": 0.678
+    },
+    {
+      "start": 43.53,
+      "end": 46.53,
+      "dur": 3.0,
+      "layout_guess": "broll_or_graphic",
+      "brightness": 0.582
+    },
+    {
+      "start": 46.53,
+      "end": 49.57,
+      "dur": 3.03,
+      "face": {
+        "cx": 0.606,
+        "cy": 0.483,
+        "h": 0.242
+      },
+      "layout_guess": "talking_head_full",
+      "brightness": 0.504
+    },
+    {
+      "start": 49.57,
+      "end": 53.83,
+      "dur": 4.27,
+      "layout_guess": "broll_or_graphic",
+      "brightness": 0.638
+    },
+    {
+      "start": 53.83,
+      "end": 56.4,
+      "dur": 2.57,
+      "layout_guess": "broll_or_graphic",
+      "brightness": 0.46
+    },
+    {
+      "start": 56.4,
+      "end": 58.47,
+      "dur": 2.07,
+      "face": {
+        "cx": 0.544,
+        "cy": 0.477,
+        "h": 0.275
+      },
+      "layout_guess": "talking_head_full",
+      "brightness": 0.491
+    },
+    {
+      "start": 58.47,
+      "end": 60.07,
+      "dur": 1.6,
+      "face": {
+        "cx": 0.824,
+        "cy": 0.123,
+        "h": 0.11
+      },
+      "layout_guess": "split_face_top",
+      "brightness": 0.392
+    },
+    {
+      "start": 60.07,
+      "end": 61.3,
+      "dur": 1.23,
+      "face": {
+        "cx": 0.823,
+        "cy": 0.122,
+        "h": 0.124
+      },
+      "layout_guess": "split_face_top",
+      "brightness": 0.502
+    },
+    {
+      "start": 61.3,
+      "end": 63.37,
+      "dur": 2.07,
+      "layout_guess": "broll_or_graphic",
+      "brightness": 0.395
+    },
+    {
+      "start": 63.37,
+      "end": 64.17,
+      "dur": 0.8,
+      "face": {
+        "cx": 0.331,
+        "cy": 0.429,
+        "h": 0.184
+      },
+      "layout_guess": "talking_head_full",
+      "brightness": 0.407
+    },
+    {
+      "start": 64.17,
+      "end": 64.97,
+      "dur": 0.8,
+      "face": {
+        "cx": 0.576,
+        "cy": 0.368,
+        "h": 0.06
+      },
+      "layout_guess": "face_small_or_bubble",
+      "brightness": 0.404
+    },
+    {
+      "start": 64.97,
+      "end": 67.33,
+      "dur": 2.37,
+      "face": {
+        "cx": 0.844,
+        "cy": 0.516,
+        "h": 0.069
+      },
+      "layout_guess": "face_small_or_bubble",
+      "brightness": 0.477
+    },
+    {
+      "start": 67.33,
+      "end": 69.33,
+      "dur": 2.0,
+      "face": {
+        "cx": 0.549,
+        "cy": 0.798,
+        "h": 0.051
+      },
+      "layout_guess": "face_small_or_bubble",
+      "brightness": 0.884
+    },
+    {
+      "start": 69.33,
+      "end": 76.77,
+      "dur": 7.43,
+      "face": {
+        "cx": 0.592,
+        "cy": 0.493,
+        "h": 0.276
+      },
+      "layout_guess": "talking_head_full",
+      "brightness": 0.544
+    },
+    {
+      "start": 76.77,
+      "end": 77.83,
+      "dur": 1.07,
+      "layout_guess": "broll_or_graphic",
+      "brightness": 0.48
+    },
+    {
+      "start": 77.83,
+      "end": 79.33,
+      "dur": 1.5,
+      "layout_guess": "broll_or_graphic",
+      "brightness": 0.527
+    },
+    {
+      "start": 79.33,
+      "end": 85.7,
+      "dur": 6.37,
+      "face": {
+        "cx": 0.599,
+        "cy": 0.528,
+        "h": 0.264
+      },
+      "layout_guess": "talking_head_full",
+      "brightness": 0.493
+    }
+  ]
+}

@@ -1,0 +1,1629 @@
+{
+  "version": 1,
+  "project": "01-short",
+  "style": "tamil-tech-mix",
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "source": {
+    "path": "input/01-Short.mp4",
+    "duration": 30.677333,
+    "fps": 60.0,
+    "width": 1080,
+    "height": 1920,
+    "face": {
+      "cx": 0.4935,
+      "cy": 0.1974,
+      "h": 0.1812,
+      "w": 0.3222
+    }
+  },
+  "duration": 27.54,
+  "segments": [
+    {
+      "src_start": 0.34,
+      "src_end": 0.46,
+      "out_start": 0.0,
+      "out_end": 0.12
+    },
+    {
+      "src_start": 0.79,
+      "src_end": 4.11,
+      "out_start": 0.12,
+      "out_end": 3.44
+    },
+    {
+      "src_start": 4.39,
+      "src_end": 7.11,
+      "out_start": 3.44,
+      "out_end": 6.16
+    },
+    {
+      "src_start": 7.19,
+      "src_end": 9.36,
+      "out_start": 6.16,
+      "out_end": 8.33
+    },
+    {
+      "src_start": 9.49,
+      "src_end": 10.56,
+      "out_start": 8.33,
+      "out_end": 9.4
+    },
+    {
+      "src_start": 10.64,
+      "src_end": 13.86,
+      "out_start": 9.4,
+      "out_end": 12.62
+    },
+    {
+      "src_start": 14.04,
+      "src_end": 15.06,
+      "out_start": 12.62,
+      "out_end": 13.64
+    },
+    {
+      "src_start": 15.24,
+      "src_end": 15.91,
+      "out_start": 13.64,
+      "out_end": 14.31
+    },
+    {
+      "src_start": 16.14,
+      "src_end": 18.36,
+      "out_start": 14.31,
+      "out_end": 16.53
+    },
+    {
+      "src_start": 18.44,
+      "src_end": 22.86,
+      "out_start": 16.53,
+      "out_end": 20.95
+    },
+    {
+      "src_start": 23.04,
+      "src_end": 29.11,
+      "out_start": 20.95,
+      "out_end": 27.02
+    },
+    {
+      "src_start": 29.29,
+      "src_end": 29.81,
+      "out_start": 27.02,
+      "out_end": 27.54
+    }
+  ],
+  "captions": [
+    {
+      "start": 0.12,
+      "end": 1.35,
+      "words": [
+        {
+          "start": 0.12,
+          "end": 0.3,
+          "text": "JioGames",
+          "emphasis": true
+        },
+        {
+          "start": 0.3,
+          "end": 0.81,
+          "text": "Cloud",
+          "emphasis": false
+        },
+        {
+          "start": 0.81,
+          "end": 1.13,
+          "text": "1",
+          "emphasis": false
+        },
+        {
+          "start": 1.13,
+          "end": 1.35,
+          "text": "month",
+          "emphasis": false
+        }
+      ],
+      "y": 0.7,
+      "x": 0.645,
+      "w": 0.45
+    },
+    {
+      "start": 1.35,
+      "end": 1.95,
+      "words": [
+        {
+          "start": 1.35,
+          "end": 1.61,
+          "text": "subscription",
+          "emphasis": false
+        },
+        {
+          "start": 1.61,
+          "end": 1.95,
+          "text": "எப்படி",
+          "emphasis": false
+        }
+      ],
+      "y": 0.7,
+      "x": 0.645,
+      "w": 0.45
+    },
+    {
+      "start": 1.95,
+      "end": 2.63,
+      "words": [
+        {
+          "start": 1.95,
+          "end": 2.13,
+          "text": "free",
+          "emphasis": true
+        },
+        {
+          "start": 2.13,
+          "end": 2.29,
+          "text": "ஆ",
+          "emphasis": false
+        },
+        {
+          "start": 2.29,
+          "end": 2.53,
+          "text": "வருறது",
+          "emphasis": false
+        },
+        {
+          "start": 2.53,
+          "end": 2.63,
+          "text": "இந்த",
+          "emphasis": false
+        }
+      ],
+      "y": 0.7,
+      "x": 0.645,
+      "w": 0.45
+    },
+    {
+      "start": 2.63,
+      "end": 3.35,
+      "words": [
+        {
+          "start": 2.63,
+          "end": 2.95,
+          "text": "videoல",
+          "emphasis": false
+        },
+        {
+          "start": 2.95,
+          "end": 3.35,
+          "text": "பார்க்கலாம்",
+          "emphasis": false
+        }
+      ],
+      "y": 0.7,
+      "x": 0.645,
+      "w": 0.45
+    },
+    {
+      "start": 3.44,
+      "end": 4.21,
+      "words": [
+        {
+          "start": 3.35,
+          "end": 3.53,
+          "text": "நான்",
+          "emphasis": false
+        },
+        {
+          "start": 3.53,
+          "end": 4.05,
+          "text": "descriptionல",
+          "emphasis": false
+        },
+        {
+          "start": 4.05,
+          "end": 4.21,
+          "text": "link",
+          "emphasis": true
+        }
+      ],
+      "y": 0.66,
+      "x": 0.5,
+      "w": 0.81
+    },
+    {
+      "start": 4.21,
+      "end": 4.69,
+      "words": [
+        {
+          "start": 4.21,
+          "end": 4.69,
+          "text": "குடுத்திருக்கேன்",
+          "emphasis": false
+        }
+      ],
+      "y": 0.66,
+      "x": 0.5,
+      "w": 0.81
+    },
+    {
+      "start": 4.69,
+      "end": 5.31,
+      "words": [
+        {
+          "start": 4.69,
+          "end": 4.75,
+          "text": "அது",
+          "emphasis": false
+        },
+        {
+          "start": 4.75,
+          "end": 4.85,
+          "text": "link",
+          "emphasis": true
+        },
+        {
+          "start": 4.85,
+          "end": 5.17,
+          "text": "கிளிக்க",
+          "emphasis": false
+        },
+        {
+          "start": 5.17,
+          "end": 5.31,
+          "text": "பண்ணி",
+          "emphasis": false
+        }
+      ],
+      "y": 0.55,
+      "x": 0.5,
+      "w": 0.81
+    },
+    {
+      "start": 5.31,
+      "end": 5.87,
+      "words": [
+        {
+          "start": 5.31,
+          "end": 5.41,
+          "text": "open",
+          "emphasis": false
+        },
+        {
+          "start": 5.41,
+          "end": 5.87,
+          "text": "பண்ணுங்க",
+          "emphasis": false
+        }
+      ],
+      "y": 0.55,
+      "x": 0.5,
+      "w": 0.81
+    },
+    {
+      "start": 5.87,
+      "end": 7.07,
+      "words": [
+        {
+          "start": 5.87,
+          "end": 6.21,
+          "text": "open",
+          "emphasis": false
+        },
+        {
+          "start": 6.21,
+          "end": 6.63,
+          "text": "பண்ணி",
+          "emphasis": false
+        },
+        {
+          "start": 6.63,
+          "end": 7.07,
+          "text": "உங்களுடைய",
+          "emphasis": false
+        }
+      ],
+      "y": 0.55,
+      "x": 0.5,
+      "w": 0.81
+    },
+    {
+      "start": 7.07,
+      "end": 7.71,
+      "words": [
+        {
+          "start": 7.07,
+          "end": 7.25,
+          "text": "mobile",
+          "emphasis": false
+        },
+        {
+          "start": 7.25,
+          "end": 7.53,
+          "text": "number",
+          "emphasis": false
+        },
+        {
+          "start": 7.53,
+          "end": 7.71,
+          "text": "enter",
+          "emphasis": false
+        }
+      ],
+      "y": 0.55,
+      "x": 0.5,
+      "w": 0.81
+    },
+    {
+      "start": 7.71,
+      "end": 8.21,
+      "words": [
+        {
+          "start": 7.71,
+          "end": 8.21,
+          "text": "பண்ணி",
+          "emphasis": false
+        }
+      ],
+      "y": 0.55,
+      "x": 0.5,
+      "w": 0.81
+    },
+    {
+      "start": 8.33,
+      "end": 9.14,
+      "words": [
+        {
+          "start": 8.21,
+          "end": 8.54,
+          "text": "redeem",
+          "emphasis": true
+        },
+        {
+          "start": 8.54,
+          "end": 9.14,
+          "text": "குடுத்தீங்கன்னா",
+          "emphasis": false
+        }
+      ],
+      "y": 0.72,
+      "x": 0.5,
+      "w": 0.81
+    },
+    {
+      "start": 9.14,
+      "end": 9.4,
+      "words": [
+        {
+          "start": 9.14,
+          "end": 9.7,
+          "text": "உங்களுக்கு",
+          "emphasis": false
+        }
+      ],
+      "y": 0.72,
+      "x": 0.5,
+      "w": 0.81
+    },
+    {
+      "start": 9.4,
+      "end": 10.14,
+      "words": [
+        {
+          "start": 9.7,
+          "end": 9.78,
+          "text": "redeem",
+          "emphasis": true
+        },
+        {
+          "start": 9.78,
+          "end": 10.14,
+          "text": "code",
+          "emphasis": true
+        }
+      ],
+      "y": 0.7,
+      "x": 0.645,
+      "w": 0.45
+    },
+    {
+      "start": 10.14,
+      "end": 10.5,
+      "words": [
+        {
+          "start": 10.14,
+          "end": 10.5,
+          "text": "வரும்",
+          "emphasis": false
+        }
+      ],
+      "y": 0.7,
+      "x": 0.645,
+      "w": 0.45
+    },
+    {
+      "start": 10.5,
+      "end": 11.78,
+      "words": [
+        {
+          "start": 10.5,
+          "end": 11.0,
+          "text": "இப்ப",
+          "emphasis": false
+        },
+        {
+          "start": 11.0,
+          "end": 11.12,
+          "text": "activate",
+          "emphasis": true
+        },
+        {
+          "start": 11.12,
+          "end": 11.78,
+          "text": "nowன்னு",
+          "emphasis": false
+        }
+      ],
+      "y": 0.7,
+      "x": 0.645,
+      "w": 0.45
+    },
+    {
+      "start": 11.78,
+      "end": 12.62,
+      "words": [
+        {
+          "start": 11.78,
+          "end": 11.84,
+          "text": "ஒரு",
+          "emphasis": false
+        },
+        {
+          "start": 11.84,
+          "end": 12.08,
+          "text": "button",
+          "emphasis": false
+        },
+        {
+          "start": 12.08,
+          "end": 12.62,
+          "text": "இருக்கும்",
+          "emphasis": false
+        }
+      ],
+      "y": 0.7,
+      "x": 0.645,
+      "w": 0.45
+    },
+    {
+      "start": 12.62,
+      "end": 13.38,
+      "words": [
+        {
+          "start": 12.62,
+          "end": 12.78,
+          "text": "அதை",
+          "emphasis": false
+        },
+        {
+          "start": 12.78,
+          "end": 12.96,
+          "text": "click",
+          "emphasis": false
+        },
+        {
+          "start": 12.96,
+          "end": 13.38,
+          "text": "பண்ணீங்கனா",
+          "emphasis": false
+        }
+      ],
+      "y": 0.72,
+      "x": 0.5,
+      "w": 0.81
+    },
+    {
+      "start": 13.38,
+      "end": 14.08,
+      "words": [
+        {
+          "start": 13.38,
+          "end": 14.08,
+          "text": "உங்களுக்கு",
+          "emphasis": false
+        }
+      ],
+      "y": 0.72,
+      "x": 0.5,
+      "w": 0.81
+    },
+    {
+      "start": 14.08,
+      "end": 14.31,
+      "words": [
+        {
+          "start": 14.08,
+          "end": 14.37,
+          "text": "payment",
+          "emphasis": false
+        }
+      ],
+      "y": 0.72,
+      "x": 0.5,
+      "w": 0.81
+    },
+    {
+      "start": 14.31,
+      "end": 15.37,
+      "words": [
+        {
+          "start": 14.37,
+          "end": 15.07,
+          "text": "methodல",
+          "emphasis": false
+        },
+        {
+          "start": 15.07,
+          "end": 15.37,
+          "text": "போய்",
+          "emphasis": false
+        }
+      ],
+      "y": 0.66,
+      "x": 0.5,
+      "w": 0.81
+    },
+    {
+      "start": 15.37,
+      "end": 16.07,
+      "words": [
+        {
+          "start": 15.37,
+          "end": 15.75,
+          "text": "AutoPay",
+          "emphasis": true
+        },
+        {
+          "start": 15.75,
+          "end": 15.87,
+          "text": "set",
+          "emphasis": false
+        },
+        {
+          "start": 15.87,
+          "end": 16.07,
+          "text": "பண்ணு",
+          "emphasis": false
+        }
+      ],
+      "y": 0.66,
+      "x": 0.5,
+      "w": 0.81
+    },
+    {
+      "start": 16.07,
+      "end": 16.53,
+      "words": [
+        {
+          "start": 16.07,
+          "end": 16.67,
+          "text": "சொல்லும்",
+          "emphasis": false
+        }
+      ],
+      "y": 0.66,
+      "x": 0.5,
+      "w": 0.81
+    },
+    {
+      "start": 16.67,
+      "end": 17.31,
+      "words": [
+        {
+          "start": 16.67,
+          "end": 16.99,
+          "text": "AutoPay",
+          "emphasis": true
+        },
+        {
+          "start": 16.99,
+          "end": 17.31,
+          "text": "set",
+          "emphasis": false
+        }
+      ],
+      "y": 0.74,
+      "x": 0.5,
+      "w": 0.81
+    },
+    {
+      "start": 17.31,
+      "end": 17.81,
+      "words": [
+        {
+          "start": 17.31,
+          "end": 17.81,
+          "text": "பண்ணிட்டீங்கனா",
+          "emphasis": false
+        }
+      ],
+      "y": 0.74,
+      "x": 0.5,
+      "w": 0.81
+    },
+    {
+      "start": 17.81,
+      "end": 18.23,
+      "words": [
+        {
+          "start": 17.81,
+          "end": 18.23,
+          "text": "உங்களுக்கு",
+          "emphasis": false
+        }
+      ],
+      "y": 0.74,
+      "x": 0.5,
+      "w": 0.81
+    },
+    {
+      "start": 18.23,
+      "end": 19.31,
+      "words": [
+        {
+          "start": 18.23,
+          "end": 18.87,
+          "text": "ஆட்டோமேட்டிக்கா",
+          "emphasis": false
+        },
+        {
+          "start": 18.87,
+          "end": 19.31,
+          "text": "1",
+          "emphasis": false
+        }
+      ],
+      "y": 0.74,
+      "x": 0.5,
+      "w": 0.81
+    },
+    {
+      "start": 19.31,
+      "end": 19.81,
+      "words": [
+        {
+          "start": 19.31,
+          "end": 19.51,
+          "text": "month",
+          "emphasis": false
+        },
+        {
+          "start": 19.51,
+          "end": 19.81,
+          "text": "subscription",
+          "emphasis": false
+        }
+      ],
+      "y": 0.74,
+      "x": 0.5,
+      "w": 0.81
+    },
+    {
+      "start": 19.81,
+      "end": 20.83,
+      "words": [
+        {
+          "start": 19.81,
+          "end": 20.31,
+          "text": "freeயா",
+          "emphasis": true
+        },
+        {
+          "start": 20.31,
+          "end": 20.83,
+          "text": "கிடைச்சுறும்",
+          "emphasis": false
+        }
+      ],
+      "y": 0.74,
+      "x": 0.5,
+      "w": 0.81
+    },
+    {
+      "start": 20.95,
+      "end": 21.49,
+      "words": [
+        {
+          "start": 20.83,
+          "end": 21.15,
+          "text": "நீங்க",
+          "emphasis": false
+        },
+        {
+          "start": 21.15,
+          "end": 21.49,
+          "text": "மறக்காம",
+          "emphasis": false
+        }
+      ],
+      "y": 0.66,
+      "x": 0.5,
+      "w": 0.81
+    },
+    {
+      "start": 21.49,
+      "end": 22.55,
+      "words": [
+        {
+          "start": 21.49,
+          "end": 22.01,
+          "text": "உங்களுடைய",
+          "emphasis": false
+        },
+        {
+          "start": 22.01,
+          "end": 22.17,
+          "text": "payment",
+          "emphasis": false
+        },
+        {
+          "start": 22.17,
+          "end": 22.55,
+          "text": "appல",
+          "emphasis": false
+        }
+      ],
+      "y": 0.66,
+      "x": 0.5,
+      "w": 0.81
+    },
+    {
+      "start": 22.55,
+      "end": 23.29,
+      "words": [
+        {
+          "start": 22.55,
+          "end": 22.71,
+          "text": "போய்",
+          "emphasis": false
+        },
+        {
+          "start": 22.71,
+          "end": 22.85,
+          "text": "இந்த",
+          "emphasis": false
+        },
+        {
+          "start": 22.85,
+          "end": 23.29,
+          "text": "AutoPay-ஐ",
+          "emphasis": true
+        }
+      ],
+      "y": 0.66,
+      "x": 0.5,
+      "w": 0.81
+    },
+    {
+      "start": 23.29,
+      "end": 23.89,
+      "words": [
+        {
+          "start": 23.29,
+          "end": 23.41,
+          "text": "delete",
+          "emphasis": true
+        },
+        {
+          "start": 23.41,
+          "end": 23.89,
+          "text": "பண்ணிருங்க",
+          "emphasis": false
+        }
+      ],
+      "y": 0.66,
+      "x": 0.5,
+      "w": 0.81
+    },
+    {
+      "start": 23.89,
+      "end": 24.91,
+      "words": [
+        {
+          "start": 23.89,
+          "end": 24.43,
+          "text": "இந்த",
+          "emphasis": false
+        },
+        {
+          "start": 24.43,
+          "end": 24.57,
+          "text": "offer",
+          "emphasis": false
+        },
+        {
+          "start": 24.57,
+          "end": 24.91,
+          "text": "எவ்வளவு",
+          "emphasis": false
+        }
+      ],
+      "y": 0.66,
+      "x": 0.5,
+      "w": 0.81
+    },
+    {
+      "start": 24.91,
+      "end": 25.31,
+      "words": [
+        {
+          "start": 24.91,
+          "end": 25.15,
+          "text": "நாளுக்கு",
+          "emphasis": false
+        },
+        {
+          "start": 25.15,
+          "end": 25.31,
+          "text": "இருக்கும்",
+          "emphasis": false
+        }
+      ],
+      "y": 0.66,
+      "x": 0.5,
+      "w": 0.81
+    },
+    {
+      "start": 25.31,
+      "end": 25.55,
+      "words": [
+        {
+          "start": 25.31,
+          "end": 25.55,
+          "text": "தெரியல",
+          "emphasis": false
+        }
+      ],
+      "y": 0.66,
+      "x": 0.5,
+      "w": 0.81
+    },
+    {
+      "start": 25.55,
+      "end": 26.41,
+      "words": [
+        {
+          "start": 25.55,
+          "end": 26.19,
+          "text": "சீக்கிரம்",
+          "emphasis": true
+        },
+        {
+          "start": 26.19,
+          "end": 26.35,
+          "text": "போய்",
+          "emphasis": false
+        },
+        {
+          "start": 26.35,
+          "end": 26.41,
+          "text": "use",
+          "emphasis": false
+        }
+      ],
+      "y": 0.66,
+      "x": 0.5,
+      "w": 0.81
+    },
+    {
+      "start": 26.41,
+      "end": 26.85,
+      "words": [
+        {
+          "start": 26.41,
+          "end": 26.85,
+          "text": "பண்ணிக்குங்க",
+          "emphasis": false
+        }
+      ],
+      "y": 0.66,
+      "x": 0.5,
+      "w": 0.81
+    },
+    {
+      "start": 26.85,
+      "end": 27.31,
+      "words": [
+        {
+          "start": 26.85,
+          "end": 27.11,
+          "text": "Thank",
+          "emphasis": false
+        },
+        {
+          "start": 27.11,
+          "end": 27.31,
+          "text": "You",
+          "emphasis": false
+        }
+      ],
+      "y": 0.66,
+      "x": 0.5,
+      "w": 0.81
+    }
+  ],
+  "layouts": [
+    {
+      "start": 0.0,
+      "end": 3.44,
+      "layout": "proof_with_bubble",
+      "asset": "work/assets/WhatsApp Image 2026-11-28 at 12.24.56_crop_30_260_940_540.png",
+      "asset_size": [
+        676,
+        864
+      ],
+      "asset_focus": [
+        0.5,
+        0.5
+      ],
+      "region": [
+        0.05,
+        0.05,
+        0.9,
+        0.59
+      ],
+      "asset_rect": [
+        0.0897,
+        0.05,
+        0.8207,
+        0.59
+      ],
+      "ken_burns": [
+        1.0,
+        1.06
+      ],
+      "video_crop": [
+        0.1714,
+        0.0343,
+        0.6443,
+        0.3624
+      ],
+      "bubble": [
+        0.06,
+        0.6,
+        0.34,
+        0.1913
+      ],
+      "highlights": [
+        {
+          "rect": [
+            0.0691,
+            0.4315,
+            0.8617,
+            0.1185
+          ],
+          "start": 1.95,
+          "end": 3.44,
+          "color": "#E11D2E",
+          "label": "coupon code"
+        }
+      ],
+      "transition_in": "cut",
+      "card_bg": null,
+      "note": "HOOK: success screen + face bubble"
+    },
+    {
+      "start": 3.44,
+      "end": 4.69,
+      "layout": "talking_head_full",
+      "asset": null,
+      "asset_size": null,
+      "asset_focus": [
+        0.5,
+        0.5
+      ],
+      "region": null,
+      "asset_rect": null,
+      "ken_burns": [
+        1.0,
+        1.0
+      ],
+      "video_crop": null,
+      "bubble": null,
+      "highlights": [],
+      "transition_in": "whip_blur",
+      "card_bg": null,
+      "note": null
+    },
+    {
+      "start": 4.69,
+      "end": 8.33,
+      "layout": "split_proof",
+      "asset": "input/broll/WhatsApp Image 2026-11-28 at 12.24.57.jpeg",
+      "asset_size": [
+        720,
+        1600
+      ],
+      "asset_focus": [
+        0.5,
+        0.55
+      ],
+      "region": [
+        0.0,
+        0.0,
+        1.0,
+        0.55
+      ],
+      "asset_rect": [
+        0.0,
+        -0.4125,
+        1.0,
+        1.25
+      ],
+      "ken_burns": [
+        1.0,
+        1.06
+      ],
+      "video_crop": [
+        0.0,
+        0.0174,
+        1.0,
+        0.45
+      ],
+      "bubble": null,
+      "highlights": [
+        {
+          "rect": [
+            0.095,
+            0.575,
+            0.81,
+            0.064
+          ],
+          "start": 7.07,
+          "end": 8.33,
+          "color": "#E11D2E",
+          "label": "mobile number"
+        }
+      ],
+      "transition_in": "whip_blur",
+      "card_bg": null,
+      "note": "open link, enter mobile number"
+    },
+    {
+      "start": 8.33,
+      "end": 9.4,
+      "layout": "fullscreen_proof",
+      "asset": "input/broll/WhatsApp Image 2026-11-28 at 12.24.57.jpeg",
+      "asset_size": [
+        720,
+        1600
+      ],
+      "asset_focus": [
+        0.5,
+        0.7
+      ],
+      "region": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "asset_rect": [
+        0.0,
+        -0.25,
+        1.0,
+        1.25
+      ],
+      "ken_burns": [
+        1.0,
+        1.06
+      ],
+      "video_crop": null,
+      "bubble": null,
+      "highlights": [
+        {
+          "rect": [
+            0.095,
+            0.805,
+            0.81,
+            0.062
+          ],
+          "start": 8.33,
+          "end": 9.4,
+          "color": "#E11D2E",
+          "label": "Get My Coupon"
+        }
+      ],
+      "transition_in": "slide_up",
+      "card_bg": null,
+      "note": "tap Get My Coupon"
+    },
+    {
+      "start": 9.4,
+      "end": 12.62,
+      "layout": "proof_with_bubble",
+      "asset": "work/assets/WhatsApp Image 2026-11-28 at 12.24.56_crop_30_260_940_540.png",
+      "asset_size": [
+        676,
+        864
+      ],
+      "asset_focus": [
+        0.5,
+        0.5
+      ],
+      "region": [
+        0.05,
+        0.05,
+        0.9,
+        0.59
+      ],
+      "asset_rect": [
+        0.0897,
+        0.05,
+        0.8207,
+        0.59
+      ],
+      "ken_burns": [
+        1.0,
+        1.06
+      ],
+      "video_crop": [
+        0.1714,
+        0.0343,
+        0.6443,
+        0.3624
+      ],
+      "bubble": [
+        0.06,
+        0.6,
+        0.34,
+        0.1913
+      ],
+      "highlights": [
+        {
+          "rect": [
+            0.0691,
+            0.4315,
+            0.8617,
+            0.1185
+          ],
+          "start": 9.7,
+          "end": 12.62,
+          "color": "#E11D2E",
+          "label": "redeem code"
+        },
+        {
+          "rect": [
+            0.0691,
+            0.7074,
+            0.8617,
+            0.1185
+          ],
+          "start": 11.84,
+          "end": 12.62,
+          "color": "#E11D2E",
+          "label": "activate button"
+        }
+      ],
+      "transition_in": "whip_blur",
+      "card_bg": null,
+      "note": "redeem code appears, Avail button"
+    },
+    {
+      "start": 12.62,
+      "end": 14.31,
+      "layout": "fullscreen_proof",
+      "asset": "input/broll/WhatsApp Image 2026-11-28 at 12.24.55.jpeg",
+      "asset_size": [
+        1080,
+        2400
+      ],
+      "asset_focus": [
+        0.5,
+        0.3
+      ],
+      "region": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "asset_rect": [
+        0.0,
+        0.0,
+        1.0,
+        1.25
+      ],
+      "ken_burns": [
+        1.0,
+        1.06
+      ],
+      "video_crop": null,
+      "bubble": null,
+      "highlights": [
+        {
+          "rect": [
+            0.033,
+            0.31,
+            0.783,
+            0.042
+          ],
+          "start": 12.78,
+          "end": 14.31,
+          "color": "#E11D2E",
+          "label": "Continue"
+        }
+      ],
+      "transition_in": "whip_blur",
+      "card_bg": null,
+      "note": "enter code, Continue"
+    },
+    {
+      "start": 14.31,
+      "end": 16.53,
+      "layout": "talking_head_full",
+      "asset": null,
+      "asset_size": null,
+      "asset_focus": [
+        0.5,
+        0.5
+      ],
+      "region": null,
+      "asset_rect": null,
+      "ken_burns": [
+        1.0,
+        1.0
+      ],
+      "video_crop": null,
+      "bubble": null,
+      "highlights": [],
+      "transition_in": "whip_blur",
+      "card_bg": null,
+      "note": null
+    },
+    {
+      "start": 16.53,
+      "end": 20.95,
+      "layout": "graphic_card",
+      "asset": null,
+      "asset_size": null,
+      "asset_focus": [
+        0.5,
+        0.5
+      ],
+      "region": null,
+      "asset_rect": null,
+      "ken_burns": [
+        1.0,
+        1.0
+      ],
+      "video_crop": [
+        0.1714,
+        0.0343,
+        0.6443,
+        0.3624
+      ],
+      "bubble": [
+        0.31,
+        0.09,
+        0.38,
+        0.2137
+      ],
+      "highlights": [],
+      "transition_in": "whip_blur",
+      "card_bg": "#FAF9FA",
+      "note": "PAYOFF: 1 month free"
+    },
+    {
+      "start": 20.95,
+      "end": 27.54,
+      "layout": "talking_head_full",
+      "asset": null,
+      "asset_size": null,
+      "asset_focus": [
+        0.5,
+        0.5
+      ],
+      "region": null,
+      "asset_rect": null,
+      "ken_burns": [
+        1.0,
+        1.0
+      ],
+      "video_crop": null,
+      "bubble": null,
+      "highlights": [],
+      "transition_in": "whip_blur",
+      "card_bg": null,
+      "note": null
+    }
+  ],
+  "zooms": [
+    {
+      "start": 3.44,
+      "end": 4.69,
+      "scale_from": 1.0,
+      "scale_to": 1.0,
+      "origin": [
+        0.493,
+        0.197
+      ],
+      "ease": "cut"
+    },
+    {
+      "start": 14.31,
+      "end": 15.37,
+      "scale_from": 1.14,
+      "scale_to": 1.14,
+      "origin": [
+        0.493,
+        0.197
+      ],
+      "ease": "cut"
+    },
+    {
+      "start": 15.37,
+      "end": 16.53,
+      "scale_from": 1.06,
+      "scale_to": 1.06,
+      "origin": [
+        0.493,
+        0.197
+      ],
+      "ease": "cut"
+    },
+    {
+      "start": 20.95,
+      "end": 22.85,
+      "scale_from": 1.2,
+      "scale_to": 1.2,
+      "origin": [
+        0.493,
+        0.197
+      ],
+      "ease": "cut"
+    },
+    {
+      "start": 22.85,
+      "end": 25.55,
+      "scale_from": 1.0,
+      "scale_to": 1.04,
+      "origin": [
+        0.493,
+        0.197
+      ],
+      "ease": "smooth"
+    },
+    {
+      "start": 25.55,
+      "end": 27.02,
+      "scale_from": 1.14,
+      "scale_to": 1.14,
+      "origin": [
+        0.493,
+        0.197
+      ],
+      "ease": "cut"
+    },
+    {
+      "start": 27.02,
+      "end": 27.54,
+      "scale_from": 1.06,
+      "scale_to": 1.06,
+      "origin": [
+        0.493,
+        0.197
+      ],
+      "ease": "cut"
+    }
+  ],
+  "titles": [
+    {
+      "start": 0.0,
+      "end": 2.63,
+      "primary": "JioGames Cloud",
+      "secondary": "1 Month FREE",
+      "variant": "brand",
+      "y": 0.16
+    },
+    {
+      "start": 3.44,
+      "end": 4.69,
+      "primary": "Description-ல Link",
+      "secondary": null,
+      "variant": "default",
+      "y": 0.42
+    },
+    {
+      "start": 14.31,
+      "end": 16.53,
+      "primary": "AutoPay Set பண்ணுங்க",
+      "secondary": null,
+      "variant": "default",
+      "y": 0.42
+    },
+    {
+      "start": 16.53,
+      "end": 19.69,
+      "primary": "AutoPay Set பண்ணா",
+      "secondary": "Automatic-ஆ",
+      "variant": "default",
+      "y": 0.42
+    },
+    {
+      "start": 19.69,
+      "end": 20.95,
+      "primary": "1 Month",
+      "secondary": "FREE!",
+      "variant": "success",
+      "y": 0.42
+    },
+    {
+      "start": 20.95,
+      "end": 23.89,
+      "primary": "AutoPay-ஐ",
+      "secondary": "DELETE பண்ணுங்க!",
+      "variant": "warning",
+      "y": 0.42
+    },
+    {
+      "start": 25.55,
+      "end": 26.85,
+      "primary": "Limited Offer",
+      "secondary": "சீக்கிரம்!",
+      "variant": "default",
+      "y": 0.42
+    }
+  ],
+  "sfx": [
+    {
+      "t": 0.0,
+      "kind": "pop",
+      "gain_db": -10.0,
+      "file": null
+    },
+    {
+      "t": 3.44,
+      "kind": "pop",
+      "gain_db": -10.0,
+      "file": null
+    },
+    {
+      "t": 4.69,
+      "kind": "whoosh",
+      "gain_db": -12.0,
+      "file": null
+    },
+    {
+      "t": 7.07,
+      "kind": "pop",
+      "gain_db": -12.0,
+      "file": null
+    },
+    {
+      "t": 8.33,
+      "kind": "whoosh",
+      "gain_db": -12.0,
+      "file": null
+    },
+    {
+      "t": 9.7,
+      "kind": "pop",
+      "gain_db": -12.0,
+      "file": null
+    },
+    {
+      "t": 12.78,
+      "kind": "click",
+      "gain_db": -10.0,
+      "file": null
+    },
+    {
+      "t": 14.31,
+      "kind": "pop",
+      "gain_db": -10.0,
+      "file": null
+    },
+    {
+      "t": 16.53,
+      "kind": "pop",
+      "gain_db": -10.0,
+      "file": null
+    },
+    {
+      "t": 19.81,
+      "kind": "ding",
+      "gain_db": -10.0,
+      "file": null
+    },
+    {
+      "t": 23.29,
+      "kind": "impact",
+      "gain_db": -10.0,
+      "file": null
+    },
+    {
+      "t": 25.55,
+      "kind": "pop",
+      "gain_db": -10.0,
+      "file": null
+    }
+  ],
+  "grade": {
+    "enabled": true,
+    "gamma": 1.001,
+    "contrast": 1.049,
+    "saturation": 1.01,
+    "vibrance": 0.026,
+    "warmth": 0.03,
+    "sharpen": 0.2,
+    "denoise": 0.0,
+    "reasons": [
+      "contrast 0.27 -> x1.049",
+      "saturation 0.20 (muted) -> vibrance 0.214, sat x1.08",
+      "sharpness 1777 -> clarity 0.2 (survives YouTube compression)",
+      "calibration: before luma 0.505 sat 0.214; target luma 0.505 sat 0.270",
+      "  vib 0.214 sat x1.08 gamma 1.000 -> luma 0.497 sat 0.344",
+      "  vib 0.092 sat x1.035 gamma 1.029 -> luma 0.512 sat 0.291",
+      "  vib 0.067 sat x1.026 gamma 1.001 -> luma 0.503 sat 0.296",
+      "  vib 0.046 sat x1.018 gamma 1.001 -> luma 0.503 sat 0.291",
+      "  vib 0.034 sat x1.013 gamma 1.001 -> luma 0.503 sat 0.288"
+    ]
+  },
+  "music": {
+    "file": "music_better_times_173.mp3",
+    "gain_db": -9.0,
+    "duck_db": -8.0,
+    "fade_in": 0.3,
+    "fade_out": 0.8
+  },
+  "audio": {
+    "target_lufs": -14.0,
+    "true_peak_dbtp": -1.5,
+    "highpass_hz": 80,
+    "denoise": false,
+    "presence_db": 2.0,
+    "compressor_ratio": 3.0
+  },
+  "export": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "crf": 17,
+    "preset": "slow",
+    "audio_bitrate": "320k"
+  },
+  "report": {
+    "source_duration": 30.677333,
+    "output_duration": 27.54,
+    "removed_s": 3.14,
+    "jump_cuts": 11,
+    "layout_clips": 9,
+    "layout_share": {
+      "proof_with_bubble": 0.242,
+      "talking_head_full": 0.365,
+      "split_proof": 0.132,
+      "fullscreen_proof": 0.1,
+      "graphic_card": 0.16
+    },
+    "visual_events": 18,
+    "max_static_s": 3.16,
+    "captions": 39,
+    "titles": 7,
+    "sfx": 12,
+    "corrections": [
+      "'GEO Cloud Game' -> 'JioGames Cloud': 1x",
+      "'கூடுதிருக்கான்' -> 'குடுத்திருக்கேன்': 1x",
+      "'மணிக்கும்க' -> 'பண்ணுங்க': 1x",
+      "'open மணி' -> 'open பண்ணி': 1x",
+      "'ஆடமேடிகாவே' -> 'ஆட்டோமேட்டிக்கா': 1x",
+      "'சீகிரம்' -> 'சீக்கிரம்': 1x",
+      "'பண்ணீங்கலா' -> 'பண்ணீங்கனா': 1x",
+      "'பண்ணிட்டீங்களா' -> 'பண்ணிட்டீங்கனா': 1x",
+      "'auto pay வை' -> 'AutoPay-ஐ': 1x",
+      "'auto pay' -> 'AutoPay': 1x",
+      "'AutoPay செட்' -> 'AutoPay set': 1x"
+    ],
+    "warnings": []
+  }
+}

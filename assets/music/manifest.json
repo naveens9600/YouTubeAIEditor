@@ -1,0 +1,68 @@
+{
+  "items": [
+    {
+      "file": "music_better_times_173.mp3",
+      "title": "Better Times are Coming",
+      "artist": null,
+      "bpm": 117.5,
+      "mood": "upbeat tech, synthpop, confident",
+      "start": 0.0,
+      "gain_db": 0.0,
+      "source": "https://assets.mixkit.co/music/173/173.mp3",
+      "license": {
+        "name": "Mixkit Stock Music Free License",
+        "url": "https://mixkit.co/license/#musicFree",
+        "notes": "OK for YouTube; no CD/DVD/TV/radio/games; do not register with Content ID; forward any claim to Mixkit support"
+      },
+      "downloaded": "2026-11-28"
+    },
+    {
+      "file": "music_pop_track_03_729.mp3",
+      "title": "Pop Track 03",
+      "artist": "Lily J",
+      "bpm": 107.7,
+      "mood": "playful electronic, corporate, positive",
+      "start": 0.0,
+      "gain_db": 0.0,
+      "source": "https://assets.mixkit.co/music/729/729.mp3",
+      "license": {
+        "name": "Mixkit Stock Music Free License",
+        "url": "https://mixkit.co/license/#musicFree",
+        "notes": "OK for YouTube; no CD/DVD/TV/radio/games; do not register with Content ID; forward any claim to Mixkit support"
+      },
+      "downloaded": "2026-11-28"
+    },
+    {
+      "file": "music_digital_clouds_175.mp3",
+      "title": "Digital Clouds",
+      "artist": null,
+      "bpm": 129.2,
+      "mood": "chillout electronic, futuristic",
+      "start": 0.0,
+      "gain_db": 0.0,
+      "source": "https://assets.mixkit.co/music/175/175.mp3",
+      "license": {
+        "name": "Mixkit Stock Music Free License",
+        "url": "https://mixkit.co/license/#musicFree",
+        "notes": "OK for YouTube; no CD/DVD/TV/radio/games; do not register with Content ID; forward any claim to Mixkit support"
+      },
+      "downloaded": "2026-11-28"
+    },
+    {
+      "file": "music_lofi_04_766.mp3",
+      "title": "Lo-Fi 04",
+      "artist": null,
+      "bpm": 107.6,
+      "mood": "lo-fi, relaxed, chill",
+      "start": 0.0,
+      "gain_db": 0.0,
+      "source": "https://assets.mixkit.co/music/766/766.mp3",
+      "license": {
+        "name": "Mixkit Stock Music Free License",
+        "url": "https://mixkit.co/license/#musicFree",
+        "notes": "OK for YouTube; no CD/DVD/TV/radio/games; do not register with Content ID; forward any claim to Mixkit support"
+      },
+      "downloaded": "2026-11-28"
+    }
+  ]
+}

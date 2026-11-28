@@ -1,0 +1,250 @@
+{
+  "style": "tamil-tech-mix",
+  "author": "Claude Code (draft 1) - all times are SOURCE seconds",
+  "summary": "How to get 1 month of JioGames Cloud free: open link -> enter mobile -> get redeem code -> Avail -> Continue -> set AutoPay -> free month -> remember to delete AutoPay.",
+  "beats": [
+    {
+      "src": [
+        0.46,
+        4.02
+      ],
+      "layout": "proof_with_bubble",
+      "note": "HOOK: success screen + face bubble",
+      "asset": "input/broll/WhatsApp Image 2026-11-28 at 12.24.56.jpeg",
+      "highlights": [
+        {
+          "rect": [
+            0.095,
+            0.493,
+            0.81,
+            0.064
+          ],
+          "src_at": 2.62,
+          "label": "coupon code"
+        }
+      ],
+      "crop": [
+        0.03,
+        0.26,
+        0.94,
+        0.54
+      ]
+    },
+    {
+      "src": [
+        5.64,
+        9.24
+      ],
+      "layout": "split_proof",
+      "note": "open link, enter mobile number",
+      "asset": "input/broll/WhatsApp Image 2026-11-28 at 12.24.57.jpeg",
+      "focus": [
+        0.5,
+        0.55
+      ],
+      "highlights": [
+        {
+          "rect": [
+            0.095,
+            0.575,
+            0.81,
+            0.064
+          ],
+          "src_at": 8.1,
+          "label": "mobile number"
+        }
+      ]
+    },
+    {
+      "src": [
+        9.24,
+        10.3
+      ],
+      "layout": "fullscreen_proof",
+      "note": "tap Get My Coupon",
+      "transition_in": "slide_up",
+      "asset": "input/broll/WhatsApp Image 2026-11-28 at 12.24.57.jpeg",
+      "focus": [
+        0.5,
+        0.7
+      ],
+      "highlights": [
+        {
+          "rect": [
+            0.095,
+            0.805,
+            0.81,
+            0.062
+          ],
+          "src_at": 9.3,
+          "label": "Get My Coupon"
+        }
+      ]
+    },
+    {
+      "src": [
+        10.3,
+        14.04
+      ],
+      "layout": "proof_with_bubble",
+      "note": "redeem code appears, Avail button",
+      "asset": "input/broll/WhatsApp Image 2026-11-28 at 12.24.56.jpeg",
+      "highlights": [
+        {
+          "rect": [
+            0.095,
+            0.493,
+            0.81,
+            0.064
+          ],
+          "src_at": 10.94,
+          "label": "redeem code"
+        },
+        {
+          "rect": [
+            0.095,
+            0.642,
+            0.81,
+            0.064
+          ],
+          "src_at": 13.08,
+          "label": "activate button"
+        }
+      ],
+      "crop": [
+        0.03,
+        0.26,
+        0.94,
+        0.54
+      ]
+    },
+    {
+      "src": [
+        14.04,
+        15.68
+      ],
+      "layout": "fullscreen_proof",
+      "note": "enter code, Continue",
+      "asset": "input/broll/WhatsApp Image 2026-11-28 at 12.24.55.jpeg",
+      "focus": [
+        0.5,
+        0.3
+      ],
+      "highlights": [
+        {
+          "rect": [
+            0.033,
+            0.31,
+            0.783,
+            0.042
+          ],
+          "src_at": 14.2,
+          "label": "Continue"
+        }
+      ]
+    },
+    {
+      "src": [
+        18.58,
+        22.74
+      ],
+      "layout": "graphic_card",
+      "note": "PAYOFF: 1 month free",
+      "card_bg": "#FAF9FA"
+    }
+  ],
+  "titles": [
+    {
+      "src": [
+        0.46,
+        3.3
+      ],
+      "primary": "JioGames Cloud",
+      "secondary": "1 Month FREE",
+      "variant": "brand"
+    },
+    {
+      "src": [
+        4.02,
+        5.64
+      ],
+      "primary": "Description-ல Link",
+      "variant": "default"
+    },
+    {
+      "src": [
+        15.68,
+        18.58
+      ],
+      "primary": "AutoPay Set பண்ணுங்க",
+      "variant": "default"
+    },
+    {
+      "src": [
+        18.58,
+        21.6
+      ],
+      "primary": "AutoPay Set பண்ணா",
+      "secondary": "Automatic-ஆ",
+      "variant": "default"
+    },
+    {
+      "src": [
+        21.6,
+        22.74
+      ],
+      "primary": "1 Month",
+      "secondary": "FREE!",
+      "variant": "success"
+    },
+    {
+      "src": [
+        22.74,
+        25.98
+      ],
+      "primary": "AutoPay-ஐ",
+      "secondary": "DELETE பண்ணுங்க!",
+      "variant": "warning"
+    },
+    {
+      "src": [
+        27.64,
+        28.94
+      ],
+      "primary": "Limited Offer",
+      "secondary": "சீக்கிரம்!",
+      "variant": "default"
+    }
+  ],
+  "sfx": [
+    {
+      "src": 14.2,
+      "kind": "click"
+    },
+    {
+      "src": 21.72,
+      "kind": "ding"
+    },
+    {
+      "src": 25.38,
+      "kind": "impact"
+    }
+  ],
+  "music": {
+    "file": "music_better_times_173.mp3",
+    "why": "117.5 BPM confident synthpop - matches refs (123 / 117.5 BPM) and the upbeat 'free offer' tone"
+  },
+  "emphasis_words": [
+    "free",
+    "freeயா",
+    "AutoPay",
+    "AutoPay-ஐ",
+    "delete",
+    "redeem",
+    "code",
+    "link",
+    "சீக்கிரம்",
+    "activate",
+    "JioGames"
+  ]
+}
