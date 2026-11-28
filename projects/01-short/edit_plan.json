@@ -246,5 +246,12 @@
     "சீக்கிரம்",
     "activate",
     "JioGames"
-  ]
+  ],
+  "thumbnail": {
+    "kicker": "JioGames Cloud",
+    "line1": "1 MONTH",
+    "line2": "FREE!",
+    "badge": "எப்படினு பாருங்க",
+    "accent": "#22C55E"
+  }
 }

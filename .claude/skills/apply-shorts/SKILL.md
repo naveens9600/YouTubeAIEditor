@@ -81,6 +81,15 @@ Fix and re-check. A rough FFmpeg preview is available with `yte rough <name>`.
 ```
 The output is `projects/<name>/output/<name>_vN.mp4`, plus `.qc.md`, `.ta.srt` and `.edit.json`. QC must report **PASSED (19/19)**. If anything fails, fix the cause and re-render (audio-only changes reuse the graphics). Grab a frame or two from the final file to confirm, then send the MP4 to the user.
 
+## 6b. Thumbnails (always)
+
+Add to edit_plan.json: `"thumbnail": {"kicker": "<brand/topic>", "line1": "<big word>", "line2": "<payoff word>", "badge": "<short Tamil CTA>", "accent": "#22C55E"}`, then:
+```powershell
+.\.venv\Scripts\yte.exe thumbs <name>   # -> output/<name>_thumb_A_face.jpg and _thumb_B_proof.jpg (1080x1920)
+```
+A = speaker full-bleed with huge hook text; B = tilted proof screenshot with a face bubble. The first highlight (codes etc.) is blurred automatically in B.
+Tile both and check: text not covered by the bubble, no empty half, the face frame looks good (eyes open). Send both to the user.
+
 ## 7. Report and ask
 
 Summarize: length before → after, cuts, layout plan, titles, music, loudness, QC. Then ask about:
@@ -88,6 +97,15 @@ Summarize: length before → after, cuts, layout plan, titles, music, loudness, 
 - any codes, phone numbers, personal data or third-party sites visible in screenshots (offer to blur)
 - whether to add an end call-to-action
 - anything about the content that should be verified before publishing (e.g. offers asking viewers for personal data or payments)
+
+## 8. Finalize (ONLY after the user confirms the final version)
+
+Show the plan first, then run it after the user says yes:
+```powershell
+.\.venv\Scripts\yte.exe finalize <name> --dry-run          # lists what is kept and what is recycled
+.\.venv\Scripts\yte.exe finalize <name> [--version N]      # default: latest version
+```
+Keeps one set: `<name>_final.mp4` + `.ta.srt` + `.qc.md/.qc.json` + `.edit.json` + both thumbnails. Old versions and the rough cut go to the **Recycle Bin** (recoverable), never a hard delete.
 
 ## Known pitfalls (already handled in code; re-check after changes)
 

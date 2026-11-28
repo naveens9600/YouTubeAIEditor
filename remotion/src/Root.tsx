@@ -1,6 +1,7 @@
 import { Composition } from "remotion";
 import { HelloShort } from "./compositions/HelloShort";
 import { Short } from "./compositions/Short";
+import { Thumbnail, type ThumbProps } from "./compositions/Thumbnail";
 import type { TimelineProps } from "./types";
 
 const emptyTimeline: TimelineProps = {
@@ -34,6 +35,19 @@ export const RemotionRoot: React.FC = () => {
           fps: props.canvas.fps,
           durationInFrames: Math.max(1, Math.round(props.duration * props.canvas.fps)),
         })}
+      />
+      <Composition
+        id="Thumbnail"
+        component={Thumbnail}
+        width={1080}
+        height={1920}
+        fps={30}
+        durationInFrames={1}
+        defaultProps={{
+          variant: "face", face: "work/thumb/face.png", srcW: 1080, srcH: 1920,
+          faceBox: { cx: 0.5, cy: 0.2, h: 0.18 }, kicker: "Title", line1: "BIG", line2: "TEXT",
+          badge: null, accent: "#22C55E", proof: null, proofSize: null, blur: [],
+        } as ThumbProps}
       />
       <Composition
         id="HelloShort"

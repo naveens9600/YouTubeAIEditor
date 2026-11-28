@@ -167,6 +167,36 @@ def qc(
 
 
 @app.command()
+def thumbs(name: str = typer.Argument(..., help="Project name")) -> None:
+    """Render two 1080x1920 Shorts thumbnails (A: face + big text, B: proof screenshot + face bubble)."""
+    from editor.project import Project
+    from editor.thumbnail import render_thumbnails
+
+    for p in render_thumbnails(Project(name)):
+        console.print(f"[green]✓[/] {p}")
+
+
+@app.command()
+def finalize(
+    name: str = typer.Argument(..., help="Project name"),
+    version: int = typer.Option(None, "--version", "-v", help="Version to keep (default: latest)"),
+    dry_run: bool = typer.Option(False, help="Only show what would happen"),
+) -> None:
+    """After the user confirms: keep one final output, send other renders to the Recycle Bin."""
+    from editor.finalize import finalize as do_finalize, plan_finalize
+    from editor.project import Project
+
+    proj = Project(name)
+    v, renames, trash = plan_finalize(proj, version)
+    console.print(f"Keep v{v} as final: " + ", ".join(d.name for d in renames.values()))
+    console.print("Recycle: " + (", ".join(p.name for p in trash) or "nothing"))
+    if dry_run:
+        return
+    final = do_finalize(proj, version)
+    console.print(f"[bold green]✓ Final:[/] {final}")
+
+
+@app.command()
 def version() -> None:
     """Print version."""
     from editor import __version__
