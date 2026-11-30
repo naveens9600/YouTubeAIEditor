@@ -37,6 +37,18 @@ def ffprobe(path: Path) -> dict:
     return json.loads(proc.stdout)
 
 
+def av_offset(path: Path) -> float:
+    """Audio start minus video start (seconds) in a file.
+
+    Audio extracted with `-vn` (work/audio_48k.wav) starts at the first audio sample, so all
+    speech-derived times (transcript, cuts, timeline src_*) are in that audio clock. To read
+    the matching picture, seek the video at src_time + av_offset."""
+    data = ffprobe(path)
+    st = {s["codec_type"]: float(s.get("start_time") or 0) for s in data["streams"]
+          if s["codec_type"] in ("audio", "video")}
+    return round(st.get("audio", 0.0) - st.get("video", 0.0), 6) if len(st) == 2 else 0.0
+
+
 @dataclass
 class MediaInfo:
     path: str

@@ -1,0 +1,344 @@
+[
+  {
+    "find": "இப்ப உங்க phoneல",
+    "replace": "",
+    "note": "mistimed fragment from the 15-21 s re-run"
+  },
+  {
+    "find": "Android YouTube Channel,",
+    "replace": "Android Tamilan YouTube Channel,",
+    "note": "please confirm: channel name"
+  },
+  {
+    "find": "ஜகதேசன்",
+    "replace": "ஜெகதீசன்"
+  },
+  {
+    "find": "அந்த விடியோல்",
+    "replace": "இந்த வீடியோல"
+  },
+  {
+    "find": "விடியோல",
+    "replace": "வீடியோல"
+  },
+  {
+    "find": "விடியோ,",
+    "replace": "வீடியோ,"
+  },
+  {
+    "find": "Appயுஸ்புனி,",
+    "replace": "App use பண்ணி,"
+  },
+  {
+    "find": "அடர் பண்டதுன்",
+    "replace": "order பண்றதுன்னு"
+  },
+  {
+    "find": "அப்போலோ 247",
+    "replace": "Apollo 247"
+  },
+  {
+    "find": "app உடல் link",
+    "replace": "app-ஓட link"
+  },
+  {
+    "find": "கொடுத்துருக்கே.",
+    "replace": "கொடுத்துருக்கேன்."
+  },
+  {
+    "find": "பணிக்குங்க.",
+    "replace": "பண்ணிக்குங்க."
+  },
+  {
+    "find": "பணுஙிகலா,",
+    "replace": "பண்ணீங்கனா,"
+  },
+  {
+    "find": "இருக் கும்.",
+    "replace": "இருக்கும்."
+  },
+  {
+    "find": "பணங்ங் க.",
+    "replace": "பண்ணுங்க."
+  },
+  {
+    "find": "கண்டிட்டு,",
+    "replace": "பண்ணிட்டு,"
+  },
+  {
+    "find": "கொருத்தீங்களா,",
+    "replace": "கொடுத்தீங்கனா,"
+  },
+  {
+    "find": "உங்ங்ளுக்கு",
+    "replace": "உங்களுக்கு"
+  },
+  {
+    "find": "பணுங்,",
+    "replace": "பண்ணுங்க,"
+  },
+  {
+    "find": "பன்னிங்ல,",
+    "replace": "பண்ணீங்கனா,"
+  },
+  {
+    "find": "உஙக் கிப்பு",
+    "replace": "உங்களுக்கு இப்ப"
+  },
+  {
+    "find": "ஆயிருச்சி.",
+    "replace": "ஆயிருச்சு."
+  },
+  {
+    "find": "உஙுக ஓர்",
+    "replace": "உங்களுக்கு ஒரு"
+  },
+  {
+    "find": "கேட்றும்",
+    "replace": "கேட்கும்"
+  },
+  {
+    "find": "அலோ",
+    "replace": "Allow"
+  },
+  {
+    "find": "இப்ப ஒரு location ஆன்மணம் சொல்லோம் அதும் ஆனுமணிக்குஙுங்,",
+    "replace": "இப்ப location on பண்ண சொல்லும், அதையும் on பண்ணிக்குங்க,",
+    "note": "please confirm"
+  },
+  {
+    "find": "இபென்லாம் பணியாச்சி.",
+    "replace": "இதெல்லாம் பண்ணியாச்சு."
+  },
+  {
+    "find": "இபப",
+    "replace": "இப்ப"
+  },
+  {
+    "find": "app உடை interface ரெடிய ஆயிர்ச் சி,",
+    "replace": "app-ஓட interface ready ஆயிருச்சு,"
+  },
+  {
+    "find": "பே!",
+    "replace": ""
+  },
+  {
+    "find": "உங்களுக் கி என்ற",
+    "replace": "உங்களுக்கு என்ன"
+  },
+  {
+    "find": "பணிகியுங்க.",
+    "replace": "பண்ணிக்குங்க."
+  },
+  {
+    "find": "Percito",
+    "replace": ""
+  },
+  {
+    "find": "அப்படினே",
+    "replace": "அப்படின்னு"
+  },
+  {
+    "find": "For example I search for sunscreen like this.",
+    "replace": "",
+    "note": "Whisper-invented English translation"
+  },
+  {
+    "find": "If you search for sunscreen cream, it will come down here.",
+    "replace": "",
+    "note": "Whisper-invented English translation"
+  },
+  {
+    "find": "Now you have Apollo Pharmacy's sunscreen.",
+    "replace": "",
+    "note": "Whisper-invented English translation"
+  },
+  {
+    "find": "If you want medicine or something like that...",
+    "replace": "",
+    "note": "Whisper-invented English translation"
+  },
+  {
+    "find": "Sunscreen cream செய்து சென்று சொன்னால் கீழ வந்திருக்கிறீர்கள்.",
+    "replace": "Sunscreen cream search பண்ணா கீழ வந்துரும்.",
+    "note": "please confirm"
+  },
+  {
+    "find": "இப்பா உங்களுகில் அப் பொலோ ஃபார்மாசியின் செஞ்ஸ்க்ரீன் என்பது மாதியும் அந்நுமையிர்கும்.",
+    "replace": "இப்ப உங்களுக்கு Apollo Pharmacy-ஓட sunscreen இருக்கும்.",
+    "note": "please confirm"
+  },
+  {
+    "find": "இந்ன மாடி, உஙக்கள் மேடிசன் வேண்டாம் மெடிஸன் இல்லை யாதாவது...",
+    "replace": "இந்த மாதிரி உங்களுக்கு medicine வேணுமா, இல்ல வேற ஏதாவது...",
+    "note": "please confirm"
+  },
+  {
+    "find": "வணக்கம்!",
+    "replace": ""
+  },
+  {
+    "find": "உஙக்கள்",
+    "replace": "உங்க"
+  },
+  {
+    "find": "உன்னுடைய doctor",
+    "replace": "உங்களுடைய doctor"
+  },
+  {
+    "find": "பணியிருப் பாங்க,",
+    "replace": "பண்ணியிருப்பாங்க,"
+  },
+  {
+    "find": "உனக் குற்ற",
+    "replace": "உங்களுக்கு"
+  },
+  {
+    "find": "வேனோ,",
+    "replace": "வேணுமோ,"
+  },
+  {
+    "find": "அன்த மார்ய் எதுய இருகும், உஙுளுகி,",
+    "replace": "அந்த மாதிரி எது இருக்கோ,"
+  },
+  {
+    "find": "வந் து add பணுயிறுங்ங்ய.",
+    "replace": "add பண்ணிக்குங்க."
+  },
+  {
+    "find": "தருமாட்டாங்ங் க.",
+    "replace": "தரமாட்டாங்க."
+  },
+  {
+    "find": "உஙக",
+    "replace": "உங்க"
+  },
+  {
+    "find": "நீஙக",
+    "replace": "நீங்க"
+  },
+  {
+    "find": "வருங்.",
+    "replace": "வரும்."
+  },
+  {
+    "find": "வச்சுகுங்.",
+    "replace": "வச்சுக்குங்க."
+  },
+  {
+    "find": "நா sunscreen தான் போர்துனால,",
+    "replace": "நான் sunscreen தான் போட்டதுனால,"
+  },
+  {
+    "find": "இதுகேதும், கேட்கமாண்ட்ணாங்.",
+    "replace": "இது கேக்க மாட்டாங்க."
+  },
+  {
+    "find": "பணிட்னேன்.",
+    "replace": "பண்ணிட்டேன்."
+  },
+  {
+    "find": "உஙளுகத் தேவையானதானா அட்பணித்டு,",
+    "replace": "உங்களுக்கு தேவையானதை add பண்ணிட்டு,"
+  },
+  {
+    "find": "கொடுங்,",
+    "replace": "கொடுங்க,"
+  },
+  {
+    "find": "view cartக் கொதுத்யங்ன்றா,",
+    "replace": "view cart கொடுத்தீங்கனா,"
+  },
+  {
+    "find": "போட்டுட் டே,",
+    "replace": "போட்டுருக்கு,"
+  },
+  {
+    "find": "December 12,",
+    "replace": "December 2,",
+    "note": "screen shows Wed, 02 Dec"
+  },
+  {
+    "find": "உங்லுக் கொண்டிருகிறேன்.",
+    "replace": "பாருங்க."
+  },
+  {
+    "find": "ருபிஸ்",
+    "replace": "rupees"
+  },
+  {
+    "find": "அட்டர்ஸ் ஐட் பண்ணியாச்சி",
+    "replace": "address add பண்ணியாச்சு"
+  },
+  {
+    "find": "இங்கு எங்கு நேம் போட்டுருங்க",
+    "replace": "இங்க உங்க name போட்டுருங்க"
+  },
+  {
+    "find": "பிரசீடு",
+    "replace": "proceed"
+  },
+  {
+    "find": "பிரசீட்",
+    "replace": "proceed"
+  },
+  {
+    "find": "இங்க proceed 2 பேன் இருக்கு",
+    "replace": "இங்க proceed to pay இருக்கு",
+    "note": "please confirm"
+  },
+  {
+    "find": "லத்தகுக்கொள்ளலால் payment",
+    "replace": ""
+  },
+  {
+    "find": "pay and delivery",
+    "replace": "pay on delivery"
+  },
+  {
+    "find": "அவபாப்பாக இல்லை",
+    "replace": "available-ஆ இல்ல"
+  },
+  {
+    "find": "செலக்கிப் பெய்வையுங்கள்",
+    "replace": "select பண்ணி pay பண்ணுங்க"
+  },
+  {
+    "find": "பெய்ப்பணிங்களா",
+    "replace": "pay பண்ணீங்கனா"
+  },
+  {
+    "find": "ஆயிறும்",
+    "replace": "ஆயிரும்"
+  },
+  {
+    "find": "இது அல்லதுடன் அல்லது அஜ்டினா",
+    "replace": ""
+  },
+  {
+    "find": "பிடிச்சுத்தால் கண்ணிக்கவும்",
+    "replace": "பிடிச்சிருந்தா like பண்ணுங்க",
+    "note": "please confirm"
+  },
+  {
+    "find": "கூட வைப்போம்",
+    "replace": "அடுத்த வீடியோல சந்திப்போம்",
+    "note": "please confirm"
+  },
+  {
+    "find": "பார்த்யுங்கள்ல, பாருங்க.",
+    "replace": "பாருங்க."
+  },
+  {
+    "find": "நீக",
+    "replace": "நீங்க"
+  },
+  {
+    "find": "சென்று கொள்குங்கள்,",
+    "replace": "பண்ணிக்குங்க,"
+  },
+  {
+    "find": "அவ்வளவு தான்து வீடியோ,",
+    "replace": "அவ்வளவு தான் இந்த வீடியோ,"
+  }
+]

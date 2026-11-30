@@ -1,0 +1,10 @@
+{
+  "channel": "Android Tamilan",
+  "handle": "@Android_Tamilan",
+  "tagline": "All in one YouTube channel",
+  "logo": "assets/brand/android_tamilan_logo.png",
+  "banner": "assets/brand/android_tamilan_banner.jpg",
+  "logo_note": "Logo cut from a 155px avatar screenshot (upscaled); banner downloaded from the channel (1707x282, user-provided link, 2026-11-30).",
+  "colors": { "primary": "#FF3D9A", "glow": "rgba(255,61,154,0.6)", "background": "#080307", "text": "#FFFFFF" },
+  "colors_note": "primary = banner neon magenta (sampled #D9619D, brightened for video)"
+}

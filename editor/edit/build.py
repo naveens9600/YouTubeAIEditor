@@ -18,12 +18,12 @@ from PIL import Image
 
 from editor.edit import geometry as geo
 from editor.edit.captions import apply_corrections, group_captions
-from editor.edit.cuts import TimeMap, keep_segments, place, quiet_ranges
+from editor.edit.cuts import TimeMap, apply_demos, keep_segments, place, quiet_ranges
 from editor.grade import auto_grade
 from editor.media import console
 from editor.project import ROOT, Project, read_json, write_json
-from editor.timeline import (AudioSettings, Canvas, Caption, ExportSettings, Highlight, LayoutClip, Music, Sfx,
-                             SourceInfo, Timeline, Title, Word, Zoom)
+from editor.timeline import (AssetPiece, AudioSettings, Blur, Canvas, Caption, ExportSettings, Highlight, LayoutClip,
+                             Music, Sfx, SourceInfo, Timeline, Title, Word, Zoom)
 
 
 def media_snr(audio: dict) -> float:
@@ -37,6 +37,28 @@ ZOOM_CYCLE = [1.0, 1.14, 1.06, 1.2]
 
 def load_style(style_id: str) -> dict:
     return read_json(ROOT / "styles" / f"{style_id}.json")
+
+
+def _brand_props(proj: Project, brand: dict) -> dict:
+    banner = None
+    if brand.get("banner") and (ROOT / brand["banner"]).exists():
+        dst = proj.work / "brand_banner.jpg"
+        dst.write_bytes((ROOT / brand["banner"]).read_bytes())
+        banner = "work/brand_banner.jpg"
+    c = brand.get("colors", {})
+    return {"channel": brand.get("channel"), "handle": brand.get("handle"), "banner": banner,
+            "primary": c.get("primary", "#E11D2E"), "glow": c.get("glow", "rgba(225,29,46,0.6)")}
+
+
+def _brand_logo(proj: Project, brand: dict) -> str | None:
+    """Copy the channel logo into the project (Remotion serves files from the project folder)."""
+    if not brand.get("logo") or not (ROOT / brand["logo"]).exists():
+        return None
+    dst = proj.work / "brand_logo.png"
+    src = ROOT / brand["logo"]
+    if not dst.exists() or dst.stat().st_mtime < src.stat().st_mtime:
+        dst.write_bytes(src.read_bytes())
+    return "work/brand_logo.png"
 
 
 def _grade(proj: Project, vsum: dict, plan: dict) -> dict:
@@ -57,7 +79,7 @@ def _grade(proj: Project, vsum: dict, plan: dict) -> dict:
         from editor.media import run
         full[0].parent.mkdir(parents=True, exist_ok=True)
         dur = read_json(proj.work / "media.json")["duration"]
-        src = proj.dir / proj.load()["sources"][0]
+        src = proj.dir / read_json(proj.work / "media.json")["source"]
         for i, p in enumerate(full):
             t = dur * (i + 0.5) / len(full)
             run(["ffmpeg", "-y", "-ss", f"{t:.2f}", "-i", str(src), "-frames:v", "1",
@@ -107,6 +129,17 @@ def build(proj: Project) -> Timeline:
     for s in transcript["segments"]:
         seg_first_idx.add(n)
         n += len(s["words"])
+    # Whisper sometimes emits overlapping/duplicate segments: keep words in time order, drop overlaps.
+    raw_words = sorted(raw_words, key=lambda w: w["start"])
+    dedup = []
+    for w in raw_words:
+        if dedup and w["start"] < dedup[-1]["end"] - 0.05:
+            continue
+        dedup.append(w)
+    if len(dedup) != len(raw_words):
+        seg_starts = {s["start"] for s in transcript["segments"]}
+        seg_first_idx = {i for i, w in enumerate(dedup) if any(abs(w["start"] - x) < 0.01 for x in seg_starts)}
+    raw_words = dedup
     words, corr_log = apply_corrections(raw_words, corrections)
     if len(words) != len(raw_words):
         seg_first_idx = set()   # indices shifted; fall back to gap-based breaks
@@ -119,23 +152,46 @@ def build(proj: Project) -> Timeline:
                          pace["trim_gaps_longer_than_s"])
     keeps = keep_segments(media["duration"], quiet, speech_start=words[0]["start"], speech_end=words[-1]["end"],
                           pad=pace["keep_breath_s"])
-    segments = place(keeps)
+    # Plan-level removals (retakes, mistakes) in source seconds.
+    for a_, b_ in plan.get("remove", []):
+        new = []
+        for s_, e_ in keeps:
+            if e_ <= a_ or s_ >= b_:
+                new.append((s_, e_))
+                continue
+            if s_ < a_:
+                new.append((s_, a_))
+            if e_ > b_:
+                new.append((b_, e_))
+        keeps = new
+    full = style.get("format") == "full"
+    brand_path = ROOT / "assets" / "brand" / "brand.json"
+    brand = read_json(brand_path) if brand_path.exists() else {}
+    segments = place(apply_demos(keeps, plan.get("demos", [])))
     tm = TimeMap(segments)
-    dur = round(tm.duration, 3)
+    content_end = round(tm.duration, 3)
+    end_cfg = plan.get("end_screen") if full else None
+    dur = round(content_end + (style.get("end_screen", {}).get("duration_s", 15) if end_cfg is not None else 0), 3)
     cuts = tm.cut_points()
 
     # ---- captions -------------------------------------------------------------
     emph = {e.lower() for e in plan.get("emphasis_words", [])}
     out_words = []
+    muted = [d["src"] for d in plan.get("demos", []) if d.get("mute", True)]
     for w in words:
+        if any(a_ <= w["start"] < b_ for a_, b_ in muted):
+            continue          # sped-up silent demo: no subtitles for muted audio
         s, e = tm(w["start"]), tm(w["end"])
         if e - s < 0.04:
+            if w["end"] - w["start"] >= 0.08:
+                continue      # word lies in cut silence (usually a hallucination): drop it
             e = s + 0.04
         out_words.append(Word(start=s, end=round(e, 3), text=w["word"],
                               emphasis=w["word"].strip(".,!?").lower() in emph))
     cap_cfg = style["captions"]
-    captions = group_captions(out_words, max_words=cap_cfg["words_per_caption"][1],
-                              max_chars=cap_cfg["max_chars_per_line"] + 4, breaks=seg_first_idx)
+    max_chars = cap_cfg["max_chars_per_line"] * cap_cfg.get("lines", 1) + 4
+    captions = group_captions([w for w in out_words if w.start < content_end],
+                              max_words=cap_cfg["words_per_caption"][1], max_chars=max_chars, breaks=seg_first_idx)
 
     # ---- layouts from plan beats ---------------------------------------------
     face = {"cx": vsum["face_cx_median"], "cy": vsum["face_cy_median"], "h": vsum["face_h_median"],
@@ -152,20 +208,27 @@ def build(proj: Project) -> Timeline:
 
     for b in beats:
         bs = _snap(tm(b["src"][0]), cuts + [0.0], tol)
-        be = _snap(tm(b["src"][1]), cuts + [dur], tol)
-        bs, be = max(bs, t), min(be, dur)
+        be = _snap(tm(b["src"][1]), cuts + [content_end], tol)
+        bs, be = max(bs, t), min(be, content_end)
         # Never leave a sliver of face between beats / at the very start or end.
         if bs - t < pace["min_shot_s"]:
             bs = t
-        if dur - be < pace["min_shot_s"]:
-            be = dur
+        if content_end - be < pace["min_shot_s"]:
+            be = content_end
         if be - bs < pace["min_shot_s"]:
             warnings.append(f"beat {b['src']} too short after cuts; skipped")
             continue
         head(t, bs)
         clip = LayoutClip(start=round(bs, 3), end=round(be, 3), layout=b["layout"],
-                          transition_in=b.get("transition_in", "whip_blur"), note=b.get("note"),
-                          card_bg=b.get("card_bg"))
+                          transition_in=b.get("transition_in", "slide_left" if full else "whip_blur"),
+                          note=b.get("note"), card_bg=b.get("card_bg"), panel_title=b.get("title"),
+                          panel_subtitle=b.get("subtitle"),
+                          panel_kicker=b.get("kicker", brand.get("channel", "").upper() if b["layout"] == "intro_card" else None))
+        if full:
+            _full_beat(clip, b, proj, plan, tm, segments, face, sw, sh, cw, ch)
+            clips.append(clip)
+            t = be
+            continue
         if b.get("asset"):
             p = proj.dir / b["asset"]
             if not p.exists():
@@ -198,7 +261,16 @@ def build(proj: Project) -> Timeline:
             clip.video_crop = geo.bubble_face_crop(face, sw, sh)
         clips.append(clip)
         t = be
-    head(t, dur)
+    head(t, content_end)
+    if end_cfg is not None:
+        logo = _brand_logo(proj, brand)
+        if not logo:
+            from editor.thumbnail import best_face_frame
+            logo, _ = best_face_frame(proj)
+        clips.append(LayoutClip(start=content_end, end=dur, layout="end_screen", transition_in="slide_left",
+                                still=logo, panel_title=end_cfg.get("title", "Subscribe"),
+                                panel_subtitle=end_cfg.get("subtitle", brand.get("handle")),
+                                panel_kicker=end_cfg.get("kicker", brand.get("channel")), note="end screen"))
     # first clip never gets a transition
     if clips:
         clips[0].transition_in = "cut"
@@ -234,7 +306,8 @@ def build(proj: Project) -> Timeline:
                 pruned.append(p)
         for i, p in enumerate(pruned):
             e = pruned[i + 1] if i + 1 < len(pruned) else c.end
-            s = ZOOM_CYCLE[k % len(ZOOM_CYCLE)]
+            zc = pace.get("zoom_cycle", ZOOM_CYCLE)
+            s = zc[k % len(zc)]
             k += 1
             # Long holds get a slow push so the frame keeps breathing.
             to = round(s * 1.04, 3) if e - p > 2.2 else s
@@ -311,6 +384,9 @@ def build(proj: Project) -> Timeline:
         return [r for tm_ in times for r in protected(tm_)]
 
     for title in titles:
+        if full:      # full format: titles live in the top band over the presenter
+            title.y = style["keyword_title"]["position_y"]
+            continue
         prot = protected_span(title.start, title.end)
         for y in (0.16, 0.42, 0.50, 0.30):
             r = (0.08, y - TITLE_H / 2, 0.79, TITLE_H)
@@ -321,13 +397,17 @@ def build(proj: Project) -> Timeline:
             warnings.append(f"title '{title.primary}' @ {title.start}s overlaps protected area")
 
     # Candidates: (y, x_centre, width). Narrow ones sit beside the face bubble and may wrap.
-    full = lambda y: (y, 0.5, 0.81)  # noqa: E731
-    by_layout = {"talking_head_full": [full(0.66), full(0.74), full(0.58)],
-                 "split_proof": [full(geo.SPLIT_Y), full(0.48), full(0.62)],
-                 "fullscreen_proof": [full(0.72), full(0.62), full(0.30)],
-                 "proof_with_bubble": [(0.70, 0.645, 0.45), full(0.72), full(0.30)],
-                 "graphic_card": [full(0.74), full(0.70)]}
+    fw = lambda y: (y, 0.5, 0.81)  # noqa: E731
+    by_layout = {"talking_head_full": [fw(0.66), fw(0.74), fw(0.58)],
+                 "split_proof": [fw(geo.SPLIT_Y), fw(0.48), fw(0.62)],
+                 "fullscreen_proof": [fw(0.72), fw(0.62), fw(0.30)],
+                 "proof_with_bubble": [(0.70, 0.645, 0.45), fw(0.72), fw(0.30)],
+                 "graphic_card": [fw(0.74), fw(0.70)]}
     for cap in captions:
+        if full:      # full format: classic bottom subtitles, same place every time
+            pos = style["captions"]["position"]
+            cap.y, cap.x, cap.w = pos["y"], pos["x"], pos["w"]
+            continue
         # Place by the layout the caption mostly lives in (a caption may start a few frames
         # before a cut it wasn't split at).
         mid = (cap.start + cap.end) / 2
@@ -367,7 +447,10 @@ def build(proj: Project) -> Timeline:
     # ---- report -----------------------------------------------------------------
     events = sorted({0.0, dur, *[c.start for c in clips], *[z.start for z in zooms],
                      *[t.start for t in titles], *[h.start for c in clips for h in c.highlights]})
-    max_static = max((b - a for a, b in zip(events, events[1:])), default=dur)
+    moving = [(c.start, c.end) for c in clips if c.asset_kind == "video" or c.layout in ("end_screen", "intro_card")]
+    gaps_ = [(a, b) for a, b in zip(events, events[1:])
+             if not any(ms <= a and b <= me + 1e-6 for ms, me in moving)]   # playing video isn't static
+    max_static = max((b - a for a, b in gaps_), default=0.0)
     if max_static > pace["max_static_s"]:
         warnings.append(f"longest static stretch {max_static:.2f}s > {pace['max_static_s']}s")
     share: dict[str, float] = {}
@@ -383,12 +466,14 @@ def build(proj: Project) -> Timeline:
     }
 
     tl = Timeline(
+        format="full" if full else "short", content_end=content_end if full else None,
         project=proj.name, style=style["id"], canvas=Canvas(width=cw, height=ch, fps=fps),
-        source=SourceInfo(path=cfg["sources"][0], duration=media["duration"], fps=media["fps"],
+        source=SourceInfo(path=media["source"], duration=media["duration"], fps=media["fps"],
                           width=sw, height=sh, face=face),
         duration=dur, segments=segments, captions=captions, layouts=clips, zooms=zooms,
         titles=titles, sfx=sfx, export=ExportSettings(width=cw, height=ch, fps=fps), report=report,
         grade=_grade(proj, vsum, plan),
+        brand=_brand_props(proj, brand) if full else {},
         music=Music(file=plan.get("music", {}).get("file"),
                     gain_db=style["audio"]["music"]["bed_db_under_voice"]),
         audio=AudioSettings(target_lufs=style["audio"]["target_lufs"],
@@ -421,3 +506,43 @@ def _report_md(tl: Timeline) -> str:
         txt = " ".join(f"**{w.text}**" if w.emphasis else w.text for w in c.words)
         L.append(f"- `{c.start:5.2f}–{c.end:5.2f}` y={c.y:.2f} {txt}")
     return "\n".join(L) + "\n"
+
+
+def _full_beat(clip: LayoutClip, b: dict, proj: Project, plan: dict, tm: TimeMap, segments: list,
+               face: dict, sw: int, sh: int, cw: int, ch: int) -> None:
+    """Fill a full-format (16:9) layout clip: presenter crop, video/image asset, sync pieces, blurs."""
+    panel_w = 0.56
+    if clip.layout in ("phone_demo", "topic_split"):
+        clip.video_crop = geo.face_crop_for_region(face, sw, sh, (1 - panel_w) * cw, ch, face_frac=0.30, face_y=0.36)
+    elif clip.layout == "intro_card":
+        clip.video_crop = geo.face_crop_for_region(face, sw, sh, 0.42 * cw, 0.62 * ch, face_frac=0.36, face_y=0.40)
+    if not b.get("asset"):
+        return
+    p = proj.dir / b["asset"]
+    if not p.exists():
+        raise FileNotFoundError(f"Beat asset missing: {p}")
+    clip.asset = b["asset"]
+    if p.suffix.lower() in (".mp4", ".mov", ".mkv", ".webm", ".m4v"):
+        from editor.media import media_info
+        info = media_info(p)
+        clip.asset_kind, clip.asset_size = "video", (info.width, info.height)
+        offset = float(plan.get("sync", {}).get(b["asset"], 0.0))   # asset_t = src_t - offset
+        extra = float(b.get("asset_shift", 0.0))
+        # Never play past this asset time (e.g. lock screen / OTP notification at the end).
+        limit = min(info.duration, float(plan.get("asset_limit", {}).get(b["asset"], info.duration)))
+        for sg in segments:
+            s_, e_ = max(sg.out_start, clip.start), min(sg.out_end, clip.end)
+            if e_ - s_ < 1 / 30:
+                continue
+            a_in = tm.to_src(s_) - offset + extra
+            if a_in < 0 or a_in >= limit:
+                continue
+            e_ = min(e_, s_ + (limit - a_in) / sg.speed)
+            clip.pieces.append(AssetPiece(start=round(s_, 3), end=round(e_, 3), asset_in=round(a_in, 3),
+                                          rate=sg.speed))
+        if not clip.pieces:
+            raise ValueError(f"Beat {b['src']} has no usable footage from {b['asset']} (check sync/asset_limit)")
+        clip.blurs = [Blur(rect=tuple(x["rect"]), start=x.get("start", 0), end=x.get("end", 1e9),
+                           label=x.get("label")) for x in plan.get("blurs", {}).get(b["asset"], [])]
+    else:
+        clip.asset_size = Image.open(p).size

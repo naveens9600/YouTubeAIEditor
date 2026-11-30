@@ -43,6 +43,7 @@ export const RemotionRoot: React.FC = () => {
         height={1920}
         fps={30}
         durationInFrames={1}
+        calculateMetadata={({ props }: { props: ThumbProps }) => ({ width: props.W ?? 1080, height: props.H ?? 1920 })}
         defaultProps={{
           variant: "face", face: "work/thumb/face.png", srcW: 1080, srcH: 1920,
           faceBox: { cx: 0.5, cy: 0.2, h: 0.18 }, kicker: "Title", line1: "BIG", line2: "TEXT",

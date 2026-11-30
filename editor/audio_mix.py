@@ -93,7 +93,8 @@ def mix(proj: Project, tl: Timeline, voice: Path, *, music_mood: str | None = No
         chain.append("afftdn=nr=10:nf=-45")
     chain += [f"equalizer=f=3500:t=q:w=1.2:g={a.presence_db}",
               f"acompressor=threshold=-20dB:ratio={a.compressor_ratio}:attack=5:release=90:makeup=1",
-              "aformat=sample_rates=48000:channel_layouts=stereo"]
+              "aformat=sample_rates=48000:channel_layouts=stereo",
+              f"apad=whole_dur={dur:.3f}"]      # end screen: voice track continues as silence
     f.append(f"[0:a]{','.join(chain)},asplit=2[voice][key]")
     mix_ins = ["[voice]"]
 

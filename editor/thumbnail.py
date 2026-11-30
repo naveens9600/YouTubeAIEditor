@@ -20,7 +20,7 @@ def best_face_frame(proj: Project, n_candidates: int = 8) -> tuple[str, float]:
     """Extract full-res candidates around strong samples; return (project-relative png, time)."""
     vis = read_json(proj.work / "analysis" / "visual.json")["samples"]
     dur = read_json(proj.work / "media.json")["duration"]
-    src = proj.dir / proj.load()["sources"][0]
+    src = proj.dir / read_json(proj.work / "media.json")["source"]
     cand = [s for s in vis if "face" in s and 1.0 < s["t"] < dur - 1.0]
     cand.sort(key=lambda s: s["sharpness"] * s["face"]["h"] / (1 + s["motion"]), reverse=True)
     out_dir = proj.work / "thumb"
@@ -60,7 +60,7 @@ def thumbnail_props(proj: Project) -> dict:
     proof = next((c for c in tl["layouts"] if c.get("asset") and c["layout"] == "proof_with_bubble"), None) \
         or next((c for c in tl["layouts"] if c.get("asset")), None)
     face = tl["source"]["face"]
-    return {
+    out = {
         "face": face_path,
         "faceTime": t,
         "srcW": tl["source"]["width"], "srcH": tl["source"]["height"],
@@ -74,6 +74,18 @@ def thumbnail_props(proj: Project) -> dict:
         "proofSize": proof.get("asset_size") if proof else None,
         "blur": th.get("blur", [h["rect"] for h in (proof or {}).get("highlights", [])[:1]]),
     }
+    if tl.get("format") == "full":
+        out["W"], out["H"] = 1280, 720
+        # Proof = a frame of the screen recording (personal-data blurs active at that moment).
+        vid = next((c for c in tl["layouts"] if c.get("asset_kind") == "video"), None)
+        pt = th.get("proof_time")
+        if vid and pt is not None:
+            png = proj.work / "thumb" / "proof.png"
+            run(["ffmpeg", "-y", "-ss", f"{pt}", "-i", str(proj.dir / vid["asset"]), "-frames:v", "1", str(png)])
+            out["proof"] = png.relative_to(proj.dir).as_posix()
+            out["proofSize"] = vid["asset_size"]
+            out["blur"] = [b["rect"] for b in vid.get("blurs", []) if b["start"] <= pt < b["end"]] + th.get("blur", [])
+    return out
 
 
 def render_thumbnails(proj: Project) -> list:
@@ -83,8 +95,9 @@ def render_thumbnails(proj: Project) -> list:
 
     props = thumbnail_props(proj)
     outs = []
+    wide = "W" in props
     for variant in ("face", "proof"):
-        p = dict(props, variant=variant)
+        p = dict(props, variant=f"{variant}_wide" if wide else variant)
         pf = proj.work / "thumb" / f"props_{variant}.json"
         write_json(pf, p)
         out = proj.output / f"{proj.name}_thumb_{'A' if variant == 'face' else 'B'}_{variant}.jpg"

@@ -1,5 +1,6 @@
 {
   "version": 1,
+  "format": "short",
   "project": "01-short",
   "style": "tamil-tech-mix",
   "canvas": {
@@ -21,78 +22,103 @@
     }
   },
   "duration": 27.54,
+  "content_end": null,
   "segments": [
     {
       "src_start": 0.34,
       "src_end": 0.46,
       "out_start": 0.0,
-      "out_end": 0.12
+      "out_end": 0.12,
+      "speed": 1.0,
+      "mute": false
     },
     {
       "src_start": 0.79,
       "src_end": 4.11,
       "out_start": 0.12,
-      "out_end": 3.44
+      "out_end": 3.44,
+      "speed": 1.0,
+      "mute": false
     },
     {
       "src_start": 4.39,
       "src_end": 7.11,
       "out_start": 3.44,
-      "out_end": 6.16
+      "out_end": 6.16,
+      "speed": 1.0,
+      "mute": false
     },
     {
       "src_start": 7.19,
       "src_end": 9.36,
       "out_start": 6.16,
-      "out_end": 8.33
+      "out_end": 8.33,
+      "speed": 1.0,
+      "mute": false
     },
     {
       "src_start": 9.49,
       "src_end": 10.56,
       "out_start": 8.33,
-      "out_end": 9.4
+      "out_end": 9.4,
+      "speed": 1.0,
+      "mute": false
     },
     {
       "src_start": 10.64,
       "src_end": 13.86,
       "out_start": 9.4,
-      "out_end": 12.62
+      "out_end": 12.62,
+      "speed": 1.0,
+      "mute": false
     },
     {
       "src_start": 14.04,
       "src_end": 15.06,
       "out_start": 12.62,
-      "out_end": 13.64
+      "out_end": 13.64,
+      "speed": 1.0,
+      "mute": false
     },
     {
       "src_start": 15.24,
       "src_end": 15.91,
       "out_start": 13.64,
-      "out_end": 14.31
+      "out_end": 14.31,
+      "speed": 1.0,
+      "mute": false
     },
     {
       "src_start": 16.14,
       "src_end": 18.36,
       "out_start": 14.31,
-      "out_end": 16.53
+      "out_end": 16.53,
+      "speed": 1.0,
+      "mute": false
     },
     {
       "src_start": 18.44,
       "src_end": 22.86,
       "out_start": 16.53,
-      "out_end": 20.95
+      "out_end": 20.95,
+      "speed": 1.0,
+      "mute": false
     },
     {
       "src_start": 23.04,
       "src_end": 29.11,
       "out_start": 20.95,
-      "out_end": 27.02
+      "out_end": 27.02,
+      "speed": 1.0,
+      "mute": false
     },
     {
       "src_start": 29.29,
       "src_end": 29.81,
       "out_start": 27.02,
-      "out_end": 27.54
+      "out_end": 27.54,
+      "speed": 1.0,
+      "mute": false
     }
   ],
   "captions": [
@@ -1010,7 +1036,14 @@
       ],
       "transition_in": "cut",
       "card_bg": null,
-      "note": "HOOK: success screen + face bubble"
+      "note": "HOOK: success screen + face bubble",
+      "asset_kind": "image",
+      "pieces": [],
+      "blurs": [],
+      "panel_title": null,
+      "panel_subtitle": null,
+      "panel_kicker": null,
+      "still": null
     },
     {
       "start": 3.44,
@@ -1033,7 +1066,14 @@
       "highlights": [],
       "transition_in": "whip_blur",
       "card_bg": null,
-      "note": null
+      "note": null,
+      "asset_kind": "image",
+      "pieces": [],
+      "blurs": [],
+      "panel_title": null,
+      "panel_subtitle": null,
+      "panel_kicker": null,
+      "still": null
     },
     {
       "start": 4.69,
@@ -1087,7 +1127,14 @@
       ],
       "transition_in": "whip_blur",
       "card_bg": null,
-      "note": "open link, enter mobile number"
+      "note": "open link, enter mobile number",
+      "asset_kind": "image",
+      "pieces": [],
+      "blurs": [],
+      "panel_title": null,
+      "panel_subtitle": null,
+      "panel_kicker": null,
+      "still": null
     },
     {
       "start": 8.33,
@@ -1136,7 +1183,14 @@
       ],
       "transition_in": "slide_up",
       "card_bg": null,
-      "note": "tap Get My Coupon"
+      "note": "tap Get My Coupon",
+      "asset_kind": "image",
+      "pieces": [],
+      "blurs": [],
+      "panel_title": null,
+      "panel_subtitle": null,
+      "panel_kicker": null,
+      "still": null
     },
     {
       "start": 9.4,
@@ -1207,7 +1261,14 @@
       ],
       "transition_in": "whip_blur",
       "card_bg": null,
-      "note": "redeem code appears, Avail button"
+      "note": "redeem code appears, Avail button",
+      "asset_kind": "image",
+      "pieces": [],
+      "blurs": [],
+      "panel_title": null,
+      "panel_subtitle": null,
+      "panel_kicker": null,
+      "still": null
     },
     {
       "start": 12.62,
@@ -1256,7 +1317,14 @@
       ],
       "transition_in": "whip_blur",
       "card_bg": null,
-      "note": "enter code, Continue"
+      "note": "enter code, Continue",
+      "asset_kind": "image",
+      "pieces": [],
+      "blurs": [],
+      "panel_title": null,
+      "panel_subtitle": null,
+      "panel_kicker": null,
+      "still": null
     },
     {
       "start": 14.31,
@@ -1279,7 +1347,14 @@
       "highlights": [],
       "transition_in": "whip_blur",
       "card_bg": null,
-      "note": null
+      "note": null,
+      "asset_kind": "image",
+      "pieces": [],
+      "blurs": [],
+      "panel_title": null,
+      "panel_subtitle": null,
+      "panel_kicker": null,
+      "still": null
     },
     {
       "start": 16.53,
@@ -1312,7 +1387,14 @@
       "highlights": [],
       "transition_in": "whip_blur",
       "card_bg": "#FAF9FA",
-      "note": "PAYOFF: 1 month free"
+      "note": "PAYOFF: 1 month free",
+      "asset_kind": "image",
+      "pieces": [],
+      "blurs": [],
+      "panel_title": null,
+      "panel_subtitle": null,
+      "panel_kicker": null,
+      "still": null
     },
     {
       "start": 20.95,
@@ -1335,7 +1417,14 @@
       "highlights": [],
       "transition_in": "whip_blur",
       "card_bg": null,
-      "note": null
+      "note": null,
+      "asset_kind": "image",
+      "pieces": [],
+      "blurs": [],
+      "panel_title": null,
+      "panel_subtitle": null,
+      "panel_kicker": null,
+      "still": null
     }
   ],
   "zooms": [

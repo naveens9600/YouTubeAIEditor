@@ -2,7 +2,9 @@ import { AbsoluteFill, Img, staticFile } from "remotion";
 import { COLORS, FONT, outline } from "../theme";
 
 export type ThumbProps = {
-  variant: "face" | "proof";
+  variant: "face" | "proof" | "face_wide" | "proof_wide";
+  W?: number;
+  H?: number;
   face: string;
   srcW: number;
   srcH: number;
@@ -102,4 +104,65 @@ const ProofStyle: React.FC<ThumbProps> = (p) => {
   );
 };
 
-export const Thumbnail: React.FC<ThumbProps> = (p) => (p.variant === "proof" ? <ProofStyle {...p} /> : <FaceStyle {...p} />);
+/** 16:9 A: big hook text on the left, presenter large on the right. */
+const FaceWide: React.FC<ThumbProps> = (p) => {
+  const w = p.W ?? 1280;
+  const h = p.H ?? 720;
+  return (
+    <AbsoluteFill style={{ background: "#0B0B0F", fontFamily: FONT }}>
+      <div style={{ position: "absolute", left: w * 0.40, top: 0, width: w * 0.60, height: h, overflow: "hidden" }}>
+        <div style={{ position: "absolute", inset: 0, filter: "contrast(1.08) saturate(1.15)" }}>
+          <FaceCrop p={p} boxW={w * 0.60} boxH={h} fx={0.5} fy={0.40} fh={0.50} />
+        </div>
+        <div style={{ position: "absolute", inset: 0, background: "linear-gradient(90deg, #0B0B0F 0%, rgba(11,11,15,0) 35%)" }} />
+      </div>
+      <AbsoluteFill style={{ boxShadow: `inset 0 0 0 10px ${p.accent}` }} />
+      <div style={{ position: "absolute", left: w * 0.05, top: h * 0.10, width: w * 0.50 }}>
+        <span style={{ fontWeight: 900, fontSize: fit(p.kicker, 58, 14), color: "#fff", padding: "6px 20px", background: COLORS.red, borderRadius: 12 }}>{p.kicker}</span>
+        <div style={{ marginTop: 26, fontWeight: 900, fontSize: fit(p.line1, 150, 7), lineHeight: 0.95, color: COLORS.yellow,
+          textShadow: `${outline(7)}, 0 0 30px rgba(255,212,0,0.5)` }}>{p.line1}</div>
+        <div style={{ fontWeight: 900, fontSize: fit(p.line2, 170, 6), lineHeight: 0.95, color: p.accent,
+          textShadow: `${outline(8)}, 0 0 40px ${p.accent}` }}>{p.line2}</div>
+        {p.badge ? <div style={{ marginTop: 22 }}><Badge text={p.badge} color={COLORS.white} /></div> : null}
+      </div>
+    </AbsoluteFill>
+  );
+};
+
+/** 16:9 B: tilted phone screenshot on the left, hook text + face bubble on the right. */
+const ProofWide: React.FC<ThumbProps> = (p) => {
+  const w = p.W ?? 1280;
+  const h = p.H ?? 720;
+  const ph = h * 0.86;
+  const pw = p.proofSize ? (ph * p.proofSize[0]) / p.proofSize[1] : ph * 0.45;
+  const bubble = h * 0.36;
+  return (
+    <AbsoluteFill style={{ background: "linear-gradient(135deg, #FFFFFF 0%, #FFF3F3 55%, #FFE3E5 100%)", fontFamily: FONT }}>
+      <AbsoluteFill style={{ backgroundImage: "radial-gradient(rgba(0,0,0,0.07) 3px, transparent 3px)", backgroundSize: "40px 40px" }} />
+      {p.proof ? (
+        <div style={{ position: "absolute", left: w * 0.07, top: (h - ph) / 2, width: pw, height: ph, transform: "rotate(-5deg)",
+          borderRadius: 30, overflow: "hidden", border: "10px solid #111", boxShadow: "0 30px 70px rgba(0,0,0,0.35)" }}>
+          <Img src={staticFile(p.proof)} style={{ width: "100%", height: "100%", display: "block" }} />
+          {p.blur.map((r, i) => (
+            <div key={i} style={{ position: "absolute", left: `${r[0] * 100}%`, top: `${r[1] * 100}%`, width: `${r[2] * 100}%`,
+              height: `${r[3] * 100}%`, backdropFilter: "blur(14px)", background: "rgba(225,228,232,0.75)", borderRadius: 8 }} />
+          ))}
+        </div>
+      ) : null}
+      <div style={{ position: "absolute", left: w * 0.40, top: h * 0.08, width: w * 0.56 }}>
+        <div style={{ fontWeight: 900, fontSize: fit(p.kicker, 76, 12), color: COLORS.ink }}>{p.kicker}</div>
+        <div style={{ fontWeight: 900, fontSize: fit(p.line1, 130, 8), lineHeight: 0.95, color: COLORS.red, marginTop: 6 }}>{p.line1}</div>
+        <div style={{ fontWeight: 900, fontSize: fit(p.line2, 130, 8), lineHeight: 0.95, color: COLORS.ink }}>{p.line2}</div>
+        {p.badge ? <div style={{ marginTop: 18 }}><Badge text={p.badge} color={COLORS.yellow} /></div> : null}
+      </div>
+      <div style={{ position: "absolute", right: w * 0.05, bottom: h * 0.06, width: bubble, height: bubble, borderRadius: "50%", overflow: "hidden",
+        border: "10px solid #fff", boxShadow: "0 20px 50px rgba(0,0,0,0.35)" }}>
+        <FaceCrop p={p} boxW={bubble - 20} boxH={bubble - 20} fx={0.5} fy={0.45} fh={0.5} />
+      </div>
+    </AbsoluteFill>
+  );
+};
+
+export const Thumbnail: React.FC<ThumbProps> = (p) =>
+  p.variant === "proof" ? <ProofStyle {...p} /> : p.variant === "face_wide" ? <FaceWide {...p} /> :
+  p.variant === "proof_wide" ? <ProofWide {...p} /> : <FaceStyle {...p} />;

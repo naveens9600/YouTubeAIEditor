@@ -1,0 +1,84 @@
+{
+  "id": "tamil-tech-long",
+  "version": 1,
+  "format": "full",
+  "description": "16:9 long-form style modelled on Tamil Tech - MrTT 'Tech News' (EvcMeUatSZg, viewed 2026-11-30): branded opener card with presenter in a tilted frame, presenter full-frame with 2-line Tamil subtitles at the bottom, and topic segments as a white left panel (big red/black title + screenshot/phone) with the presenter on the right.",
+  "derived_from": ["https://youtu.be/EvcMeUatSZg (sampled frames in browser)"],
+
+  "canvas": { "width": 1920, "height": 1080, "fps": 30 },
+
+  "safe_zones": {
+    "note": "Title-safe margins; YouTube player controls cover the bottom ~9% on hover, so subtitles sit just above.",
+    "top": 0.05, "bottom": 0.05, "right": 0.05, "left": 0.05
+  },
+
+  "pacing": {
+    "visual_change_every_s": [4.0, 7.0],
+    "max_static_s": 8.0,
+    "min_shot_s": 1.2,
+    "trim_gaps_longer_than_s": 0.35,
+    "keep_breath_s": 0.12,
+    "zoom_cycle": [1.0, 1.1, 1.0, 1.18],
+    "demo_speed": 4.0
+  },
+
+  "layouts": {
+    "intro_card": "Opener: presenter video in a tilted white-bordered frame on the right, kicker + big title + subtitle on the left over white/red; 3-6 s.",
+    "talking_head_full": "Presenter full frame; zoom cycles on jump cuts, slow pushes on long holds.",
+    "phone_demo": "Left 56% white panel: topic title (red/black) above a phone mockup playing the screen recording (blurs applied); right 44%: presenter crop.",
+    "topic_split": "Same as phone_demo with a still image instead of the phone.",
+    "end_screen": "Last 15 s: brand background, presenter photo + subscribe prompt on the left, two outlined 'watch next' slots on the right for YouTube end-screen elements."
+  },
+
+  "split": { "panel_w": 0.56, "panel_bg": "#FFFFFF", "presenter_face_y": 0.36 },
+
+  "captions": {
+    "mode": "subtitle",
+    "language": "ta",
+    "lines": 2,
+    "words_per_caption": [3, 9],
+    "max_chars_per_line": 34,
+    "font": { "family": "Noto Sans Tamil", "weight": 700, "size_px": 46 },
+    "fill": "#FFFFFF",
+    "box": "rgba(0,0,0,0.62)",
+    "active_word_color": "#FFD400",
+    "position": { "y": 0.885, "x": 0.5, "w": 0.70 }
+  },
+
+  "keyword_title": {
+    "font": { "family": "Poppins", "weight": 900, "size_px": 96 },
+    "primary": "#0B0B0F",
+    "secondary": "#E11D2E",
+    "position_y": 0.13,
+    "max_per_30s": 3
+  },
+
+  "highlight_box": { "color": "#E11D2E", "width_px": 8, "radius_px": 14, "draw_ms": 300 },
+
+  "palette": {
+    "accent_red": "#E11D2E",
+    "accent_yellow": "#FFD400",
+    "accent_green": "#22C55E",
+    "brand_teal": "#0E7C7B",
+    "panel": "#FFFFFF",
+    "ink": "#0B0B0F"
+  },
+
+  "transitions": { "default": "hard_cut", "on_layout_change": ["slide_left", "whip_blur"], "duration_ms": [200, 300] },
+
+  "motion": { "punch_in_scale": [1.08, 1.18], "ken_burns_scale": [1.0, 1.04] },
+
+  "audio": {
+    "target_lufs": -14.0,
+    "true_peak_dbtp": -1.5,
+    "music": { "bed_db_under_voice": -11, "duck_db": -8, "note": "long-form bed sits a little lower than Shorts" },
+    "sfx": { "whoosh": "layout changes", "pop": "titles", "click": "taps in demo", "ding": "savings/price beats", "level_db": -13, "min_gap_s": 2.5 }
+  },
+
+  "end_screen": { "duration_s": 15, "music_only": true },
+
+  "do_not": [
+    "Reuse any footage or audio from the reference video.",
+    "Show personal data from screen recordings (phone, address, email, OTP, order/bill numbers): blur or cut."
+  ]
+}

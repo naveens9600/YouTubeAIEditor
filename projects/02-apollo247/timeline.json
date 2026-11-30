@@ -1,0 +1,6347 @@
+{
+  "version": 1,
+  "format": "full",
+  "project": "02-apollo247",
+  "style": "tamil-tech-long",
+  "canvas": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30
+  },
+  "source": {
+    "path": "work/program.mov",
+    "duration": 313.866667,
+    "fps": 30.0,
+    "width": 1920,
+    "height": 1080,
+    "face": {
+      "cx": 0.2719,
+      "cy": 0.3241,
+      "h": 0.3185,
+      "w": 0.1792
+    }
+  },
+  "duration": 234.605,
+  "content_end": 219.605,
+  "segments": [
+    {
+      "src_start": 0.53,
+      "src_end": 18.82,
+      "out_start": 0.0,
+      "out_end": 18.29,
+      "speed": 1.0,
+      "mute": false
+    },
+    {
+      "src_start": 20.38,
+      "src_end": 24.07,
+      "out_start": 18.29,
+      "out_end": 21.98,
+      "speed": 1.0,
+      "mute": false
+    },
+    {
+      "src_start": 25.13,
+      "src_end": 27.92,
+      "out_start": 21.98,
+      "out_end": 24.77,
+      "speed": 1.0,
+      "mute": false
+    },
+    {
+      "src_start": 28.28,
+      "src_end": 29.92,
+      "out_start": 24.77,
+      "out_end": 26.41,
+      "speed": 1.0,
+      "mute": false
+    },
+    {
+      "src_start": 30.63,
+      "src_end": 33.52,
+      "out_start": 26.41,
+      "out_end": 29.3,
+      "speed": 1.0,
+      "mute": false
+    },
+    {
+      "src_start": 34.78,
+      "src_end": 38.02,
+      "out_start": 29.3,
+      "out_end": 32.54,
+      "speed": 1.0,
+      "mute": false
+    },
+    {
+      "src_start": 39.28,
+      "src_end": 41.72,
+      "out_start": 32.54,
+      "out_end": 34.98,
+      "speed": 1.0,
+      "mute": false
+    },
+    {
+      "src_start": 41.93,
+      "src_end": 48.62,
+      "out_start": 34.98,
+      "out_end": 41.67,
+      "speed": 1.0,
+      "mute": false
+    },
+    {
+      "src_start": 48.83,
+      "src_end": 50.07,
+      "out_start": 41.67,
+      "out_end": 42.91,
+      "speed": 1.0,
+      "mute": false
+    },
+    {
+      "src_start": 50.28,
+      "src_end": 50.67,
+      "out_start": 42.91,
+      "out_end": 43.3,
+      "speed": 1.0,
+      "mute": false
+    },
+    {
+      "src_start": 50.98,
+      "src_end": 52.22,
+      "out_start": 43.3,
+      "out_end": 44.54,
+      "speed": 1.0,
+      "mute": false
+    },
+    {
+      "src_start": 52.33,
+      "src_end": 53.57,
+      "out_start": 44.54,
+      "out_end": 45.78,
+      "speed": 1.0,
+      "mute": false
+    },
+    {
+      "src_start": 53.83,
+      "src_end": 58.27,
+      "out_start": 45.78,
+      "out_end": 50.22,
+      "speed": 1.0,
+      "mute": false
+    },
+    {
+      "src_start": 59.23,
+      "src_end": 63.37,
+      "out_start": 50.22,
+      "out_end": 54.36,
+      "speed": 1.0,
+      "mute": false
+    },
+    {
+      "src_start": 64.83,
+      "src_end": 67.17,
+      "out_start": 54.36,
+      "out_end": 56.7,
+      "speed": 1.0,
+      "mute": false
+    },
+    {
+      "src_start": 67.48,
+      "src_end": 67.87,
+      "out_start": 56.7,
+      "out_end": 57.09,
+      "speed": 1.0,
+      "mute": false
+    },
+    {
+      "src_start": 68.18,
+      "src_end": 68.67,
+      "out_start": 57.09,
+      "out_end": 57.58,
+      "speed": 1.0,
+      "mute": false
+    },
+    {
+      "src_start": 68.93,
+      "src_end": 70.22,
+      "out_start": 57.58,
+      "out_end": 58.87,
+      "speed": 1.0,
+      "mute": false
+    },
+    {
+      "src_start": 70.33,
+      "src_end": 72.52,
+      "out_start": 58.87,
+      "out_end": 61.06,
+      "speed": 1.0,
+      "mute": false
+    },
+    {
+      "src_start": 72.93,
+      "src_end": 78.32,
+      "out_start": 61.06,
+      "out_end": 66.45,
+      "speed": 1.0,
+      "mute": false
+    },
+    {
+      "src_start": 78.48,
+      "src_end": 79.52,
+      "out_start": 66.45,
+      "out_end": 67.49,
+      "speed": 1.0,
+      "mute": false
+    },
+    {
+      "src_start": 79.83,
+      "src_end": 87.42,
+      "out_start": 67.49,
+      "out_end": 75.08,
+      "speed": 1.0,
+      "mute": false
+    },
+    {
+      "src_start": 87.93,
+      "src_end": 89.22,
+      "out_start": 75.08,
+      "out_end": 76.37,
+      "speed": 1.0,
+      "mute": false
+    },
+    {
+      "src_start": 90.18,
+      "src_end": 91.67,
+      "out_start": 76.37,
+      "out_end": 77.86,
+      "speed": 1.0,
+      "mute": false
+    },
+    {
+      "src_start": 92.88,
+      "src_end": 93.17,
+      "out_start": 77.86,
+      "out_end": 78.15,
+      "speed": 1.0,
+      "mute": false
+    },
+    {
+      "src_start": 93.68,
+      "src_end": 94.52,
+      "out_start": 78.15,
+      "out_end": 78.99,
+      "speed": 1.0,
+      "mute": false
+    },
+    {
+      "src_start": 95.08,
+      "src_end": 95.77,
+      "out_start": 78.99,
+      "out_end": 79.68,
+      "speed": 1.0,
+      "mute": false
+    },
+    {
+      "src_start": 99.28,
+      "src_end": 99.67,
+      "out_start": 79.68,
+      "out_end": 80.07,
+      "speed": 1.0,
+      "mute": false
+    },
+    {
+      "src_start": 99.88,
+      "src_end": 100.22,
+      "out_start": 80.07,
+      "out_end": 80.41,
+      "speed": 1.0,
+      "mute": false
+    },
+    {
+      "src_start": 101.23,
+      "src_end": 101.82,
+      "out_start": 80.41,
+      "out_end": 81.0,
+      "speed": 1.0,
+      "mute": false
+    },
+    {
+      "src_start": 107.78,
+      "src_end": 111.27,
+      "out_start": 81.0,
+      "out_end": 84.49,
+      "speed": 1.0,
+      "mute": false
+    },
+    {
+      "src_start": 111.5,
+      "src_end": 117.0,
+      "out_start": 84.49,
+      "out_end": 86.323,
+      "speed": 3.0,
+      "mute": true
+    },
+    {
+      "src_start": 117.23,
+      "src_end": 120.72,
+      "out_start": 86.323,
+      "out_end": 89.813,
+      "speed": 1.0,
+      "mute": false
+    },
+    {
+      "src_start": 121.68,
+      "src_end": 121.97,
+      "out_start": 89.813,
+      "out_end": 90.103,
+      "speed": 1.0,
+      "mute": false
+    },
+    {
+      "src_start": 123.83,
+      "src_end": 124.27,
+      "out_start": 90.103,
+      "out_end": 90.543,
+      "speed": 1.0,
+      "mute": false
+    },
+    {
+      "src_start": 124.78,
+      "src_end": 131.37,
+      "out_start": 90.543,
+      "out_end": 97.133,
+      "speed": 1.0,
+      "mute": false
+    },
+    {
+      "src_start": 132.08,
+      "src_end": 143.12,
+      "out_start": 97.133,
+      "out_end": 108.173,
+      "speed": 1.0,
+      "mute": false
+    },
+    {
+      "src_start": 144.03,
+      "src_end": 149.22,
+      "out_start": 108.173,
+      "out_end": 113.363,
+      "speed": 1.0,
+      "mute": false
+    },
+    {
+      "src_start": 149.38,
+      "src_end": 160.52,
+      "out_start": 113.363,
+      "out_end": 124.503,
+      "speed": 1.0,
+      "mute": false
+    },
+    {
+      "src_start": 161.78,
+      "src_end": 163.37,
+      "out_start": 124.503,
+      "out_end": 126.093,
+      "speed": 1.0,
+      "mute": false
+    },
+    {
+      "src_start": 164.18,
+      "src_end": 168.22,
+      "out_start": 126.093,
+      "out_end": 130.133,
+      "speed": 1.0,
+      "mute": false
+    },
+    {
+      "src_start": 168.63,
+      "src_end": 168.92,
+      "out_start": 130.133,
+      "out_end": 130.423,
+      "speed": 1.0,
+      "mute": false
+    },
+    {
+      "src_start": 169.73,
+      "src_end": 171.27,
+      "out_start": 130.423,
+      "out_end": 131.963,
+      "speed": 1.0,
+      "mute": false
+    },
+    {
+      "src_start": 172.63,
+      "src_end": 172.92,
+      "out_start": 131.963,
+      "out_end": 132.253,
+      "speed": 1.0,
+      "mute": false
+    },
+    {
+      "src_start": 173.78,
+      "src_end": 179.67,
+      "out_start": 132.253,
+      "out_end": 138.143,
+      "speed": 1.0,
+      "mute": false
+    },
+    {
+      "src_start": 180.18,
+      "src_end": 187.62,
+      "out_start": 138.143,
+      "out_end": 145.583,
+      "speed": 1.0,
+      "mute": false
+    },
+    {
+      "src_start": 187.78,
+      "src_end": 190.37,
+      "out_start": 145.583,
+      "out_end": 148.173,
+      "speed": 1.0,
+      "mute": false
+    },
+    {
+      "src_start": 190.4,
+      "src_end": 200.5,
+      "out_start": 148.173,
+      "out_end": 150.698,
+      "speed": 4.0,
+      "mute": true
+    },
+    {
+      "src_start": 201.08,
+      "src_end": 204.82,
+      "out_start": 150.698,
+      "out_end": 154.438,
+      "speed": 1.0,
+      "mute": false
+    },
+    {
+      "src_start": 206.33,
+      "src_end": 208.42,
+      "out_start": 154.438,
+      "out_end": 156.528,
+      "speed": 1.0,
+      "mute": false
+    },
+    {
+      "src_start": 208.73,
+      "src_end": 209.0,
+      "out_start": 156.528,
+      "out_end": 156.798,
+      "speed": 1.0,
+      "mute": false
+    },
+    {
+      "src_start": 209.0,
+      "src_end": 233.4,
+      "out_start": 156.798,
+      "out_end": 162.898,
+      "speed": 4.0,
+      "mute": true
+    },
+    {
+      "src_start": 233.4,
+      "src_end": 234.5,
+      "out_start": 162.898,
+      "out_end": 163.998,
+      "speed": 1.0,
+      "mute": false
+    },
+    {
+      "src_start": 234.5,
+      "src_end": 241.7,
+      "out_start": 163.998,
+      "out_end": 166.398,
+      "speed": 3.0,
+      "mute": true
+    },
+    {
+      "src_start": 241.7,
+      "src_end": 243.77,
+      "out_start": 166.398,
+      "out_end": 168.468,
+      "speed": 1.0,
+      "mute": false
+    },
+    {
+      "src_start": 245.28,
+      "src_end": 245.67,
+      "out_start": 168.468,
+      "out_end": 168.858,
+      "speed": 1.0,
+      "mute": false
+    },
+    {
+      "src_start": 245.88,
+      "src_end": 247.2,
+      "out_start": 168.858,
+      "out_end": 170.178,
+      "speed": 1.0,
+      "mute": false
+    },
+    {
+      "src_start": 247.2,
+      "src_end": 253.4,
+      "out_start": 170.178,
+      "out_end": 172.245,
+      "speed": 3.0,
+      "mute": true
+    },
+    {
+      "src_start": 253.43,
+      "src_end": 254.82,
+      "out_start": 172.245,
+      "out_end": 173.635,
+      "speed": 1.0,
+      "mute": false
+    },
+    {
+      "src_start": 255.23,
+      "src_end": 256.92,
+      "out_start": 173.635,
+      "out_end": 175.325,
+      "speed": 1.0,
+      "mute": false
+    },
+    {
+      "src_start": 257.78,
+      "src_end": 259.22,
+      "out_start": 175.325,
+      "out_end": 176.765,
+      "speed": 1.0,
+      "mute": false
+    },
+    {
+      "src_start": 260.18,
+      "src_end": 265.27,
+      "out_start": 176.765,
+      "out_end": 181.855,
+      "speed": 1.0,
+      "mute": false
+    },
+    {
+      "src_start": 265.58,
+      "src_end": 272.62,
+      "out_start": 181.855,
+      "out_end": 188.895,
+      "speed": 1.0,
+      "mute": false
+    },
+    {
+      "src_start": 272.73,
+      "src_end": 280.17,
+      "out_start": 188.895,
+      "out_end": 196.335,
+      "speed": 1.0,
+      "mute": false
+    },
+    {
+      "src_start": 280.48,
+      "src_end": 282.02,
+      "out_start": 196.335,
+      "out_end": 197.875,
+      "speed": 1.0,
+      "mute": false
+    },
+    {
+      "src_start": 283.53,
+      "src_end": 284.87,
+      "out_start": 197.875,
+      "out_end": 199.215,
+      "speed": 1.0,
+      "mute": false
+    },
+    {
+      "src_start": 286.48,
+      "src_end": 288.12,
+      "out_start": 199.215,
+      "out_end": 200.855,
+      "speed": 1.0,
+      "mute": false
+    },
+    {
+      "src_start": 288.63,
+      "src_end": 290.12,
+      "out_start": 200.855,
+      "out_end": 202.345,
+      "speed": 1.0,
+      "mute": false
+    },
+    {
+      "src_start": 291.23,
+      "src_end": 296.47,
+      "out_start": 202.345,
+      "out_end": 207.585,
+      "speed": 1.0,
+      "mute": false
+    },
+    {
+      "src_start": 298.23,
+      "src_end": 304.97,
+      "out_start": 207.585,
+      "out_end": 214.325,
+      "speed": 1.0,
+      "mute": false
+    },
+    {
+      "src_start": 305.58,
+      "src_end": 308.17,
+      "out_start": 214.325,
+      "out_end": 216.915,
+      "speed": 1.0,
+      "mute": false
+    },
+    {
+      "src_start": 308.33,
+      "src_end": 309.57,
+      "out_start": 216.915,
+      "out_end": 218.155,
+      "speed": 1.0,
+      "mute": false
+    },
+    {
+      "src_start": 309.68,
+      "src_end": 311.13,
+      "out_start": 218.155,
+      "out_end": 219.605,
+      "speed": 1.0,
+      "mute": false
+    }
+  ],
+  "captions": [
+    {
+      "start": 0.0,
+      "end": 2.59,
+      "words": [
+        {
+          "start": 0.0,
+          "end": 0.35,
+          "text": "Hello",
+          "emphasis": false
+        },
+        {
+          "start": 0.35,
+          "end": 0.61,
+          "text": "friends,",
+          "emphasis": false
+        },
+        {
+          "start": 0.77,
+          "end": 1.23,
+          "text": "இதுதான்",
+          "emphasis": false
+        },
+        {
+          "start": 1.23,
+          "end": 1.31,
+          "text": "உங்கள்",
+          "emphasis": false
+        },
+        {
+          "start": 1.31,
+          "end": 1.49,
+          "text": "Android",
+          "emphasis": false
+        },
+        {
+          "start": 1.49,
+          "end": 1.67,
+          "text": "Tamilan",
+          "emphasis": false
+        },
+        {
+          "start": 1.67,
+          "end": 1.85,
+          "text": "YouTube",
+          "emphasis": false
+        },
+        {
+          "start": 1.85,
+          "end": 2.03,
+          "text": "Channel,",
+          "emphasis": false
+        },
+        {
+          "start": 2.19,
+          "end": 2.59,
+          "text": "நான்",
+          "emphasis": false
+        }
+      ],
+      "y": 0.885,
+      "x": 0.5,
+      "w": 0.7
+    },
+    {
+      "start": 2.59,
+      "end": 3.11,
+      "words": [
+        {
+          "start": 2.59,
+          "end": 3.11,
+          "text": "ஜெகதீசன்",
+          "emphasis": false
+        }
+      ],
+      "y": 0.885,
+      "x": 0.5,
+      "w": 0.7
+    },
+    {
+      "start": 3.11,
+      "end": 4.71,
+      "words": [
+        {
+          "start": 3.11,
+          "end": 3.59,
+          "text": "இன்று",
+          "emphasis": false
+        },
+        {
+          "start": 3.59,
+          "end": 3.79,
+          "text": "இந்த",
+          "emphasis": false
+        },
+        {
+          "start": 3.79,
+          "end": 3.99,
+          "text": "வீடியோல",
+          "emphasis": false
+        },
+        {
+          "start": 3.99,
+          "end": 4.07,
+          "text": "என்ன",
+          "emphasis": false
+        },
+        {
+          "start": 4.07,
+          "end": 4.45,
+          "text": "பார்க்கப்",
+          "emphasis": false
+        },
+        {
+          "start": 4.45,
+          "end": 4.71,
+          "text": "போறோம்னா,",
+          "emphasis": false
+        }
+      ],
+      "y": 0.885,
+      "x": 0.5,
+      "w": 0.7
+    },
+    {
+      "start": 5.85,
+      "end": 8.83,
+      "words": [
+        {
+          "start": 5.85,
+          "end": 6.37,
+          "text": "Apollo247",
+          "emphasis": true
+        },
+        {
+          "start": 6.37,
+          "end": 6.543,
+          "text": "App",
+          "emphasis": false
+        },
+        {
+          "start": 6.543,
+          "end": 6.717,
+          "text": "use",
+          "emphasis": false
+        },
+        {
+          "start": 6.717,
+          "end": 6.89,
+          "text": "பண்ணி,",
+          "emphasis": false
+        },
+        {
+          "start": 6.95,
+          "end": 7.57,
+          "text": "எப்படி",
+          "emphasis": false
+        },
+        {
+          "start": 7.57,
+          "end": 7.79,
+          "text": "Medicine",
+          "emphasis": false
+        },
+        {
+          "start": 7.79,
+          "end": 8.17,
+          "text": "order",
+          "emphasis": true
+        },
+        {
+          "start": 8.17,
+          "end": 8.55,
+          "text": "பண்றதுன்னு",
+          "emphasis": false
+        },
+        {
+          "start": 8.55,
+          "end": 8.83,
+          "text": "பார்க்கப்",
+          "emphasis": false
+        }
+      ],
+      "y": 0.885,
+      "x": 0.5,
+      "w": 0.7
+    },
+    {
+      "start": 8.83,
+      "end": 9.09,
+      "words": [
+        {
+          "start": 8.83,
+          "end": 9.09,
+          "text": "போறோம்",
+          "emphasis": false
+        }
+      ],
+      "y": 0.885,
+      "x": 0.5,
+      "w": 0.7
+    },
+    {
+      "start": 9.09,
+      "end": 10.69,
+      "words": [
+        {
+          "start": 9.09,
+          "end": 9.79,
+          "text": "மிகவும்",
+          "emphasis": false
+        },
+        {
+          "start": 9.79,
+          "end": 10.15,
+          "text": "விஷயமாக",
+          "emphasis": false
+        },
+        {
+          "start": 10.15,
+          "end": 10.29,
+          "text": "இருக்கும்",
+          "emphasis": false
+        },
+        {
+          "start": 10.29,
+          "end": 10.37,
+          "text": "இந்த",
+          "emphasis": false
+        },
+        {
+          "start": 10.37,
+          "end": 10.59,
+          "text": "வீடியோ,",
+          "emphasis": false
+        }
+      ],
+      "y": 0.885,
+      "x": 0.5,
+      "w": 0.7
+    },
+    {
+      "start": 10.69,
+      "end": 11.71,
+      "words": [
+        {
+          "start": 10.69,
+          "end": 11.25,
+          "text": "வீடியோல",
+          "emphasis": false
+        },
+        {
+          "start": 11.25,
+          "end": 11.59,
+          "text": "பார்த்துங்கள்",
+          "emphasis": false
+        },
+        {
+          "start": 11.59,
+          "end": 11.71,
+          "text": "மாடி,",
+          "emphasis": false
+        }
+      ],
+      "y": 0.885,
+      "x": 0.5,
+      "w": 0.7
+    },
+    {
+      "start": 19.39,
+      "end": 21.53,
+      "words": [
+        {
+          "start": 19.39,
+          "end": 20.03,
+          "text": "Apollo",
+          "emphasis": true
+        },
+        {
+          "start": 20.03,
+          "end": 20.67,
+          "text": "247",
+          "emphasis": false
+        },
+        {
+          "start": 20.67,
+          "end": 20.89,
+          "text": "app",
+          "emphasis": false
+        },
+        {
+          "start": 20.89,
+          "end": 21.11,
+          "text": "open",
+          "emphasis": false
+        },
+        {
+          "start": 21.11,
+          "end": 21.53,
+          "text": "பண்ணுங்க.",
+          "emphasis": false
+        }
+      ],
+      "y": 0.885,
+      "x": 0.5,
+      "w": 0.7
+    },
+    {
+      "start": 21.98,
+      "end": 24.41,
+      "words": [
+        {
+          "start": 21.98,
+          "end": 22.53,
+          "text": "App",
+          "emphasis": false
+        },
+        {
+          "start": 22.53,
+          "end": 22.91,
+          "text": "இல்லைன்னா,",
+          "emphasis": false
+        },
+        {
+          "start": 22.91,
+          "end": 23.16,
+          "text": "app-ஓட",
+          "emphasis": false
+        },
+        {
+          "start": 23.16,
+          "end": 23.41,
+          "text": "link",
+          "emphasis": false
+        },
+        {
+          "start": 23.41,
+          "end": 23.99,
+          "text": "descriptionல",
+          "emphasis": false
+        },
+        {
+          "start": 23.99,
+          "end": 24.41,
+          "text": "கொடுத்துருக்கேன்.",
+          "emphasis": false
+        }
+      ],
+      "y": 0.885,
+      "x": 0.5,
+      "w": 0.7
+    },
+    {
+      "start": 24.77,
+      "end": 25.99,
+      "words": [
+        {
+          "start": 24.77,
+          "end": 25.05,
+          "text": "Install",
+          "emphasis": false
+        },
+        {
+          "start": 25.05,
+          "end": 25.35,
+          "text": "பண்ணி",
+          "emphasis": false
+        },
+        {
+          "start": 25.35,
+          "end": 25.43,
+          "text": "open",
+          "emphasis": false
+        },
+        {
+          "start": 25.43,
+          "end": 25.99,
+          "text": "பண்ணிக்குங்க.",
+          "emphasis": false
+        }
+      ],
+      "y": 0.885,
+      "x": 0.5,
+      "w": 0.7
+    },
+    {
+      "start": 26.41,
+      "end": 30.63,
+      "words": [
+        {
+          "start": 26.41,
+          "end": 26.64,
+          "text": "Open",
+          "emphasis": false
+        },
+        {
+          "start": 26.64,
+          "end": 27.14,
+          "text": "பண்ணீங்கனா,",
+          "emphasis": false
+        },
+        {
+          "start": 27.22,
+          "end": 27.9,
+          "text": "app",
+          "emphasis": false
+        },
+        {
+          "start": 27.9,
+          "end": 28.08,
+          "text": "உட",
+          "emphasis": false
+        },
+        {
+          "start": 28.08,
+          "end": 28.32,
+          "text": "interface",
+          "emphasis": false
+        },
+        {
+          "start": 28.32,
+          "end": 28.74,
+          "text": "இப்படிதான்",
+          "emphasis": false
+        },
+        {
+          "start": 28.74,
+          "end": 29.1,
+          "text": "இருக்கும்.",
+          "emphasis": false
+        },
+        {
+          "start": 29.3,
+          "end": 30.03,
+          "text": "இதுல",
+          "emphasis": false
+        },
+        {
+          "start": 30.03,
+          "end": 30.63,
+          "text": "உங்களுடைய",
+          "emphasis": false
+        }
+      ],
+      "y": 0.885,
+      "x": 0.5,
+      "w": 0.7
+    },
+    {
+      "start": 30.63,
+      "end": 32.17,
+      "words": [
+        {
+          "start": 30.63,
+          "end": 30.71,
+          "text": "10",
+          "emphasis": false
+        },
+        {
+          "start": 30.71,
+          "end": 31.01,
+          "text": "digits",
+          "emphasis": false
+        },
+        {
+          "start": 31.01,
+          "end": 31.27,
+          "text": "mobile",
+          "emphasis": false
+        },
+        {
+          "start": 31.27,
+          "end": 31.57,
+          "text": "number",
+          "emphasis": false
+        },
+        {
+          "start": 31.57,
+          "end": 31.73,
+          "text": "enter",
+          "emphasis": false
+        },
+        {
+          "start": 31.73,
+          "end": 32.17,
+          "text": "பண்ணுங்க.",
+          "emphasis": false
+        }
+      ],
+      "y": 0.885,
+      "x": 0.5,
+      "w": 0.7
+    },
+    {
+      "start": 34.96,
+      "end": 37.15,
+      "words": [
+        {
+          "start": 34.96,
+          "end": 35.31,
+          "text": "Mobile",
+          "emphasis": false
+        },
+        {
+          "start": 35.31,
+          "end": 35.61,
+          "text": "number",
+          "emphasis": false
+        },
+        {
+          "start": 35.61,
+          "end": 35.85,
+          "text": "enter",
+          "emphasis": false
+        },
+        {
+          "start": 35.85,
+          "end": 36.21,
+          "text": "பண்ணிட்டு,",
+          "emphasis": false
+        },
+        {
+          "start": 36.33,
+          "end": 36.73,
+          "text": "terms",
+          "emphasis": false
+        },
+        {
+          "start": 36.73,
+          "end": 36.89,
+          "text": "and",
+          "emphasis": false
+        },
+        {
+          "start": 36.89,
+          "end": 37.15,
+          "text": "conditions.",
+          "emphasis": false
+        }
+      ],
+      "y": 0.885,
+      "x": 0.5,
+      "w": 0.7
+    },
+    {
+      "start": 37.7,
+      "end": 38.96,
+      "words": [
+        {
+          "start": 37.7,
+          "end": 37.94,
+          "text": "Check",
+          "emphasis": false
+        },
+        {
+          "start": 37.94,
+          "end": 38.32,
+          "text": "பண்ணிட்டு,",
+          "emphasis": false
+        },
+        {
+          "start": 38.32,
+          "end": 38.56,
+          "text": "continue",
+          "emphasis": false
+        },
+        {
+          "start": 38.56,
+          "end": 38.96,
+          "text": "கொடுங்க.",
+          "emphasis": false
+        }
+      ],
+      "y": 0.885,
+      "x": 0.5,
+      "w": 0.7
+    },
+    {
+      "start": 39.6,
+      "end": 41.38,
+      "words": [
+        {
+          "start": 39.6,
+          "end": 40.1,
+          "text": "கொடுத்தீங்கனா,",
+          "emphasis": false
+        },
+        {
+          "start": 40.2,
+          "end": 40.62,
+          "text": "உங்களுக்கு",
+          "emphasis": false
+        },
+        {
+          "start": 40.62,
+          "end": 40.72,
+          "text": "ஒரு",
+          "emphasis": false
+        },
+        {
+          "start": 40.72,
+          "end": 40.96,
+          "text": "OTP",
+          "emphasis": false
+        },
+        {
+          "start": 40.96,
+          "end": 41.38,
+          "text": "வரும்.",
+          "emphasis": false
+        }
+      ],
+      "y": 0.885,
+      "x": 0.5,
+      "w": 0.7
+    },
+    {
+      "start": 41.38,
+      "end": 43.3,
+      "words": [
+        {
+          "start": 41.38,
+          "end": 41.99,
+          "text": "OTP",
+          "emphasis": false
+        },
+        {
+          "start": 41.99,
+          "end": 42.19,
+          "text": "enter",
+          "emphasis": false
+        },
+        {
+          "start": 42.19,
+          "end": 42.57,
+          "text": "பண்ணுங்க,",
+          "emphasis": false
+        },
+        {
+          "start": 42.57,
+          "end": 43.3,
+          "text": "enter",
+          "emphasis": false
+        }
+      ],
+      "y": 0.885,
+      "x": 0.5,
+      "w": 0.7
+    },
+    {
+      "start": 44.73,
+      "end": 46.23,
+      "words": [
+        {
+          "start": 44.73,
+          "end": 45.21,
+          "text": "பண்ணீங்கனா,",
+          "emphasis": false
+        },
+        {
+          "start": 45.29,
+          "end": 46.23,
+          "text": "அவ்வளவு",
+          "emphasis": false
+        }
+      ],
+      "y": 0.885,
+      "x": 0.5,
+      "w": 0.7
+    },
+    {
+      "start": 46.8,
+      "end": 48.1,
+      "words": [
+        {
+          "start": 46.8,
+          "end": 46.84,
+          "text": "தான்",
+          "emphasis": false
+        },
+        {
+          "start": 46.84,
+          "end": 47.06,
+          "text": "உங்களுக்கு",
+          "emphasis": false
+        },
+        {
+          "start": 47.06,
+          "end": 47.28,
+          "text": "இப்ப",
+          "emphasis": false
+        },
+        {
+          "start": 47.28,
+          "end": 47.42,
+          "text": "app",
+          "emphasis": false
+        },
+        {
+          "start": 47.42,
+          "end": 47.62,
+          "text": "ready",
+          "emphasis": false
+        },
+        {
+          "start": 47.62,
+          "end": 48.0,
+          "text": "ஆயிருச்சு.",
+          "emphasis": false
+        }
+      ],
+      "y": 0.885,
+      "x": 0.5,
+      "w": 0.7
+    },
+    {
+      "start": 48.1,
+      "end": 49.86,
+      "words": [
+        {
+          "start": 48.1,
+          "end": 48.38,
+          "text": "உங்களுக்கு",
+          "emphasis": false
+        },
+        {
+          "start": 48.38,
+          "end": 48.66,
+          "text": "ஒரு",
+          "emphasis": false
+        },
+        {
+          "start": 48.66,
+          "end": 48.92,
+          "text": "location",
+          "emphasis": false
+        },
+        {
+          "start": 48.92,
+          "end": 49.26,
+          "text": "access",
+          "emphasis": false
+        },
+        {
+          "start": 49.26,
+          "end": 49.86,
+          "text": "கேட்கும்",
+          "emphasis": false
+        }
+      ],
+      "y": 0.885,
+      "x": 0.5,
+      "w": 0.7
+    },
+    {
+      "start": 50.69,
+      "end": 53.772,
+      "words": [
+        {
+          "start": 50.69,
+          "end": 51.19,
+          "text": "Allow",
+          "emphasis": false
+        },
+        {
+          "start": 51.19,
+          "end": 51.61,
+          "text": "பண்ணிருங்க.",
+          "emphasis": false
+        },
+        {
+          "start": 51.69,
+          "end": 51.988,
+          "text": "இப்ப",
+          "emphasis": false
+        },
+        {
+          "start": 51.988,
+          "end": 52.285,
+          "text": "location",
+          "emphasis": false
+        },
+        {
+          "start": 52.285,
+          "end": 52.583,
+          "text": "on",
+          "emphasis": false
+        },
+        {
+          "start": 52.583,
+          "end": 52.88,
+          "text": "பண்ண",
+          "emphasis": false
+        },
+        {
+          "start": 52.88,
+          "end": 53.178,
+          "text": "சொல்லும்,",
+          "emphasis": false
+        },
+        {
+          "start": 53.178,
+          "end": 53.475,
+          "text": "அதையும்",
+          "emphasis": false
+        },
+        {
+          "start": 53.475,
+          "end": 53.772,
+          "text": "on",
+          "emphasis": false
+        }
+      ],
+      "y": 0.885,
+      "x": 0.5,
+      "w": 0.7
+    },
+    {
+      "start": 53.772,
+      "end": 55.51,
+      "words": [
+        {
+          "start": 53.772,
+          "end": 54.07,
+          "text": "பண்ணிக்குங்க,",
+          "emphasis": false
+        },
+        {
+          "start": 54.07,
+          "end": 54.36,
+          "text": "okay",
+          "emphasis": false
+        },
+        {
+          "start": 54.61,
+          "end": 55.06,
+          "text": "இதெல்லாம்",
+          "emphasis": false
+        },
+        {
+          "start": 55.06,
+          "end": 55.51,
+          "text": "பண்ணியாச்சு.",
+          "emphasis": false
+        }
+      ],
+      "y": 0.885,
+      "x": 0.5,
+      "w": 0.7
+    },
+    {
+      "start": 61.84,
+      "end": 64.32,
+      "words": [
+        {
+          "start": 61.84,
+          "end": 62.44,
+          "text": "அவ்வளவு",
+          "emphasis": false
+        },
+        {
+          "start": 62.44,
+          "end": 62.52,
+          "text": "தான்",
+          "emphasis": false
+        },
+        {
+          "start": 62.52,
+          "end": 62.68,
+          "text": "இப்ப",
+          "emphasis": false
+        },
+        {
+          "start": 62.68,
+          "end": 62.92,
+          "text": "உங்களுடைய",
+          "emphasis": false
+        },
+        {
+          "start": 62.92,
+          "end": 63.27,
+          "text": "app-ஓட",
+          "emphasis": false
+        },
+        {
+          "start": 63.27,
+          "end": 63.62,
+          "text": "interface",
+          "emphasis": false
+        },
+        {
+          "start": 63.62,
+          "end": 63.97,
+          "text": "ready",
+          "emphasis": false
+        },
+        {
+          "start": 63.97,
+          "end": 64.32,
+          "text": "ஆயிருச்சு,",
+          "emphasis": false
+        }
+      ],
+      "y": 0.885,
+      "x": 0.5,
+      "w": 0.7
+    },
+    {
+      "start": 64.7,
+      "end": 66.0,
+      "words": [
+        {
+          "start": 64.7,
+          "end": 65.02,
+          "text": "and",
+          "emphasis": false
+        },
+        {
+          "start": 65.02,
+          "end": 65.32,
+          "text": "delivering",
+          "emphasis": false
+        },
+        {
+          "start": 65.32,
+          "end": 65.74,
+          "text": "toன்னு",
+          "emphasis": false
+        },
+        {
+          "start": 65.74,
+          "end": 66.0,
+          "text": "போட்டு",
+          "emphasis": false
+        }
+      ],
+      "y": 0.885,
+      "x": 0.5,
+      "w": 0.7
+    },
+    {
+      "start": 66.45,
+      "end": 70.02,
+      "words": [
+        {
+          "start": 66.45,
+          "end": 67.49,
+          "text": "என்னுடைய",
+          "emphasis": false
+        },
+        {
+          "start": 67.49,
+          "end": 68.54,
+          "text": "location",
+          "emphasis": false
+        },
+        {
+          "start": 68.54,
+          "end": 68.82,
+          "text": "plus",
+          "emphasis": false
+        },
+        {
+          "start": 68.82,
+          "end": 69.18,
+          "text": "pin",
+          "emphasis": false
+        },
+        {
+          "start": 69.18,
+          "end": 69.44,
+          "text": "code",
+          "emphasis": false
+        },
+        {
+          "start": 69.44,
+          "end": 70.02,
+          "text": "காமிக்கிறது.",
+          "emphasis": false
+        }
+      ],
+      "y": 0.885,
+      "x": 0.5,
+      "w": 0.7
+    },
+    {
+      "start": 70.02,
+      "end": 71.66,
+      "words": [
+        {
+          "start": 70.02,
+          "end": 70.52,
+          "text": "இப்ப",
+          "emphasis": false
+        },
+        {
+          "start": 70.52,
+          "end": 70.76,
+          "text": "உங்களுக்கு",
+          "emphasis": false
+        },
+        {
+          "start": 70.76,
+          "end": 71.0,
+          "text": "என்ன",
+          "emphasis": false
+        },
+        {
+          "start": 71.0,
+          "end": 71.7,
+          "text": "medicines",
+          "emphasis": false
+        }
+      ],
+      "y": 0.885,
+      "x": 0.5,
+      "w": 0.7
+    },
+    {
+      "start": 71.66,
+      "end": 74.02,
+      "words": [
+        {
+          "start": 71.7,
+          "end": 72.36,
+          "text": "வேண்டுமோ,",
+          "emphasis": false
+        },
+        {
+          "start": 72.44,
+          "end": 72.72,
+          "text": "அதை",
+          "emphasis": false
+        },
+        {
+          "start": 72.72,
+          "end": 72.98,
+          "text": "search",
+          "emphasis": false
+        },
+        {
+          "start": 72.98,
+          "end": 73.34,
+          "text": "பண்ணி",
+          "emphasis": false
+        },
+        {
+          "start": 73.34,
+          "end": 74.02,
+          "text": "cartல",
+          "emphasis": false
+        }
+      ],
+      "y": 0.885,
+      "x": 0.5,
+      "w": 0.7
+    },
+    {
+      "start": 74.02,
+      "end": 74.7,
+      "words": [
+        {
+          "start": 74.02,
+          "end": 74.16,
+          "text": "add",
+          "emphasis": false
+        },
+        {
+          "start": 74.16,
+          "end": 74.7,
+          "text": "பண்ணிக்குங்க.",
+          "emphasis": false
+        }
+      ],
+      "y": 0.885,
+      "x": 0.5,
+      "w": 0.7
+    },
+    {
+      "start": 75.08,
+      "end": 75.77,
+      "words": [
+        {
+          "start": 75.08,
+          "end": 75.29,
+          "text": "For",
+          "emphasis": false
+        },
+        {
+          "start": 75.29,
+          "end": 75.77,
+          "text": "example,",
+          "emphasis": false
+        }
+      ],
+      "y": 0.885,
+      "x": 0.5,
+      "w": 0.7
+    },
+    {
+      "start": 78.15,
+      "end": 79.24,
+      "words": [
+        {
+          "start": 78.15,
+          "end": 79.24,
+          "text": "For",
+          "emphasis": false
+        }
+      ],
+      "y": 0.885,
+      "x": 0.5,
+      "w": 0.7
+    },
+    {
+      "start": 81.38,
+      "end": 84.3,
+      "words": [
+        {
+          "start": 81.38,
+          "end": 81.54,
+          "text": "example,",
+          "emphasis": false
+        },
+        {
+          "start": 81.54,
+          "end": 82.96,
+          "text": "sunscreen",
+          "emphasis": true
+        },
+        {
+          "start": 82.96,
+          "end": 83.54,
+          "text": "அப்படின்னு",
+          "emphasis": false
+        },
+        {
+          "start": 83.54,
+          "end": 83.78,
+          "text": "search",
+          "emphasis": false
+        },
+        {
+          "start": 83.78,
+          "end": 84.3,
+          "text": "பண்றேன்.",
+          "emphasis": false
+        }
+      ],
+      "y": 0.885,
+      "x": 0.5,
+      "w": 0.7
+    },
+    {
+      "start": 86.323,
+      "end": 89.543,
+      "words": [
+        {
+          "start": 86.323,
+          "end": 86.726,
+          "text": "Sunscreen",
+          "emphasis": true
+        },
+        {
+          "start": 86.726,
+          "end": 87.29,
+          "text": "cream",
+          "emphasis": false
+        },
+        {
+          "start": 87.29,
+          "end": 87.853,
+          "text": "search",
+          "emphasis": false
+        },
+        {
+          "start": 87.853,
+          "end": 88.416,
+          "text": "பண்ணா",
+          "emphasis": false
+        },
+        {
+          "start": 88.416,
+          "end": 88.98,
+          "text": "கீழ",
+          "emphasis": false
+        },
+        {
+          "start": 88.98,
+          "end": 89.543,
+          "text": "வந்துரும்.",
+          "emphasis": false
+        }
+      ],
+      "y": 0.885,
+      "x": 0.5,
+      "w": 0.7
+    },
+    {
+      "start": 90.543,
+      "end": 94.193,
+      "words": [
+        {
+          "start": 90.543,
+          "end": 90.696,
+          "text": "இப்ப",
+          "emphasis": false
+        },
+        {
+          "start": 90.696,
+          "end": 91.22,
+          "text": "உங்களுக்கு",
+          "emphasis": false
+        },
+        {
+          "start": 91.22,
+          "end": 91.743,
+          "text": "Apollo",
+          "emphasis": true
+        },
+        {
+          "start": 91.743,
+          "end": 92.266,
+          "text": "Pharmacy-ஓட",
+          "emphasis": false
+        },
+        {
+          "start": 92.266,
+          "end": 92.79,
+          "text": "sunscreen",
+          "emphasis": true
+        },
+        {
+          "start": 92.79,
+          "end": 93.313,
+          "text": "இருக்கும்.",
+          "emphasis": false
+        },
+        {
+          "start": 93.353,
+          "end": 93.773,
+          "text": "இந்த",
+          "emphasis": false
+        },
+        {
+          "start": 93.773,
+          "end": 94.193,
+          "text": "மாதிரி",
+          "emphasis": false
+        }
+      ],
+      "y": 0.885,
+      "x": 0.5,
+      "w": 0.7
+    },
+    {
+      "start": 94.193,
+      "end": 96.713,
+      "words": [
+        {
+          "start": 94.193,
+          "end": 94.613,
+          "text": "உங்களுக்கு",
+          "emphasis": false
+        },
+        {
+          "start": 94.613,
+          "end": 95.033,
+          "text": "medicine",
+          "emphasis": false
+        },
+        {
+          "start": 95.033,
+          "end": 95.453,
+          "text": "வேணுமா,",
+          "emphasis": false
+        },
+        {
+          "start": 95.453,
+          "end": 95.873,
+          "text": "இல்ல",
+          "emphasis": false
+        },
+        {
+          "start": 95.873,
+          "end": 96.293,
+          "text": "வேற",
+          "emphasis": false
+        },
+        {
+          "start": 96.293,
+          "end": 96.713,
+          "text": "ஏதாவது...",
+          "emphasis": false
+        }
+      ],
+      "y": 0.885,
+      "x": 0.5,
+      "w": 0.7
+    },
+    {
+      "start": 97.133,
+      "end": 100.023,
+      "words": [
+        {
+          "start": 97.133,
+          "end": 97.483,
+          "text": "உங்களுக்கு",
+          "emphasis": false
+        },
+        {
+          "start": 97.483,
+          "end": 97.563,
+          "text": "என்ன",
+          "emphasis": false
+        },
+        {
+          "start": 97.563,
+          "end": 97.983,
+          "text": "வேண்டுமோ,",
+          "emphasis": false
+        },
+        {
+          "start": 98.023,
+          "end": 98.243,
+          "text": "இப்ப",
+          "emphasis": false
+        },
+        {
+          "start": 98.243,
+          "end": 98.423,
+          "text": "நா",
+          "emphasis": false
+        },
+        {
+          "start": 98.423,
+          "end": 98.983,
+          "text": "sunscreen",
+          "emphasis": true
+        },
+        {
+          "start": 98.983,
+          "end": 99.523,
+          "text": "பண்ணும்",
+          "emphasis": false
+        },
+        {
+          "start": 99.523,
+          "end": 99.723,
+          "text": "மாதிரி,",
+          "emphasis": false
+        },
+        {
+          "start": 99.723,
+          "end": 100.023,
+          "text": "உங்க",
+          "emphasis": false
+        }
+      ],
+      "y": 0.885,
+      "x": 0.5,
+      "w": 0.7
+    },
+    {
+      "start": 100.023,
+      "end": 103.343,
+      "words": [
+        {
+          "start": 100.023,
+          "end": 100.243,
+          "text": "medicines,",
+          "emphasis": false
+        },
+        {
+          "start": 100.523,
+          "end": 101.073,
+          "text": "உங்களுடைய",
+          "emphasis": false
+        },
+        {
+          "start": 101.073,
+          "end": 101.623,
+          "text": "doctor",
+          "emphasis": false
+        },
+        {
+          "start": 101.623,
+          "end": 101.863,
+          "text": "prescribe",
+          "emphasis": false
+        },
+        {
+          "start": 101.863,
+          "end": 102.483,
+          "text": "பண்ணியிருப்பாங்க,",
+          "emphasis": false
+        },
+        {
+          "start": 102.523,
+          "end": 103.343,
+          "text": "அந்த",
+          "emphasis": false
+        }
+      ],
+      "y": 0.885,
+      "x": 0.5,
+      "w": 0.7
+    },
+    {
+      "start": 103.343,
+      "end": 106.963,
+      "words": [
+        {
+          "start": 103.343,
+          "end": 103.563,
+          "text": "prescription",
+          "emphasis": false
+        },
+        {
+          "start": 103.563,
+          "end": 104.083,
+          "text": "உங்களுக்கு",
+          "emphasis": false
+        },
+        {
+          "start": 104.083,
+          "end": 104.203,
+          "text": "medicines",
+          "emphasis": false
+        },
+        {
+          "start": 104.203,
+          "end": 104.703,
+          "text": "வேணுமோ,",
+          "emphasis": false
+        },
+        {
+          "start": 104.743,
+          "end": 105.033,
+          "text": "அந்த",
+          "emphasis": false
+        },
+        {
+          "start": 105.033,
+          "end": 105.323,
+          "text": "மாதிரி",
+          "emphasis": false
+        },
+        {
+          "start": 105.323,
+          "end": 105.613,
+          "text": "எது",
+          "emphasis": false
+        },
+        {
+          "start": 105.613,
+          "end": 105.903,
+          "text": "இருக்கோ,",
+          "emphasis": false
+        },
+        {
+          "start": 106.003,
+          "end": 106.963,
+          "text": "அதை",
+          "emphasis": false
+        }
+      ],
+      "y": 0.885,
+      "x": 0.5,
+      "w": 0.7
+    },
+    {
+      "start": 106.963,
+      "end": 107.823,
+      "words": [
+        {
+          "start": 106.963,
+          "end": 107.393,
+          "text": "add",
+          "emphasis": false
+        },
+        {
+          "start": 107.393,
+          "end": 107.823,
+          "text": "பண்ணிக்குங்க.",
+          "emphasis": false
+        }
+      ],
+      "y": 0.885,
+      "x": 0.5,
+      "w": 0.7
+    },
+    {
+      "start": 108.233,
+      "end": 110.773,
+      "words": [
+        {
+          "start": 108.233,
+          "end": 108.713,
+          "text": "சில",
+          "emphasis": false
+        },
+        {
+          "start": 108.713,
+          "end": 108.993,
+          "text": "medicines",
+          "emphasis": false
+        },
+        {
+          "start": 108.993,
+          "end": 109.533,
+          "text": "பாத்தீங்கன்னா",
+          "emphasis": false
+        },
+        {
+          "start": 109.533,
+          "end": 109.913,
+          "text": "உங்களுக்கு",
+          "emphasis": false
+        },
+        {
+          "start": 109.913,
+          "end": 110.153,
+          "text": "prescription",
+          "emphasis": false
+        },
+        {
+          "start": 110.153,
+          "end": 110.773,
+          "text": "இல்லாமல்",
+          "emphasis": false
+        }
+      ],
+      "y": 0.885,
+      "x": 0.5,
+      "w": 0.7
+    },
+    {
+      "start": 110.773,
+      "end": 114.393,
+      "words": [
+        {
+          "start": 110.773,
+          "end": 111.313,
+          "text": "தரமாட்டாங்க.",
+          "emphasis": false
+        },
+        {
+          "start": 111.373,
+          "end": 111.833,
+          "text": "அதை",
+          "emphasis": false
+        },
+        {
+          "start": 111.833,
+          "end": 111.993,
+          "text": "நீங்க",
+          "emphasis": false
+        },
+        {
+          "start": 111.993,
+          "end": 112.233,
+          "text": "upload",
+          "emphasis": false
+        },
+        {
+          "start": 112.233,
+          "end": 112.673,
+          "text": "பண்ணும்",
+          "emphasis": false
+        },
+        {
+          "start": 112.673,
+          "end": 112.833,
+          "text": "மாதிரி",
+          "emphasis": false
+        },
+        {
+          "start": 112.833,
+          "end": 113.113,
+          "text": "வரும்.",
+          "emphasis": false
+        },
+        {
+          "start": 113.153,
+          "end": 113.573,
+          "text": "So,",
+          "emphasis": false
+        },
+        {
+          "start": 113.633,
+          "end": 114.393,
+          "text": "உங்க",
+          "emphasis": false
+        }
+      ],
+      "y": 0.885,
+      "x": 0.5,
+      "w": 0.7
+    },
+    {
+      "start": 114.393,
+      "end": 116.818,
+      "words": [
+        {
+          "start": 114.393,
+          "end": 114.693,
+          "text": "doctor",
+          "emphasis": false
+        },
+        {
+          "start": 114.693,
+          "end": 114.953,
+          "text": "prescription",
+          "emphasis": false
+        },
+        {
+          "start": 114.953,
+          "end": 115.493,
+          "text": "இருந்தால்",
+          "emphasis": false
+        },
+        {
+          "start": 115.493,
+          "end": 115.593,
+          "text": "நீங்க",
+          "emphasis": false
+        },
+        {
+          "start": 115.593,
+          "end": 115.813,
+          "text": "அதை",
+          "emphasis": false
+        },
+        {
+          "start": 115.813,
+          "end": 115.973,
+          "text": "ready",
+          "emphasis": false
+        },
+        {
+          "start": 115.973,
+          "end": 116.033,
+          "text": "ஆ",
+          "emphasis": false
+        },
+        {
+          "start": 116.033,
+          "end": 116.473,
+          "text": "வச்சுக்குங்க.",
+          "emphasis": false
+        },
+        {
+          "start": 116.473,
+          "end": 116.818,
+          "text": "நான்",
+          "emphasis": false
+        }
+      ],
+      "y": 0.885,
+      "x": 0.5,
+      "w": 0.7
+    },
+    {
+      "start": 116.818,
+      "end": 118.88,
+      "words": [
+        {
+          "start": 116.818,
+          "end": 117.163,
+          "text": "sunscreen",
+          "emphasis": true
+        },
+        {
+          "start": 117.163,
+          "end": 117.508,
+          "text": "தான்",
+          "emphasis": false
+        },
+        {
+          "start": 117.508,
+          "end": 117.853,
+          "text": "போட்டதுனால,",
+          "emphasis": false
+        },
+        {
+          "start": 117.913,
+          "end": 118.073,
+          "text": "most",
+          "emphasis": false
+        },
+        {
+          "start": 118.073,
+          "end": 118.193,
+          "text": "of",
+          "emphasis": false
+        },
+        {
+          "start": 118.193,
+          "end": 118.253,
+          "text": "the",
+          "emphasis": false
+        },
+        {
+          "start": 118.253,
+          "end": 118.293,
+          "text": "time",
+          "emphasis": false
+        },
+        {
+          "start": 118.293,
+          "end": 118.586,
+          "text": "இது",
+          "emphasis": false
+        },
+        {
+          "start": 118.586,
+          "end": 118.88,
+          "text": "கேக்க",
+          "emphasis": false
+        }
+      ],
+      "y": 0.885,
+      "x": 0.5,
+      "w": 0.7
+    },
+    {
+      "start": 118.88,
+      "end": 119.173,
+      "words": [
+        {
+          "start": 118.88,
+          "end": 119.173,
+          "text": "மாட்டாங்க.",
+          "emphasis": false
+        }
+      ],
+      "y": 0.885,
+      "x": 0.5,
+      "w": 0.7
+    },
+    {
+      "start": 119.173,
+      "end": 123.713,
+      "words": [
+        {
+          "start": 119.173,
+          "end": 119.913,
+          "text": "sunscreen",
+          "emphasis": true
+        },
+        {
+          "start": 119.913,
+          "end": 120.373,
+          "text": "add",
+          "emphasis": false
+        },
+        {
+          "start": 120.373,
+          "end": 120.873,
+          "text": "பண்ணிட்டேன்.",
+          "emphasis": false
+        },
+        {
+          "start": 120.873,
+          "end": 121.318,
+          "text": "உங்களுக்கு",
+          "emphasis": false
+        },
+        {
+          "start": 121.318,
+          "end": 121.763,
+          "text": "தேவையானதை",
+          "emphasis": false
+        },
+        {
+          "start": 121.763,
+          "end": 122.208,
+          "text": "add",
+          "emphasis": false
+        },
+        {
+          "start": 122.208,
+          "end": 122.653,
+          "text": "பண்ணிட்டு,",
+          "emphasis": false
+        },
+        {
+          "start": 122.693,
+          "end": 123.393,
+          "text": "view",
+          "emphasis": false
+        },
+        {
+          "start": 123.393,
+          "end": 123.713,
+          "text": "cart",
+          "emphasis": false
+        }
+      ],
+      "y": 0.885,
+      "x": 0.5,
+      "w": 0.7
+    },
+    {
+      "start": 123.713,
+      "end": 125.673,
+      "words": [
+        {
+          "start": 123.713,
+          "end": 124.093,
+          "text": "கொடுங்க,",
+          "emphasis": false
+        },
+        {
+          "start": 124.093,
+          "end": 124.503,
+          "text": "view",
+          "emphasis": false
+        },
+        {
+          "start": 124.503,
+          "end": 124.726,
+          "text": "cart",
+          "emphasis": false
+        },
+        {
+          "start": 124.726,
+          "end": 125.673,
+          "text": "கொடுத்தீங்கனா,",
+          "emphasis": false
+        }
+      ],
+      "y": 0.885,
+      "x": 0.5,
+      "w": 0.7
+    },
+    {
+      "start": 126.093,
+      "end": 129.823,
+      "words": [
+        {
+          "start": 126.093,
+          "end": 126.763,
+          "text": "போட்டுருக்கு,",
+          "emphasis": false
+        },
+        {
+          "start": 126.763,
+          "end": 127.323,
+          "text": "delivery",
+          "emphasis": false
+        },
+        {
+          "start": 127.323,
+          "end": 127.663,
+          "text": "by",
+          "emphasis": false
+        },
+        {
+          "start": 127.663,
+          "end": 128.223,
+          "text": "Wednesday,",
+          "emphasis": false
+        },
+        {
+          "start": 128.483,
+          "end": 128.733,
+          "text": "December",
+          "emphasis": false
+        },
+        {
+          "start": 128.733,
+          "end": 128.983,
+          "text": "2,",
+          "emphasis": false
+        },
+        {
+          "start": 129.103,
+          "end": 129.403,
+          "text": "அதெல்லாம்",
+          "emphasis": false
+        },
+        {
+          "start": 129.403,
+          "end": 129.823,
+          "text": "காமிக்கிறது.",
+          "emphasis": false
+        }
+      ],
+      "y": 0.885,
+      "x": 0.5,
+      "w": 0.7
+    },
+    {
+      "start": 129.823,
+      "end": 131.963,
+      "words": [
+        {
+          "start": 129.823,
+          "end": 130.413,
+          "text": "கீழ",
+          "emphasis": false
+        },
+        {
+          "start": 130.663,
+          "end": 131.143,
+          "text": "வந்தீங்கன்னா,",
+          "emphasis": false
+        },
+        {
+          "start": 131.243,
+          "end": 131.963,
+          "text": "total",
+          "emphasis": false
+        }
+      ],
+      "y": 0.885,
+      "x": 0.5,
+      "w": 0.7
+    },
+    {
+      "start": 132.733,
+      "end": 134.453,
+      "words": [
+        {
+          "start": 132.733,
+          "end": 133.033,
+          "text": "bill,",
+          "emphasis": false
+        },
+        {
+          "start": 133.133,
+          "end": 133.273,
+          "text": "இதை",
+          "emphasis": false
+        },
+        {
+          "start": 133.273,
+          "end": 133.893,
+          "text": "எடுத்து",
+          "emphasis": false
+        },
+        {
+          "start": 133.893,
+          "end": 134.453,
+          "text": "பாருங்க.",
+          "emphasis": false
+        }
+      ],
+      "y": 0.885,
+      "x": 0.5,
+      "w": 0.7
+    },
+    {
+      "start": 134.883,
+      "end": 135.823,
+      "words": [
+        {
+          "start": 134.883,
+          "end": 135.163,
+          "text": "220",
+          "emphasis": false
+        },
+        {
+          "start": 135.163,
+          "end": 135.823,
+          "text": "rupees",
+          "emphasis": false
+        }
+      ],
+      "y": 0.885,
+      "x": 0.5,
+      "w": 0.7
+    },
+    {
+      "start": 135.823,
+      "end": 136.863,
+      "words": [
+        {
+          "start": 135.823,
+          "end": 136.503,
+          "text": "discount",
+          "emphasis": true
+        },
+        {
+          "start": 136.503,
+          "end": 136.863,
+          "text": "வந்து",
+          "emphasis": false
+        }
+      ],
+      "y": 0.885,
+      "x": 0.5,
+      "w": 0.7
+    },
+    {
+      "start": 138.143,
+      "end": 139.253,
+      "words": [
+        {
+          "start": 138.143,
+          "end": 138.393,
+          "text": "packaging",
+          "emphasis": false
+        },
+        {
+          "start": 138.393,
+          "end": 138.933,
+          "text": "fees",
+          "emphasis": false
+        },
+        {
+          "start": 138.933,
+          "end": 139.253,
+          "text": "free",
+          "emphasis": true
+        }
+      ],
+      "y": 0.885,
+      "x": 0.5,
+      "w": 0.7
+    },
+    {
+      "start": 139.253,
+      "end": 141.213,
+      "words": [
+        {
+          "start": 139.253,
+          "end": 139.573,
+          "text": "first",
+          "emphasis": false
+        },
+        {
+          "start": 139.573,
+          "end": 139.773,
+          "text": "time",
+          "emphasis": false
+        },
+        {
+          "start": 139.773,
+          "end": 140.213,
+          "text": "orderனால்",
+          "emphasis": false
+        },
+        {
+          "start": 140.213,
+          "end": 140.513,
+          "text": "இதெல்லாமே",
+          "emphasis": false
+        },
+        {
+          "start": 140.513,
+          "end": 140.713,
+          "text": "free",
+          "emphasis": true
+        },
+        {
+          "start": 140.713,
+          "end": 141.213,
+          "text": "இருக்கு",
+          "emphasis": false
+        }
+      ],
+      "y": 0.885,
+      "x": 0.5,
+      "w": 0.7
+    },
+    {
+      "start": 141.213,
+      "end": 143.233,
+      "words": [
+        {
+          "start": 141.213,
+          "end": 141.773,
+          "text": "coupon",
+          "emphasis": true
+        },
+        {
+          "start": 141.773,
+          "end": 142.113,
+          "text": "இருக்கு",
+          "emphasis": false
+        },
+        {
+          "start": 142.113,
+          "end": 142.213,
+          "text": "apply",
+          "emphasis": false
+        },
+        {
+          "start": 142.213,
+          "end": 142.593,
+          "text": "coupon",
+          "emphasis": true
+        },
+        {
+          "start": 142.593,
+          "end": 142.933,
+          "text": "கொடுத்து",
+          "emphasis": false
+        },
+        {
+          "start": 142.933,
+          "end": 143.233,
+          "text": "பாருங்க",
+          "emphasis": false
+        }
+      ],
+      "y": 0.885,
+      "x": 0.5,
+      "w": 0.7
+    },
+    {
+      "start": 143.233,
+      "end": 145.113,
+      "words": [
+        {
+          "start": 143.233,
+          "end": 143.873,
+          "text": "card",
+          "emphasis": false
+        },
+        {
+          "start": 143.873,
+          "end": 144.233,
+          "text": "offers",
+          "emphasis": false
+        },
+        {
+          "start": 144.233,
+          "end": 144.773,
+          "text": "இல்லை",
+          "emphasis": false
+        },
+        {
+          "start": 144.773,
+          "end": 144.893,
+          "text": "இந்த",
+          "emphasis": false
+        },
+        {
+          "start": 144.893,
+          "end": 145.113,
+          "text": "மாதிரி",
+          "emphasis": false
+        }
+      ],
+      "y": 0.885,
+      "x": 0.5,
+      "w": 0.7
+    },
+    {
+      "start": 145.113,
+      "end": 147.473,
+      "words": [
+        {
+          "start": 145.113,
+          "end": 145.813,
+          "text": "5",
+          "emphasis": false
+        },
+        {
+          "start": 145.813,
+          "end": 146.093,
+          "text": "%",
+          "emphasis": false
+        },
+        {
+          "start": 146.093,
+          "end": 146.353,
+          "text": "அது",
+          "emphasis": false
+        },
+        {
+          "start": 146.353,
+          "end": 146.453,
+          "text": "இது",
+          "emphasis": false
+        },
+        {
+          "start": 146.453,
+          "end": 146.653,
+          "text": "என்று",
+          "emphasis": false
+        },
+        {
+          "start": 146.653,
+          "end": 146.793,
+          "text": "இருக்கு",
+          "emphasis": false
+        },
+        {
+          "start": 146.793,
+          "end": 146.973,
+          "text": "நான்",
+          "emphasis": false
+        },
+        {
+          "start": 146.973,
+          "end": 147.193,
+          "text": "5",
+          "emphasis": false
+        },
+        {
+          "start": 147.193,
+          "end": 147.473,
+          "text": "%",
+          "emphasis": false
+        }
+      ],
+      "y": 0.885,
+      "x": 0.5,
+      "w": 0.7
+    },
+    {
+      "start": 147.473,
+      "end": 148.093,
+      "words": [
+        {
+          "start": 147.473,
+          "end": 148.093,
+          "text": "கொடுக்குறேன்",
+          "emphasis": false
+        }
+      ],
+      "y": 0.885,
+      "x": 0.5,
+      "w": 0.7
+    },
+    {
+      "start": 150.698,
+      "end": 151.838,
+      "words": [
+        {
+          "start": 150.698,
+          "end": 150.958,
+          "text": "அது",
+          "emphasis": false
+        },
+        {
+          "start": 150.958,
+          "end": 151.158,
+          "text": "apply",
+          "emphasis": false
+        },
+        {
+          "start": 151.158,
+          "end": 151.598,
+          "text": "ஆகாது",
+          "emphasis": false
+        },
+        {
+          "start": 151.598,
+          "end": 151.838,
+          "text": "போல",
+          "emphasis": false
+        }
+      ],
+      "y": 0.885,
+      "x": 0.5,
+      "w": 0.7
+    },
+    {
+      "start": 151.838,
+      "end": 153.618,
+      "words": [
+        {
+          "start": 151.838,
+          "end": 152.598,
+          "text": "இந்த",
+          "emphasis": false
+        },
+        {
+          "start": 152.598,
+          "end": 153.158,
+          "text": "எனக்கு",
+          "emphasis": false
+        },
+        {
+          "start": 153.158,
+          "end": 153.278,
+          "text": "இப்ப",
+          "emphasis": false
+        },
+        {
+          "start": 153.278,
+          "end": 153.378,
+          "text": "எந்த",
+          "emphasis": false
+        },
+        {
+          "start": 153.378,
+          "end": 153.718,
+          "text": "coupon",
+          "emphasis": true
+        }
+      ],
+      "y": 0.885,
+      "x": 0.5,
+      "w": 0.7
+    },
+    {
+      "start": 153.618,
+      "end": 154.438,
+      "words": [
+        {
+          "start": 153.718,
+          "end": 154.298,
+          "text": "இல்லை",
+          "emphasis": false
+        }
+      ],
+      "y": 0.885,
+      "x": 0.5,
+      "w": 0.7
+    },
+    {
+      "start": 154.438,
+      "end": 156.728,
+      "words": [
+        {
+          "start": 154.438,
+          "end": 154.898,
+          "text": "அவ்வளவுதான்",
+          "emphasis": false
+        },
+        {
+          "start": 154.898,
+          "end": 155.138,
+          "text": "இப்ப",
+          "emphasis": false
+        },
+        {
+          "start": 155.138,
+          "end": 155.358,
+          "text": "add",
+          "emphasis": false
+        },
+        {
+          "start": 155.358,
+          "end": 155.718,
+          "text": "address",
+          "emphasis": true
+        },
+        {
+          "start": 155.718,
+          "end": 156.728,
+          "text": "கொடுக்குறேன்",
+          "emphasis": false
+        }
+      ],
+      "y": 0.885,
+      "x": 0.5,
+      "w": 0.7
+    },
+    {
+      "start": 162.958,
+      "end": 163.978,
+      "words": [
+        {
+          "start": 162.958,
+          "end": 163.213,
+          "text": "இங்க",
+          "emphasis": false
+        },
+        {
+          "start": 163.213,
+          "end": 163.468,
+          "text": "உங்க",
+          "emphasis": false
+        },
+        {
+          "start": 163.468,
+          "end": 163.723,
+          "text": "name",
+          "emphasis": false
+        },
+        {
+          "start": 163.723,
+          "end": 163.978,
+          "text": "போட்டுருங்க",
+          "emphasis": false
+        }
+      ],
+      "y": 0.885,
+      "x": 0.5,
+      "w": 0.7
+    },
+    {
+      "start": 166.478,
+      "end": 166.838,
+      "words": [
+        {
+          "start": 166.478,
+          "end": 166.838,
+          "text": "அவ்வளவுதான்",
+          "emphasis": false
+        }
+      ],
+      "y": 0.885,
+      "x": 0.5,
+      "w": 0.7
+    },
+    {
+      "start": 166.838,
+      "end": 167.698,
+      "words": [
+        {
+          "start": 166.838,
+          "end": 167.125,
+          "text": "address",
+          "emphasis": true
+        },
+        {
+          "start": 167.125,
+          "end": 167.411,
+          "text": "add",
+          "emphasis": false
+        },
+        {
+          "start": 167.411,
+          "end": 167.698,
+          "text": "பண்ணியாச்சு",
+          "emphasis": false
+        }
+      ],
+      "y": 0.885,
+      "x": 0.5,
+      "w": 0.7
+    },
+    {
+      "start": 168.968,
+      "end": 169.328,
+      "words": [
+        {
+          "start": 168.968,
+          "end": 169.328,
+          "text": "இப்ப",
+          "emphasis": false
+        }
+      ],
+      "y": 0.885,
+      "x": 0.5,
+      "w": 0.7
+    },
+    {
+      "start": 169.328,
+      "end": 170.088,
+      "words": [
+        {
+          "start": 169.328,
+          "end": 169.808,
+          "text": "proceed",
+          "emphasis": false
+        },
+        {
+          "start": 169.808,
+          "end": 170.088,
+          "text": "கொடுங்க",
+          "emphasis": false
+        }
+      ],
+      "y": 0.885,
+      "x": 0.5,
+      "w": 0.7
+    },
+    {
+      "start": 172.335,
+      "end": 173.035,
+      "words": [
+        {
+          "start": 172.335,
+          "end": 172.695,
+          "text": "proceed",
+          "emphasis": false
+        },
+        {
+          "start": 172.695,
+          "end": 173.035,
+          "text": "கொடுத்துட்டு",
+          "emphasis": false
+        }
+      ],
+      "y": 0.885,
+      "x": 0.5,
+      "w": 0.7
+    },
+    {
+      "start": 173.035,
+      "end": 174.659,
+      "words": [
+        {
+          "start": 173.035,
+          "end": 173.635,
+          "text": "இங்க",
+          "emphasis": false
+        },
+        {
+          "start": 173.635,
+          "end": 173.981,
+          "text": "proceed",
+          "emphasis": false
+        },
+        {
+          "start": 173.981,
+          "end": 174.659,
+          "text": "to",
+          "emphasis": false
+        }
+      ],
+      "y": 0.885,
+      "x": 0.5,
+      "w": 0.7
+    },
+    {
+      "start": 174.659,
+      "end": 175.645,
+      "words": [
+        {
+          "start": 174.659,
+          "end": 175.325,
+          "text": "pay",
+          "emphasis": false
+        },
+        {
+          "start": 175.445,
+          "end": 175.645,
+          "text": "அதை",
+          "emphasis": false
+        }
+      ],
+      "y": 0.885,
+      "x": 0.5,
+      "w": 0.7
+    },
+    {
+      "start": 175.645,
+      "end": 179.115,
+      "words": [
+        {
+          "start": 175.645,
+          "end": 175.965,
+          "text": "choose",
+          "emphasis": false
+        },
+        {
+          "start": 175.965,
+          "end": 176.425,
+          "text": "பண்ணிக்குங்க,",
+          "emphasis": false
+        },
+        {
+          "start": 176.765,
+          "end": 177.835,
+          "text": "payment",
+          "emphasis": true
+        },
+        {
+          "start": 177.835,
+          "end": 178.295,
+          "text": "option",
+          "emphasis": false
+        },
+        {
+          "start": 178.295,
+          "end": 179.115,
+          "text": "கேட்கும்",
+          "emphasis": false
+        }
+      ],
+      "y": 0.885,
+      "x": 0.5,
+      "w": 0.7
+    },
+    {
+      "start": 179.455,
+      "end": 181.595,
+      "words": [
+        {
+          "start": 179.455,
+          "end": 179.795,
+          "text": "google",
+          "emphasis": false
+        },
+        {
+          "start": 179.795,
+          "end": 180.015,
+          "text": "pay,",
+          "emphasis": false
+        },
+        {
+          "start": 180.095,
+          "end": 180.375,
+          "text": "phone",
+          "emphasis": false
+        },
+        {
+          "start": 180.375,
+          "end": 180.675,
+          "text": "pay",
+          "emphasis": false
+        },
+        {
+          "start": 180.675,
+          "end": 181.535,
+          "text": "பொருளுக்குக்கு",
+          "emphasis": false
+        },
+        {
+          "start": 181.535,
+          "end": 181.595,
+          "text": "போகும்",
+          "emphasis": false
+        }
+      ],
+      "y": 0.885,
+      "x": 0.5,
+      "w": 0.7
+    },
+    {
+      "start": 183.765,
+      "end": 185.585,
+      "words": [
+        {
+          "start": 183.765,
+          "end": 184.005,
+          "text": "pay",
+          "emphasis": false
+        },
+        {
+          "start": 184.005,
+          "end": 184.245,
+          "text": "on",
+          "emphasis": false
+        },
+        {
+          "start": 184.245,
+          "end": 184.485,
+          "text": "delivery",
+          "emphasis": false
+        },
+        {
+          "start": 184.485,
+          "end": 184.825,
+          "text": "என்னுடைய",
+          "emphasis": false
+        },
+        {
+          "start": 184.825,
+          "end": 185.085,
+          "text": "location",
+          "emphasis": false
+        },
+        {
+          "start": 185.085,
+          "end": 185.585,
+          "text": "வெளியில்",
+          "emphasis": false
+        }
+      ],
+      "y": 0.885,
+      "x": 0.5,
+      "w": 0.7
+    },
+    {
+      "start": 185.585,
+      "end": 187.845,
+      "words": [
+        {
+          "start": 185.585,
+          "end": 185.755,
+          "text": "available-ஆ",
+          "emphasis": false
+        },
+        {
+          "start": 185.755,
+          "end": 185.925,
+          "text": "இல்ல",
+          "emphasis": false
+        },
+        {
+          "start": 185.925,
+          "end": 186.545,
+          "text": "maybe",
+          "emphasis": false
+        },
+        {
+          "start": 186.545,
+          "end": 187.105,
+          "text": "உங்களுக்கு",
+          "emphasis": false
+        },
+        {
+          "start": 187.105,
+          "end": 187.325,
+          "text": "இருந்தா",
+          "emphasis": false
+        },
+        {
+          "start": 187.325,
+          "end": 187.498,
+          "text": "pay",
+          "emphasis": false
+        },
+        {
+          "start": 187.498,
+          "end": 187.672,
+          "text": "on",
+          "emphasis": false
+        },
+        {
+          "start": 187.672,
+          "end": 187.845,
+          "text": "delivery",
+          "emphasis": false
+        }
+      ],
+      "y": 0.885,
+      "x": 0.5,
+      "w": 0.7
+    },
+    {
+      "start": 187.845,
+      "end": 190.935,
+      "words": [
+        {
+          "start": 187.845,
+          "end": 188.185,
+          "text": "கொடுத்து",
+          "emphasis": false
+        },
+        {
+          "start": 188.185,
+          "end": 188.705,
+          "text": "செய்யுங்கள்",
+          "emphasis": false
+        },
+        {
+          "start": 188.705,
+          "end": 189.135,
+          "text": "ஏதோ",
+          "emphasis": false
+        },
+        {
+          "start": 189.135,
+          "end": 189.495,
+          "text": "எந்த",
+          "emphasis": false
+        },
+        {
+          "start": 189.495,
+          "end": 189.795,
+          "text": "payment",
+          "emphasis": true
+        },
+        {
+          "start": 189.795,
+          "end": 190.135,
+          "text": "app",
+          "emphasis": false
+        },
+        {
+          "start": 190.135,
+          "end": 190.595,
+          "text": "வேண்டுமோ",
+          "emphasis": false
+        },
+        {
+          "start": 190.595,
+          "end": 190.935,
+          "text": "அந்த",
+          "emphasis": false
+        }
+      ],
+      "y": 0.885,
+      "x": 0.5,
+      "w": 0.7
+    },
+    {
+      "start": 190.935,
+      "end": 192.735,
+      "words": [
+        {
+          "start": 190.935,
+          "end": 191.095,
+          "text": "app",
+          "emphasis": false
+        },
+        {
+          "start": 191.095,
+          "end": 191.505,
+          "text": "select",
+          "emphasis": false
+        },
+        {
+          "start": 191.505,
+          "end": 191.915,
+          "text": "பண்ணி",
+          "emphasis": false
+        },
+        {
+          "start": 191.915,
+          "end": 192.325,
+          "text": "pay",
+          "emphasis": false
+        },
+        {
+          "start": 192.325,
+          "end": 192.735,
+          "text": "பண்ணுங்க",
+          "emphasis": false
+        }
+      ],
+      "y": 0.885,
+      "x": 0.5,
+      "w": 0.7
+    },
+    {
+      "start": 192.735,
+      "end": 194.575,
+      "words": [
+        {
+          "start": 192.735,
+          "end": 193.065,
+          "text": "pay",
+          "emphasis": false
+        },
+        {
+          "start": 193.065,
+          "end": 193.395,
+          "text": "பண்ணீங்கனா",
+          "emphasis": false
+        },
+        {
+          "start": 193.395,
+          "end": 193.675,
+          "text": "அவ்வளவுதான்",
+          "emphasis": false
+        },
+        {
+          "start": 193.675,
+          "end": 193.795,
+          "text": "order",
+          "emphasis": true
+        },
+        {
+          "start": 193.795,
+          "end": 194.075,
+          "text": "place",
+          "emphasis": false
+        },
+        {
+          "start": 194.075,
+          "end": 194.575,
+          "text": "ஆயிரும்",
+          "emphasis": false
+        }
+      ],
+      "y": 0.885,
+      "x": 0.5,
+      "w": 0.7
+    },
+    {
+      "start": 194.575,
+      "end": 197.025,
+      "words": [
+        {
+          "start": 194.575,
+          "end": 195.175,
+          "text": "place",
+          "emphasis": false
+        },
+        {
+          "start": 195.175,
+          "end": 195.695,
+          "text": "ஆனதுக்கு",
+          "emphasis": false
+        },
+        {
+          "start": 195.695,
+          "end": 196.015,
+          "text": "அப்புறம்",
+          "emphasis": false
+        },
+        {
+          "start": 196.015,
+          "end": 196.625,
+          "text": "நீங்க",
+          "emphasis": false
+        },
+        {
+          "start": 196.625,
+          "end": 196.845,
+          "text": "போய்ட்ட",
+          "emphasis": false
+        },
+        {
+          "start": 196.845,
+          "end": 197.025,
+          "text": "உங்க",
+          "emphasis": false
+        }
+      ],
+      "y": 0.885,
+      "x": 0.5,
+      "w": 0.7
+    },
+    {
+      "start": 197.025,
+      "end": 197.505,
+      "words": [
+        {
+          "start": 197.025,
+          "end": 197.225,
+          "text": "order",
+          "emphasis": true
+        },
+        {
+          "start": 197.225,
+          "end": 197.505,
+          "text": "ஐ",
+          "emphasis": false
+        }
+      ],
+      "y": 0.885,
+      "x": 0.5,
+      "w": 0.7
+    },
+    {
+      "start": 197.875,
+      "end": 200.355,
+      "words": [
+        {
+          "start": 197.875,
+          "end": 198.075,
+          "text": "இந்த",
+          "emphasis": false
+        },
+        {
+          "start": 198.075,
+          "end": 198.615,
+          "text": "profileல",
+          "emphasis": false
+        },
+        {
+          "start": 198.615,
+          "end": 199.215,
+          "text": "medicine",
+          "emphasis": false
+        },
+        {
+          "start": 199.375,
+          "end": 199.875,
+          "text": "orders",
+          "emphasis": false
+        },
+        {
+          "start": 199.875,
+          "end": 200.235,
+          "text": "என்று",
+          "emphasis": false
+        },
+        {
+          "start": 200.235,
+          "end": 200.355,
+          "text": "இருக்கா",
+          "emphasis": false
+        }
+      ],
+      "y": 0.885,
+      "x": 0.5,
+      "w": 0.7
+    },
+    {
+      "start": 200.855,
+      "end": 201.885,
+      "words": [
+        {
+          "start": 200.855,
+          "end": 201.065,
+          "text": "இங்க",
+          "emphasis": false
+        },
+        {
+          "start": 201.065,
+          "end": 201.465,
+          "text": "பாத்தீங்களா",
+          "emphasis": false
+        },
+        {
+          "start": 201.465,
+          "end": 201.745,
+          "text": "எனக்கு",
+          "emphasis": false
+        },
+        {
+          "start": 201.745,
+          "end": 201.885,
+          "text": "இங்க",
+          "emphasis": false
+        }
+      ],
+      "y": 0.885,
+      "x": 0.5,
+      "w": 0.7
+    },
+    {
+      "start": 202.345,
+      "end": 202.855,
+      "words": [
+        {
+          "start": 202.345,
+          "end": 202.595,
+          "text": "purchase",
+          "emphasis": false
+        },
+        {
+          "start": 202.595,
+          "end": 202.855,
+          "text": "done",
+          "emphasis": false
+        }
+      ],
+      "y": 0.885,
+      "x": 0.5,
+      "w": 0.7
+    },
+    {
+      "start": 202.855,
+      "end": 205.115,
+      "words": [
+        {
+          "start": 202.855,
+          "end": 203.575,
+          "text": "25th",
+          "emphasis": false
+        },
+        {
+          "start": 203.575,
+          "end": 204.415,
+          "text": "இது",
+          "emphasis": false
+        },
+        {
+          "start": 204.415,
+          "end": 204.595,
+          "text": "order",
+          "emphasis": true
+        },
+        {
+          "start": 204.595,
+          "end": 205.115,
+          "text": "ஆயிருச்சு.",
+          "emphasis": false
+        }
+      ],
+      "y": 0.885,
+      "x": 0.5,
+      "w": 0.7
+    },
+    {
+      "start": 207.585,
+      "end": 210.435,
+      "words": [
+        {
+          "start": 207.585,
+          "end": 208.355,
+          "text": "offlineல",
+          "emphasis": false
+        },
+        {
+          "start": 208.355,
+          "end": 208.935,
+          "text": "பண்ணிருக்கு,",
+          "emphasis": false
+        },
+        {
+          "start": 208.955,
+          "end": 209.815,
+          "text": "offlineல",
+          "emphasis": false
+        },
+        {
+          "start": 209.815,
+          "end": 210.195,
+          "text": "பண்ணதான்ல",
+          "emphasis": false
+        },
+        {
+          "start": 210.195,
+          "end": 210.355,
+          "text": "இது",
+          "emphasis": false
+        },
+        {
+          "start": 210.355,
+          "end": 210.435,
+          "text": "இங்க",
+          "emphasis": false
+        }
+      ],
+      "y": 0.885,
+      "x": 0.5,
+      "w": 0.7
+    },
+    {
+      "start": 210.435,
+      "end": 214.325,
+      "words": [
+        {
+          "start": 210.435,
+          "end": 210.935,
+          "text": "காமிக்குது",
+          "emphasis": false
+        },
+        {
+          "start": 210.935,
+          "end": 211.655,
+          "text": "இங்கே",
+          "emphasis": false
+        },
+        {
+          "start": 211.655,
+          "end": 212.695,
+          "text": "தோன்றிட்டால்",
+          "emphasis": false
+        },
+        {
+          "start": 212.695,
+          "end": 212.855,
+          "text": "வேண்டுமானால்",
+          "emphasis": false
+        },
+        {
+          "start": 212.855,
+          "end": 213.435,
+          "text": "நீங்கள்",
+          "emphasis": false
+        },
+        {
+          "start": 213.435,
+          "end": 213.815,
+          "text": "பார்க்க",
+          "emphasis": false
+        },
+        {
+          "start": 213.815,
+          "end": 214.195,
+          "text": "முடியும்",
+          "emphasis": false
+        }
+      ],
+      "y": 0.885,
+      "x": 0.5,
+      "w": 0.7
+    },
+    {
+      "start": 214.325,
+      "end": 215.305,
+      "words": [
+        {
+          "start": 214.325,
+          "end": 214.605,
+          "text": "தான்",
+          "emphasis": false
+        },
+        {
+          "start": 214.605,
+          "end": 214.955,
+          "text": "இந்த",
+          "emphasis": false
+        },
+        {
+          "start": 214.955,
+          "end": 215.305,
+          "text": "வீடியோ,",
+          "emphasis": false
+        }
+      ],
+      "y": 0.885,
+      "x": 0.5,
+      "w": 0.7
+    },
+    {
+      "start": 215.705,
+      "end": 216.665,
+      "words": [
+        {
+          "start": 215.705,
+          "end": 216.025,
+          "text": "பிடிச்சிருந்தா",
+          "emphasis": false
+        },
+        {
+          "start": 216.025,
+          "end": 216.345,
+          "text": "like",
+          "emphasis": false
+        },
+        {
+          "start": 216.345,
+          "end": 216.665,
+          "text": "பண்ணுங்க",
+          "emphasis": false
+        }
+      ],
+      "y": 0.885,
+      "x": 0.5,
+      "w": 0.7
+    },
+    {
+      "start": 217.825,
+      "end": 219.355,
+      "words": [
+        {
+          "start": 217.825,
+          "end": 218.262,
+          "text": "அடுத்த",
+          "emphasis": false
+        },
+        {
+          "start": 218.262,
+          "end": 218.808,
+          "text": "வீடியோல",
+          "emphasis": false
+        },
+        {
+          "start": 218.808,
+          "end": 219.355,
+          "text": "சந்திப்போம்",
+          "emphasis": false
+        }
+      ],
+      "y": 0.885,
+      "x": 0.5,
+      "w": 0.7
+    }
+  ],
+  "layouts": [
+    {
+      "start": 0.0,
+      "end": 9.09,
+      "layout": "intro_card",
+      "asset": null,
+      "asset_size": null,
+      "asset_focus": [
+        0.5,
+        0.5
+      ],
+      "region": null,
+      "asset_rect": null,
+      "ken_burns": [
+        1.0,
+        1.0
+      ],
+      "video_crop": [
+        0.0,
+        0.0,
+        0.5993,
+        0.8847
+      ],
+      "bubble": null,
+      "highlights": [],
+      "transition_in": "cut",
+      "card_bg": null,
+      "note": "opener",
+      "asset_kind": "image",
+      "pieces": [],
+      "blurs": [],
+      "panel_title": "Apollo 24|7",
+      "panel_subtitle": "Medicine Order பண்றது எப்படி?",
+      "panel_kicker": "ANDROID TAMILAN",
+      "still": null
+    },
+    {
+      "start": 9.09,
+      "end": 18.29,
+      "layout": "talking_head_full",
+      "asset": null,
+      "asset_size": null,
+      "asset_focus": [
+        0.5,
+        0.5
+      ],
+      "region": null,
+      "asset_rect": null,
+      "ken_burns": [
+        1.0,
+        1.0
+      ],
+      "video_crop": null,
+      "bubble": null,
+      "highlights": [],
+      "transition_in": "whip_blur",
+      "card_bg": null,
+      "note": null,
+      "asset_kind": "image",
+      "pieces": [],
+      "blurs": [],
+      "panel_title": null,
+      "panel_subtitle": null,
+      "panel_kicker": null,
+      "still": null
+    },
+    {
+      "start": 18.29,
+      "end": 42.91,
+      "layout": "phone_demo",
+      "asset": "input/broll/mobile Screen record.mp4",
+      "asset_size": [
+        720,
+        1600
+      ],
+      "asset_focus": [
+        0.5,
+        0.5
+      ],
+      "region": null,
+      "asset_rect": null,
+      "ken_burns": [
+        1.0,
+        1.0
+      ],
+      "video_crop": [
+        0.0519,
+        0.0,
+        0.44,
+        1.0
+      ],
+      "bubble": null,
+      "highlights": [],
+      "transition_in": "slide_left",
+      "card_bg": null,
+      "note": "login",
+      "asset_kind": "video",
+      "pieces": [
+        {
+          "start": 21.98,
+          "end": 24.77,
+          "asset_in": 5.07,
+          "rate": 1.0
+        },
+        {
+          "start": 24.77,
+          "end": 26.41,
+          "asset_in": 8.92,
+          "rate": 1.0
+        },
+        {
+          "start": 26.41,
+          "end": 29.3,
+          "asset_in": 10.92,
+          "rate": 1.0
+        },
+        {
+          "start": 29.3,
+          "end": 32.54,
+          "asset_in": 14.52,
+          "rate": 1.0
+        },
+        {
+          "start": 32.54,
+          "end": 34.98,
+          "asset_in": 19.02,
+          "rate": 1.0
+        },
+        {
+          "start": 34.98,
+          "end": 41.67,
+          "asset_in": 22.72,
+          "rate": 1.0
+        },
+        {
+          "start": 41.67,
+          "end": 42.91,
+          "asset_in": 29.62,
+          "rate": 1.0
+        }
+      ],
+      "blurs": [
+        {
+          "rect": [
+            0.0,
+            0.27,
+            1.0,
+            0.41
+          ],
+          "start": 13.0,
+          "end": 25.5,
+          "label": "login phone number field"
+        },
+        {
+          "rect": [
+            0.0,
+            0.7,
+            1.0,
+            0.22
+          ],
+          "start": 17.0,
+          "end": 22.5,
+          "label": "Google phone-number chooser"
+        },
+        {
+          "rect": [
+            0.0,
+            0.24,
+            1.0,
+            0.07
+          ],
+          "start": 23.0,
+          "end": 32.0,
+          "label": "OTP sent to number"
+        },
+        {
+          "rect": [
+            0.0,
+            0.29,
+            1.0,
+            0.09
+          ],
+          "start": 25.5,
+          "end": 29.0,
+          "label": "OTP digits"
+        },
+        {
+          "rect": [
+            0.0,
+            0.0,
+            0.65,
+            0.105
+          ],
+          "start": 50.0,
+          "end": 66.0,
+          "label": "delivering-to pincode"
+        },
+        {
+          "rect": [
+            0.0,
+            0.81,
+            0.88,
+            0.08
+          ],
+          "start": 139.0,
+          "end": 152.5,
+          "label": "deliver-to footer (name, phone, address)"
+        },
+        {
+          "rect": [
+            0.0,
+            0.81,
+            0.88,
+            0.08
+          ],
+          "start": 161.5,
+          "end": 179.0,
+          "label": "deliver-to footer (name, phone, address)"
+        },
+        {
+          "rect": [
+            0.0,
+            0.81,
+            0.88,
+            0.08
+          ],
+          "start": 182.5,
+          "end": 235.5,
+          "label": "deliver-to footer (name, phone, address)"
+        },
+        {
+          "rect": [
+            0.0,
+            0.07,
+            1.0,
+            0.93
+          ],
+          "start": 184.0,
+          "end": 222.5,
+          "label": "whole address flow: map, address, house no., recipient name/phone, email suggestions"
+        },
+        {
+          "rect": [
+            0.0,
+            0.81,
+            0.88,
+            0.08
+          ],
+          "start": 236.5,
+          "end": 262.0,
+          "label": "deliver-to footer (name, phone, address)"
+        },
+        {
+          "rect": [
+            0.0,
+            0.0,
+            0.65,
+            0.105
+          ],
+          "start": 258.0,
+          "end": 265.0,
+          "label": "home pincode"
+        },
+        {
+          "rect": [
+            0.15,
+            0.09,
+            0.75,
+            0.07
+          ],
+          "start": 262.0,
+          "end": 268.0,
+          "label": "profile phone number"
+        },
+        {
+          "rect": [
+            0.0,
+            0.29,
+            1.0,
+            0.05
+          ],
+          "start": 266.0,
+          "end": 301.0,
+          "label": "bill number"
+        },
+        {
+          "rect": [
+            0.0,
+            0.015,
+            0.65,
+            0.05
+          ],
+          "start": 299.0,
+          "end": 346.0,
+          "label": "order id"
+        },
+        {
+          "rect": [
+            0.0,
+            0.29,
+            1.0,
+            0.05
+          ],
+          "start": 320.0,
+          "end": 327.0,
+          "label": "bill number"
+        }
+      ],
+      "panel_title": "Login",
+      "panel_subtitle": "Mobile number + OTP",
+      "panel_kicker": "STEP 1",
+      "still": null
+    },
+    {
+      "start": 42.91,
+      "end": 71.66,
+      "layout": "phone_demo",
+      "asset": "input/broll/mobile Screen record.mp4",
+      "asset_size": [
+        720,
+        1600
+      ],
+      "asset_focus": [
+        0.5,
+        0.5
+      ],
+      "region": null,
+      "asset_rect": null,
+      "ken_burns": [
+        1.0,
+        1.0
+      ],
+      "video_crop": [
+        0.0519,
+        0.0,
+        0.44,
+        1.0
+      ],
+      "bubble": null,
+      "highlights": [],
+      "transition_in": "slide_left",
+      "card_bg": null,
+      "note": "permissions, home",
+      "asset_kind": "video",
+      "pieces": [
+        {
+          "start": 42.91,
+          "end": 43.3,
+          "asset_in": 31.07,
+          "rate": 1.0
+        },
+        {
+          "start": 43.3,
+          "end": 44.54,
+          "asset_in": 31.67,
+          "rate": 1.0
+        },
+        {
+          "start": 44.54,
+          "end": 45.78,
+          "asset_in": 33.22,
+          "rate": 1.0
+        },
+        {
+          "start": 45.78,
+          "end": 50.22,
+          "asset_in": 34.57,
+          "rate": 1.0
+        },
+        {
+          "start": 50.22,
+          "end": 54.36,
+          "asset_in": 39.27,
+          "rate": 1.0
+        },
+        {
+          "start": 54.36,
+          "end": 56.7,
+          "asset_in": 44.37,
+          "rate": 1.0
+        },
+        {
+          "start": 56.7,
+          "end": 57.09,
+          "asset_in": 48.17,
+          "rate": 1.0
+        },
+        {
+          "start": 57.09,
+          "end": 57.58,
+          "asset_in": 48.87,
+          "rate": 1.0
+        },
+        {
+          "start": 57.58,
+          "end": 58.87,
+          "asset_in": 49.67,
+          "rate": 1.0
+        },
+        {
+          "start": 58.87,
+          "end": 61.06,
+          "asset_in": 51.22,
+          "rate": 1.0
+        },
+        {
+          "start": 61.06,
+          "end": 66.45,
+          "asset_in": 53.52,
+          "rate": 1.0
+        },
+        {
+          "start": 66.45,
+          "end": 67.49,
+          "asset_in": 59.32,
+          "rate": 1.0
+        },
+        {
+          "start": 67.49,
+          "end": 71.66,
+          "asset_in": 60.52,
+          "rate": 1.0
+        }
+      ],
+      "blurs": [
+        {
+          "rect": [
+            0.0,
+            0.27,
+            1.0,
+            0.41
+          ],
+          "start": 13.0,
+          "end": 25.5,
+          "label": "login phone number field"
+        },
+        {
+          "rect": [
+            0.0,
+            0.7,
+            1.0,
+            0.22
+          ],
+          "start": 17.0,
+          "end": 22.5,
+          "label": "Google phone-number chooser"
+        },
+        {
+          "rect": [
+            0.0,
+            0.24,
+            1.0,
+            0.07
+          ],
+          "start": 23.0,
+          "end": 32.0,
+          "label": "OTP sent to number"
+        },
+        {
+          "rect": [
+            0.0,
+            0.29,
+            1.0,
+            0.09
+          ],
+          "start": 25.5,
+          "end": 29.0,
+          "label": "OTP digits"
+        },
+        {
+          "rect": [
+            0.0,
+            0.0,
+            0.65,
+            0.105
+          ],
+          "start": 50.0,
+          "end": 66.0,
+          "label": "delivering-to pincode"
+        },
+        {
+          "rect": [
+            0.0,
+            0.81,
+            0.88,
+            0.08
+          ],
+          "start": 139.0,
+          "end": 152.5,
+          "label": "deliver-to footer (name, phone, address)"
+        },
+        {
+          "rect": [
+            0.0,
+            0.81,
+            0.88,
+            0.08
+          ],
+          "start": 161.5,
+          "end": 179.0,
+          "label": "deliver-to footer (name, phone, address)"
+        },
+        {
+          "rect": [
+            0.0,
+            0.81,
+            0.88,
+            0.08
+          ],
+          "start": 182.5,
+          "end": 235.5,
+          "label": "deliver-to footer (name, phone, address)"
+        },
+        {
+          "rect": [
+            0.0,
+            0.07,
+            1.0,
+            0.93
+          ],
+          "start": 184.0,
+          "end": 222.5,
+          "label": "whole address flow: map, address, house no., recipient name/phone, email suggestions"
+        },
+        {
+          "rect": [
+            0.0,
+            0.81,
+            0.88,
+            0.08
+          ],
+          "start": 236.5,
+          "end": 262.0,
+          "label": "deliver-to footer (name, phone, address)"
+        },
+        {
+          "rect": [
+            0.0,
+            0.0,
+            0.65,
+            0.105
+          ],
+          "start": 258.0,
+          "end": 265.0,
+          "label": "home pincode"
+        },
+        {
+          "rect": [
+            0.15,
+            0.09,
+            0.75,
+            0.07
+          ],
+          "start": 262.0,
+          "end": 268.0,
+          "label": "profile phone number"
+        },
+        {
+          "rect": [
+            0.0,
+            0.29,
+            1.0,
+            0.05
+          ],
+          "start": 266.0,
+          "end": 301.0,
+          "label": "bill number"
+        },
+        {
+          "rect": [
+            0.0,
+            0.015,
+            0.65,
+            0.05
+          ],
+          "start": 299.0,
+          "end": 346.0,
+          "label": "order id"
+        },
+        {
+          "rect": [
+            0.0,
+            0.29,
+            1.0,
+            0.05
+          ],
+          "start": 320.0,
+          "end": 327.0,
+          "label": "bill number"
+        }
+      ],
+      "panel_title": "App Home",
+      "panel_subtitle": "Location & notifications",
+      "panel_kicker": "STEP 2",
+      "still": null
+    },
+    {
+      "start": 71.66,
+      "end": 108.173,
+      "layout": "phone_demo",
+      "asset": "input/broll/mobile Screen record.mp4",
+      "asset_size": [
+        720,
+        1600
+      ],
+      "asset_focus": [
+        0.5,
+        0.5
+      ],
+      "region": null,
+      "asset_rect": null,
+      "ken_burns": [
+        1.0,
+        1.0
+      ],
+      "video_crop": [
+        0.0519,
+        0.0,
+        0.44,
+        1.0
+      ],
+      "bubble": null,
+      "highlights": [],
+      "transition_in": "slide_left",
+      "card_bg": null,
+      "note": "search + results",
+      "asset_kind": "video",
+      "pieces": [
+        {
+          "start": 71.66,
+          "end": 75.08,
+          "asset_in": 65.0,
+          "rate": 1.0
+        },
+        {
+          "start": 75.08,
+          "end": 76.37,
+          "asset_in": 68.42,
+          "rate": 1.0
+        },
+        {
+          "start": 76.37,
+          "end": 77.86,
+          "asset_in": 70.22,
+          "rate": 1.0
+        },
+        {
+          "start": 77.86,
+          "end": 78.15,
+          "asset_in": 72.67,
+          "rate": 1.0
+        },
+        {
+          "start": 78.15,
+          "end": 78.99,
+          "asset_in": 74.17,
+          "rate": 1.0
+        },
+        {
+          "start": 78.99,
+          "end": 79.68,
+          "asset_in": 75.52,
+          "rate": 1.0
+        },
+        {
+          "start": 79.68,
+          "end": 80.07,
+          "asset_in": 76.77,
+          "rate": 1.0
+        },
+        {
+          "start": 80.07,
+          "end": 80.41,
+          "asset_in": 80.67,
+          "rate": 1.0
+        },
+        {
+          "start": 80.41,
+          "end": 81.0,
+          "asset_in": 81.22,
+          "rate": 1.0
+        },
+        {
+          "start": 81.0,
+          "end": 84.49,
+          "asset_in": 82.82,
+          "rate": 1.0
+        },
+        {
+          "start": 84.49,
+          "end": 86.323,
+          "asset_in": 92.27,
+          "rate": 3.0
+        },
+        {
+          "start": 86.323,
+          "end": 89.813,
+          "asset_in": 97.999,
+          "rate": 1.0
+        },
+        {
+          "start": 89.813,
+          "end": 90.103,
+          "asset_in": 101.72,
+          "rate": 1.0
+        },
+        {
+          "start": 90.103,
+          "end": 90.543,
+          "asset_in": 102.97,
+          "rate": 1.0
+        },
+        {
+          "start": 90.543,
+          "end": 97.133,
+          "asset_in": 105.27,
+          "rate": 1.0
+        },
+        {
+          "start": 97.133,
+          "end": 108.173,
+          "asset_in": 112.37,
+          "rate": 1.0
+        }
+      ],
+      "blurs": [
+        {
+          "rect": [
+            0.0,
+            0.27,
+            1.0,
+            0.41
+          ],
+          "start": 13.0,
+          "end": 25.5,
+          "label": "login phone number field"
+        },
+        {
+          "rect": [
+            0.0,
+            0.7,
+            1.0,
+            0.22
+          ],
+          "start": 17.0,
+          "end": 22.5,
+          "label": "Google phone-number chooser"
+        },
+        {
+          "rect": [
+            0.0,
+            0.24,
+            1.0,
+            0.07
+          ],
+          "start": 23.0,
+          "end": 32.0,
+          "label": "OTP sent to number"
+        },
+        {
+          "rect": [
+            0.0,
+            0.29,
+            1.0,
+            0.09
+          ],
+          "start": 25.5,
+          "end": 29.0,
+          "label": "OTP digits"
+        },
+        {
+          "rect": [
+            0.0,
+            0.0,
+            0.65,
+            0.105
+          ],
+          "start": 50.0,
+          "end": 66.0,
+          "label": "delivering-to pincode"
+        },
+        {
+          "rect": [
+            0.0,
+            0.81,
+            0.88,
+            0.08
+          ],
+          "start": 139.0,
+          "end": 152.5,
+          "label": "deliver-to footer (name, phone, address)"
+        },
+        {
+          "rect": [
+            0.0,
+            0.81,
+            0.88,
+            0.08
+          ],
+          "start": 161.5,
+          "end": 179.0,
+          "label": "deliver-to footer (name, phone, address)"
+        },
+        {
+          "rect": [
+            0.0,
+            0.81,
+            0.88,
+            0.08
+          ],
+          "start": 182.5,
+          "end": 235.5,
+          "label": "deliver-to footer (name, phone, address)"
+        },
+        {
+          "rect": [
+            0.0,
+            0.07,
+            1.0,
+            0.93
+          ],
+          "start": 184.0,
+          "end": 222.5,
+          "label": "whole address flow: map, address, house no., recipient name/phone, email suggestions"
+        },
+        {
+          "rect": [
+            0.0,
+            0.81,
+            0.88,
+            0.08
+          ],
+          "start": 236.5,
+          "end": 262.0,
+          "label": "deliver-to footer (name, phone, address)"
+        },
+        {
+          "rect": [
+            0.0,
+            0.0,
+            0.65,
+            0.105
+          ],
+          "start": 258.0,
+          "end": 265.0,
+          "label": "home pincode"
+        },
+        {
+          "rect": [
+            0.15,
+            0.09,
+            0.75,
+            0.07
+          ],
+          "start": 262.0,
+          "end": 268.0,
+          "label": "profile phone number"
+        },
+        {
+          "rect": [
+            0.0,
+            0.29,
+            1.0,
+            0.05
+          ],
+          "start": 266.0,
+          "end": 301.0,
+          "label": "bill number"
+        },
+        {
+          "rect": [
+            0.0,
+            0.015,
+            0.65,
+            0.05
+          ],
+          "start": 299.0,
+          "end": 346.0,
+          "label": "order id"
+        },
+        {
+          "rect": [
+            0.0,
+            0.29,
+            1.0,
+            0.05
+          ],
+          "start": 320.0,
+          "end": 327.0,
+          "label": "bill number"
+        }
+      ],
+      "panel_title": "Search",
+      "panel_subtitle": "Sunscreen cream",
+      "panel_kicker": "STEP 3",
+      "still": null
+    },
+    {
+      "start": 108.173,
+      "end": 132.253,
+      "layout": "phone_demo",
+      "asset": "input/broll/mobile Screen record.mp4",
+      "asset_size": [
+        720,
+        1600
+      ],
+      "asset_focus": [
+        0.5,
+        0.5
+      ],
+      "region": null,
+      "asset_rect": null,
+      "ken_burns": [
+        1.0,
+        1.0
+      ],
+      "video_crop": [
+        0.0519,
+        0.0,
+        0.44,
+        1.0
+      ],
+      "bubble": null,
+      "highlights": [],
+      "transition_in": "slide_left",
+      "card_bg": null,
+      "note": "cart",
+      "asset_kind": "video",
+      "pieces": [
+        {
+          "start": 108.173,
+          "end": 113.363,
+          "asset_in": 124.12,
+          "rate": 1.0
+        },
+        {
+          "start": 113.363,
+          "end": 124.503,
+          "asset_in": 130.22,
+          "rate": 1.0
+        },
+        {
+          "start": 124.503,
+          "end": 126.093,
+          "asset_in": 141.52,
+          "rate": 1.0
+        },
+        {
+          "start": 126.093,
+          "end": 130.133,
+          "asset_in": 144.37,
+          "rate": 1.0
+        },
+        {
+          "start": 130.133,
+          "end": 130.423,
+          "asset_in": 149.22,
+          "rate": 1.0
+        },
+        {
+          "start": 130.423,
+          "end": 131.963,
+          "asset_in": 149.92,
+          "rate": 1.0
+        },
+        {
+          "start": 131.963,
+          "end": 132.253,
+          "asset_in": 152.27,
+          "rate": 1.0
+        }
+      ],
+      "blurs": [
+        {
+          "rect": [
+            0.0,
+            0.27,
+            1.0,
+            0.41
+          ],
+          "start": 13.0,
+          "end": 25.5,
+          "label": "login phone number field"
+        },
+        {
+          "rect": [
+            0.0,
+            0.7,
+            1.0,
+            0.22
+          ],
+          "start": 17.0,
+          "end": 22.5,
+          "label": "Google phone-number chooser"
+        },
+        {
+          "rect": [
+            0.0,
+            0.24,
+            1.0,
+            0.07
+          ],
+          "start": 23.0,
+          "end": 32.0,
+          "label": "OTP sent to number"
+        },
+        {
+          "rect": [
+            0.0,
+            0.29,
+            1.0,
+            0.09
+          ],
+          "start": 25.5,
+          "end": 29.0,
+          "label": "OTP digits"
+        },
+        {
+          "rect": [
+            0.0,
+            0.0,
+            0.65,
+            0.105
+          ],
+          "start": 50.0,
+          "end": 66.0,
+          "label": "delivering-to pincode"
+        },
+        {
+          "rect": [
+            0.0,
+            0.81,
+            0.88,
+            0.08
+          ],
+          "start": 139.0,
+          "end": 152.5,
+          "label": "deliver-to footer (name, phone, address)"
+        },
+        {
+          "rect": [
+            0.0,
+            0.81,
+            0.88,
+            0.08
+          ],
+          "start": 161.5,
+          "end": 179.0,
+          "label": "deliver-to footer (name, phone, address)"
+        },
+        {
+          "rect": [
+            0.0,
+            0.81,
+            0.88,
+            0.08
+          ],
+          "start": 182.5,
+          "end": 235.5,
+          "label": "deliver-to footer (name, phone, address)"
+        },
+        {
+          "rect": [
+            0.0,
+            0.07,
+            1.0,
+            0.93
+          ],
+          "start": 184.0,
+          "end": 222.5,
+          "label": "whole address flow: map, address, house no., recipient name/phone, email suggestions"
+        },
+        {
+          "rect": [
+            0.0,
+            0.81,
+            0.88,
+            0.08
+          ],
+          "start": 236.5,
+          "end": 262.0,
+          "label": "deliver-to footer (name, phone, address)"
+        },
+        {
+          "rect": [
+            0.0,
+            0.0,
+            0.65,
+            0.105
+          ],
+          "start": 258.0,
+          "end": 265.0,
+          "label": "home pincode"
+        },
+        {
+          "rect": [
+            0.15,
+            0.09,
+            0.75,
+            0.07
+          ],
+          "start": 262.0,
+          "end": 268.0,
+          "label": "profile phone number"
+        },
+        {
+          "rect": [
+            0.0,
+            0.29,
+            1.0,
+            0.05
+          ],
+          "start": 266.0,
+          "end": 301.0,
+          "label": "bill number"
+        },
+        {
+          "rect": [
+            0.0,
+            0.015,
+            0.65,
+            0.05
+          ],
+          "start": 299.0,
+          "end": 346.0,
+          "label": "order id"
+        },
+        {
+          "rect": [
+            0.0,
+            0.29,
+            1.0,
+            0.05
+          ],
+          "start": 320.0,
+          "end": 327.0,
+          "label": "bill number"
+        }
+      ],
+      "panel_title": "Add to Cart",
+      "panel_subtitle": "MRP ₹220 → ₹110",
+      "panel_kicker": "STEP 4",
+      "still": null
+    },
+    {
+      "start": 132.253,
+      "end": 153.618,
+      "layout": "phone_demo",
+      "asset": "input/broll/mobile Screen record.mp4",
+      "asset_size": [
+        720,
+        1600
+      ],
+      "asset_focus": [
+        0.5,
+        0.5
+      ],
+      "region": null,
+      "asset_rect": null,
+      "ken_burns": [
+        1.0,
+        1.0
+      ],
+      "video_crop": [
+        0.0519,
+        0.0,
+        0.44,
+        1.0
+      ],
+      "bubble": null,
+      "highlights": [],
+      "transition_in": "slide_left",
+      "card_bg": null,
+      "note": "bill, coupons",
+      "asset_kind": "video",
+      "pieces": [
+        {
+          "start": 132.253,
+          "end": 138.143,
+          "asset_in": 153.92,
+          "rate": 1.0
+        },
+        {
+          "start": 138.143,
+          "end": 145.583,
+          "asset_in": 160.67,
+          "rate": 1.0
+        },
+        {
+          "start": 145.583,
+          "end": 148.173,
+          "asset_in": 168.62,
+          "rate": 1.0
+        },
+        {
+          "start": 148.173,
+          "end": 150.698,
+          "asset_in": 171.37,
+          "rate": 4.0
+        },
+        {
+          "start": 150.698,
+          "end": 153.618,
+          "asset_in": 181.5,
+          "rate": 1.0
+        }
+      ],
+      "blurs": [
+        {
+          "rect": [
+            0.0,
+            0.27,
+            1.0,
+            0.41
+          ],
+          "start": 13.0,
+          "end": 25.5,
+          "label": "login phone number field"
+        },
+        {
+          "rect": [
+            0.0,
+            0.7,
+            1.0,
+            0.22
+          ],
+          "start": 17.0,
+          "end": 22.5,
+          "label": "Google phone-number chooser"
+        },
+        {
+          "rect": [
+            0.0,
+            0.24,
+            1.0,
+            0.07
+          ],
+          "start": 23.0,
+          "end": 32.0,
+          "label": "OTP sent to number"
+        },
+        {
+          "rect": [
+            0.0,
+            0.29,
+            1.0,
+            0.09
+          ],
+          "start": 25.5,
+          "end": 29.0,
+          "label": "OTP digits"
+        },
+        {
+          "rect": [
+            0.0,
+            0.0,
+            0.65,
+            0.105
+          ],
+          "start": 50.0,
+          "end": 66.0,
+          "label": "delivering-to pincode"
+        },
+        {
+          "rect": [
+            0.0,
+            0.81,
+            0.88,
+            0.08
+          ],
+          "start": 139.0,
+          "end": 152.5,
+          "label": "deliver-to footer (name, phone, address)"
+        },
+        {
+          "rect": [
+            0.0,
+            0.81,
+            0.88,
+            0.08
+          ],
+          "start": 161.5,
+          "end": 179.0,
+          "label": "deliver-to footer (name, phone, address)"
+        },
+        {
+          "rect": [
+            0.0,
+            0.81,
+            0.88,
+            0.08
+          ],
+          "start": 182.5,
+          "end": 235.5,
+          "label": "deliver-to footer (name, phone, address)"
+        },
+        {
+          "rect": [
+            0.0,
+            0.07,
+            1.0,
+            0.93
+          ],
+          "start": 184.0,
+          "end": 222.5,
+          "label": "whole address flow: map, address, house no., recipient name/phone, email suggestions"
+        },
+        {
+          "rect": [
+            0.0,
+            0.81,
+            0.88,
+            0.08
+          ],
+          "start": 236.5,
+          "end": 262.0,
+          "label": "deliver-to footer (name, phone, address)"
+        },
+        {
+          "rect": [
+            0.0,
+            0.0,
+            0.65,
+            0.105
+          ],
+          "start": 258.0,
+          "end": 265.0,
+          "label": "home pincode"
+        },
+        {
+          "rect": [
+            0.15,
+            0.09,
+            0.75,
+            0.07
+          ],
+          "start": 262.0,
+          "end": 268.0,
+          "label": "profile phone number"
+        },
+        {
+          "rect": [
+            0.0,
+            0.29,
+            1.0,
+            0.05
+          ],
+          "start": 266.0,
+          "end": 301.0,
+          "label": "bill number"
+        },
+        {
+          "rect": [
+            0.0,
+            0.015,
+            0.65,
+            0.05
+          ],
+          "start": 299.0,
+          "end": 346.0,
+          "label": "order id"
+        },
+        {
+          "rect": [
+            0.0,
+            0.29,
+            1.0,
+            0.05
+          ],
+          "start": 320.0,
+          "end": 327.0,
+          "label": "bill number"
+        }
+      ],
+      "panel_title": "Bill & Coupon",
+      "panel_subtitle": "₹339 → ₹203.22",
+      "panel_kicker": "STEP 5",
+      "still": null
+    },
+    {
+      "start": 153.618,
+      "end": 168.468,
+      "layout": "phone_demo",
+      "asset": "input/broll/mobile Screen record.mp4",
+      "asset_size": [
+        720,
+        1600
+      ],
+      "asset_focus": [
+        0.5,
+        0.5
+      ],
+      "region": null,
+      "asset_rect": null,
+      "ken_burns": [
+        1.0,
+        1.0
+      ],
+      "video_crop": [
+        0.0519,
+        0.0,
+        0.44,
+        1.0
+      ],
+      "bubble": null,
+      "highlights": [],
+      "transition_in": "slide_left",
+      "card_bg": null,
+      "note": "address (blurred)",
+      "asset_kind": "video",
+      "pieces": [
+        {
+          "start": 153.618,
+          "end": 154.438,
+          "asset_in": 185.0,
+          "rate": 1.0
+        },
+        {
+          "start": 154.438,
+          "end": 156.528,
+          "asset_in": 185.82,
+          "rate": 1.0
+        },
+        {
+          "start": 156.528,
+          "end": 156.798,
+          "asset_in": 189.42,
+          "rate": 1.0
+        },
+        {
+          "start": 156.798,
+          "end": 162.898,
+          "asset_in": 190.0,
+          "rate": 4.0
+        },
+        {
+          "start": 162.898,
+          "end": 163.998,
+          "asset_in": 214.4,
+          "rate": 1.0
+        },
+        {
+          "start": 163.998,
+          "end": 166.398,
+          "asset_in": 215.5,
+          "rate": 3.0
+        },
+        {
+          "start": 166.398,
+          "end": 168.468,
+          "asset_in": 222.7,
+          "rate": 1.0
+        }
+      ],
+      "blurs": [
+        {
+          "rect": [
+            0.0,
+            0.27,
+            1.0,
+            0.41
+          ],
+          "start": 13.0,
+          "end": 25.5,
+          "label": "login phone number field"
+        },
+        {
+          "rect": [
+            0.0,
+            0.7,
+            1.0,
+            0.22
+          ],
+          "start": 17.0,
+          "end": 22.5,
+          "label": "Google phone-number chooser"
+        },
+        {
+          "rect": [
+            0.0,
+            0.24,
+            1.0,
+            0.07
+          ],
+          "start": 23.0,
+          "end": 32.0,
+          "label": "OTP sent to number"
+        },
+        {
+          "rect": [
+            0.0,
+            0.29,
+            1.0,
+            0.09
+          ],
+          "start": 25.5,
+          "end": 29.0,
+          "label": "OTP digits"
+        },
+        {
+          "rect": [
+            0.0,
+            0.0,
+            0.65,
+            0.105
+          ],
+          "start": 50.0,
+          "end": 66.0,
+          "label": "delivering-to pincode"
+        },
+        {
+          "rect": [
+            0.0,
+            0.81,
+            0.88,
+            0.08
+          ],
+          "start": 139.0,
+          "end": 152.5,
+          "label": "deliver-to footer (name, phone, address)"
+        },
+        {
+          "rect": [
+            0.0,
+            0.81,
+            0.88,
+            0.08
+          ],
+          "start": 161.5,
+          "end": 179.0,
+          "label": "deliver-to footer (name, phone, address)"
+        },
+        {
+          "rect": [
+            0.0,
+            0.81,
+            0.88,
+            0.08
+          ],
+          "start": 182.5,
+          "end": 235.5,
+          "label": "deliver-to footer (name, phone, address)"
+        },
+        {
+          "rect": [
+            0.0,
+            0.07,
+            1.0,
+            0.93
+          ],
+          "start": 184.0,
+          "end": 222.5,
+          "label": "whole address flow: map, address, house no., recipient name/phone, email suggestions"
+        },
+        {
+          "rect": [
+            0.0,
+            0.81,
+            0.88,
+            0.08
+          ],
+          "start": 236.5,
+          "end": 262.0,
+          "label": "deliver-to footer (name, phone, address)"
+        },
+        {
+          "rect": [
+            0.0,
+            0.0,
+            0.65,
+            0.105
+          ],
+          "start": 258.0,
+          "end": 265.0,
+          "label": "home pincode"
+        },
+        {
+          "rect": [
+            0.15,
+            0.09,
+            0.75,
+            0.07
+          ],
+          "start": 262.0,
+          "end": 268.0,
+          "label": "profile phone number"
+        },
+        {
+          "rect": [
+            0.0,
+            0.29,
+            1.0,
+            0.05
+          ],
+          "start": 266.0,
+          "end": 301.0,
+          "label": "bill number"
+        },
+        {
+          "rect": [
+            0.0,
+            0.015,
+            0.65,
+            0.05
+          ],
+          "start": 299.0,
+          "end": 346.0,
+          "label": "order id"
+        },
+        {
+          "rect": [
+            0.0,
+            0.29,
+            1.0,
+            0.05
+          ],
+          "start": 320.0,
+          "end": 327.0,
+          "label": "bill number"
+        }
+      ],
+      "panel_title": "Address",
+      "panel_subtitle": "Delivery details",
+      "panel_kicker": "STEP 6",
+      "still": null
+    },
+    {
+      "start": 168.468,
+      "end": 197.875,
+      "layout": "phone_demo",
+      "asset": "input/broll/mobile Screen record.mp4",
+      "asset_size": [
+        720,
+        1600
+      ],
+      "asset_focus": [
+        0.5,
+        0.5
+      ],
+      "region": null,
+      "asset_rect": null,
+      "ken_burns": [
+        1.0,
+        1.0
+      ],
+      "video_crop": [
+        0.0519,
+        0.0,
+        0.44,
+        1.0
+      ],
+      "bubble": null,
+      "highlights": [],
+      "transition_in": "slide_left",
+      "card_bg": null,
+      "note": "delivery + payment",
+      "asset_kind": "video",
+      "pieces": [
+        {
+          "start": 168.468,
+          "end": 168.858,
+          "asset_in": 224.77,
+          "rate": 1.0
+        },
+        {
+          "start": 168.858,
+          "end": 170.178,
+          "asset_in": 226.67,
+          "rate": 1.0
+        },
+        {
+          "start": 170.178,
+          "end": 172.245,
+          "asset_in": 228.2,
+          "rate": 3.0
+        },
+        {
+          "start": 172.245,
+          "end": 173.635,
+          "asset_in": 234.401,
+          "rate": 1.0
+        },
+        {
+          "start": 173.635,
+          "end": 175.325,
+          "asset_in": 235.82,
+          "rate": 1.0
+        },
+        {
+          "start": 175.325,
+          "end": 176.765,
+          "asset_in": 237.92,
+          "rate": 1.0
+        },
+        {
+          "start": 176.765,
+          "end": 181.855,
+          "asset_in": 240.22,
+          "rate": 1.0
+        },
+        {
+          "start": 181.855,
+          "end": 188.895,
+          "asset_in": 246.27,
+          "rate": 1.0
+        },
+        {
+          "start": 188.895,
+          "end": 196.335,
+          "asset_in": 253.62,
+          "rate": 1.0
+        },
+        {
+          "start": 196.335,
+          "end": 197.875,
+          "asset_in": 261.17,
+          "rate": 1.0
+        }
+      ],
+      "blurs": [
+        {
+          "rect": [
+            0.0,
+            0.27,
+            1.0,
+            0.41
+          ],
+          "start": 13.0,
+          "end": 25.5,
+          "label": "login phone number field"
+        },
+        {
+          "rect": [
+            0.0,
+            0.7,
+            1.0,
+            0.22
+          ],
+          "start": 17.0,
+          "end": 22.5,
+          "label": "Google phone-number chooser"
+        },
+        {
+          "rect": [
+            0.0,
+            0.24,
+            1.0,
+            0.07
+          ],
+          "start": 23.0,
+          "end": 32.0,
+          "label": "OTP sent to number"
+        },
+        {
+          "rect": [
+            0.0,
+            0.29,
+            1.0,
+            0.09
+          ],
+          "start": 25.5,
+          "end": 29.0,
+          "label": "OTP digits"
+        },
+        {
+          "rect": [
+            0.0,
+            0.0,
+            0.65,
+            0.105
+          ],
+          "start": 50.0,
+          "end": 66.0,
+          "label": "delivering-to pincode"
+        },
+        {
+          "rect": [
+            0.0,
+            0.81,
+            0.88,
+            0.08
+          ],
+          "start": 139.0,
+          "end": 152.5,
+          "label": "deliver-to footer (name, phone, address)"
+        },
+        {
+          "rect": [
+            0.0,
+            0.81,
+            0.88,
+            0.08
+          ],
+          "start": 161.5,
+          "end": 179.0,
+          "label": "deliver-to footer (name, phone, address)"
+        },
+        {
+          "rect": [
+            0.0,
+            0.81,
+            0.88,
+            0.08
+          ],
+          "start": 182.5,
+          "end": 235.5,
+          "label": "deliver-to footer (name, phone, address)"
+        },
+        {
+          "rect": [
+            0.0,
+            0.07,
+            1.0,
+            0.93
+          ],
+          "start": 184.0,
+          "end": 222.5,
+          "label": "whole address flow: map, address, house no., recipient name/phone, email suggestions"
+        },
+        {
+          "rect": [
+            0.0,
+            0.81,
+            0.88,
+            0.08
+          ],
+          "start": 236.5,
+          "end": 262.0,
+          "label": "deliver-to footer (name, phone, address)"
+        },
+        {
+          "rect": [
+            0.0,
+            0.0,
+            0.65,
+            0.105
+          ],
+          "start": 258.0,
+          "end": 265.0,
+          "label": "home pincode"
+        },
+        {
+          "rect": [
+            0.15,
+            0.09,
+            0.75,
+            0.07
+          ],
+          "start": 262.0,
+          "end": 268.0,
+          "label": "profile phone number"
+        },
+        {
+          "rect": [
+            0.0,
+            0.29,
+            1.0,
+            0.05
+          ],
+          "start": 266.0,
+          "end": 301.0,
+          "label": "bill number"
+        },
+        {
+          "rect": [
+            0.0,
+            0.015,
+            0.65,
+            0.05
+          ],
+          "start": 299.0,
+          "end": 346.0,
+          "label": "order id"
+        },
+        {
+          "rect": [
+            0.0,
+            0.29,
+            1.0,
+            0.05
+          ],
+          "start": 320.0,
+          "end": 327.0,
+          "label": "bill number"
+        }
+      ],
+      "panel_title": "Payment",
+      "panel_subtitle": "GPay / PhonePe / Paytm",
+      "panel_kicker": "STEP 7",
+      "still": null
+    },
+    {
+      "start": 197.875,
+      "end": 214.325,
+      "layout": "phone_demo",
+      "asset": "input/broll/mobile Screen record.mp4",
+      "asset_size": [
+        720,
+        1600
+      ],
+      "asset_focus": [
+        0.5,
+        0.5
+      ],
+      "region": null,
+      "asset_rect": null,
+      "ken_burns": [
+        1.0,
+        1.0
+      ],
+      "video_crop": [
+        0.0519,
+        0.0,
+        0.44,
+        1.0
+      ],
+      "bubble": null,
+      "highlights": [],
+      "transition_in": "slide_left",
+      "card_bg": null,
+      "note": "orders",
+      "asset_kind": "video",
+      "pieces": [
+        {
+          "start": 197.875,
+          "end": 199.215,
+          "asset_in": 263.02,
+          "rate": 1.0
+        },
+        {
+          "start": 199.215,
+          "end": 200.855,
+          "asset_in": 265.87,
+          "rate": 1.0
+        },
+        {
+          "start": 200.855,
+          "end": 202.345,
+          "asset_in": 269.12,
+          "rate": 1.0
+        },
+        {
+          "start": 202.345,
+          "end": 207.585,
+          "asset_in": 271.12,
+          "rate": 1.0
+        },
+        {
+          "start": 207.585,
+          "end": 214.325,
+          "asset_in": 277.47,
+          "rate": 1.0
+        }
+      ],
+      "blurs": [
+        {
+          "rect": [
+            0.0,
+            0.27,
+            1.0,
+            0.41
+          ],
+          "start": 13.0,
+          "end": 25.5,
+          "label": "login phone number field"
+        },
+        {
+          "rect": [
+            0.0,
+            0.7,
+            1.0,
+            0.22
+          ],
+          "start": 17.0,
+          "end": 22.5,
+          "label": "Google phone-number chooser"
+        },
+        {
+          "rect": [
+            0.0,
+            0.24,
+            1.0,
+            0.07
+          ],
+          "start": 23.0,
+          "end": 32.0,
+          "label": "OTP sent to number"
+        },
+        {
+          "rect": [
+            0.0,
+            0.29,
+            1.0,
+            0.09
+          ],
+          "start": 25.5,
+          "end": 29.0,
+          "label": "OTP digits"
+        },
+        {
+          "rect": [
+            0.0,
+            0.0,
+            0.65,
+            0.105
+          ],
+          "start": 50.0,
+          "end": 66.0,
+          "label": "delivering-to pincode"
+        },
+        {
+          "rect": [
+            0.0,
+            0.81,
+            0.88,
+            0.08
+          ],
+          "start": 139.0,
+          "end": 152.5,
+          "label": "deliver-to footer (name, phone, address)"
+        },
+        {
+          "rect": [
+            0.0,
+            0.81,
+            0.88,
+            0.08
+          ],
+          "start": 161.5,
+          "end": 179.0,
+          "label": "deliver-to footer (name, phone, address)"
+        },
+        {
+          "rect": [
+            0.0,
+            0.81,
+            0.88,
+            0.08
+          ],
+          "start": 182.5,
+          "end": 235.5,
+          "label": "deliver-to footer (name, phone, address)"
+        },
+        {
+          "rect": [
+            0.0,
+            0.07,
+            1.0,
+            0.93
+          ],
+          "start": 184.0,
+          "end": 222.5,
+          "label": "whole address flow: map, address, house no., recipient name/phone, email suggestions"
+        },
+        {
+          "rect": [
+            0.0,
+            0.81,
+            0.88,
+            0.08
+          ],
+          "start": 236.5,
+          "end": 262.0,
+          "label": "deliver-to footer (name, phone, address)"
+        },
+        {
+          "rect": [
+            0.0,
+            0.0,
+            0.65,
+            0.105
+          ],
+          "start": 258.0,
+          "end": 265.0,
+          "label": "home pincode"
+        },
+        {
+          "rect": [
+            0.15,
+            0.09,
+            0.75,
+            0.07
+          ],
+          "start": 262.0,
+          "end": 268.0,
+          "label": "profile phone number"
+        },
+        {
+          "rect": [
+            0.0,
+            0.29,
+            1.0,
+            0.05
+          ],
+          "start": 266.0,
+          "end": 301.0,
+          "label": "bill number"
+        },
+        {
+          "rect": [
+            0.0,
+            0.015,
+            0.65,
+            0.05
+          ],
+          "start": 299.0,
+          "end": 346.0,
+          "label": "order id"
+        },
+        {
+          "rect": [
+            0.0,
+            0.29,
+            1.0,
+            0.05
+          ],
+          "start": 320.0,
+          "end": 327.0,
+          "label": "bill number"
+        }
+      ],
+      "panel_title": "My Orders",
+      "panel_subtitle": "Order history",
+      "panel_kicker": "STEP 8",
+      "still": null
+    },
+    {
+      "start": 214.325,
+      "end": 219.605,
+      "layout": "talking_head_full",
+      "asset": null,
+      "asset_size": null,
+      "asset_focus": [
+        0.5,
+        0.5
+      ],
+      "region": null,
+      "asset_rect": null,
+      "ken_burns": [
+        1.0,
+        1.0
+      ],
+      "video_crop": null,
+      "bubble": null,
+      "highlights": [],
+      "transition_in": "whip_blur",
+      "card_bg": null,
+      "note": null,
+      "asset_kind": "image",
+      "pieces": [],
+      "blurs": [],
+      "panel_title": null,
+      "panel_subtitle": null,
+      "panel_kicker": null,
+      "still": null
+    },
+    {
+      "start": 219.605,
+      "end": 234.605,
+      "layout": "end_screen",
+      "asset": null,
+      "asset_size": null,
+      "asset_focus": [
+        0.5,
+        0.5
+      ],
+      "region": null,
+      "asset_rect": null,
+      "ken_burns": [
+        1.0,
+        1.0
+      ],
+      "video_crop": null,
+      "bubble": null,
+      "highlights": [],
+      "transition_in": "slide_left",
+      "card_bg": null,
+      "note": "end screen",
+      "asset_kind": "image",
+      "pieces": [],
+      "blurs": [],
+      "panel_title": "Subscribe",
+      "panel_subtitle": "@Android_Tamilan",
+      "panel_kicker": "Android Tamilan",
+      "still": "work/brand_logo.png"
+    }
+  ],
+  "zooms": [
+    {
+      "start": 9.09,
+      "end": 13.69,
+      "scale_from": 1.0,
+      "scale_to": 1.04,
+      "origin": [
+        0.272,
+        0.324
+      ],
+      "ease": "smooth"
+    },
+    {
+      "start": 13.69,
+      "end": 18.29,
+      "scale_from": 1.1,
+      "scale_to": 1.144,
+      "origin": [
+        0.272,
+        0.324
+      ],
+      "ease": "smooth"
+    },
+    {
+      "start": 214.325,
+      "end": 216.915,
+      "scale_from": 1.0,
+      "scale_to": 1.04,
+      "origin": [
+        0.272,
+        0.324
+      ],
+      "ease": "smooth"
+    },
+    {
+      "start": 216.915,
+      "end": 218.155,
+      "scale_from": 1.18,
+      "scale_to": 1.18,
+      "origin": [
+        0.272,
+        0.324
+      ],
+      "ease": "cut"
+    },
+    {
+      "start": 218.155,
+      "end": 219.605,
+      "scale_from": 1.0,
+      "scale_to": 1.0,
+      "origin": [
+        0.272,
+        0.324
+      ],
+      "ease": "cut"
+    }
+  ],
+  "titles": [
+    {
+      "start": 11.79,
+      "end": 14.49,
+      "primary": "Subscribe",
+      "secondary": "Android Tamilan",
+      "variant": "warning",
+      "y": 0.13
+    },
+    {
+      "start": 214.325,
+      "end": 219.605,
+      "primary": "Thanks for watching!",
+      "secondary": "Like · Share · Subscribe",
+      "variant": "default",
+      "y": 0.13
+    }
+  ],
+  "sfx": [
+    {
+      "t": 9.09,
+      "kind": "whoosh",
+      "gain_db": -15.0,
+      "file": null
+    },
+    {
+      "t": 11.79,
+      "kind": "pop",
+      "gain_db": -13.0,
+      "file": null
+    },
+    {
+      "t": 18.29,
+      "kind": "whoosh",
+      "gain_db": -15.0,
+      "file": null
+    },
+    {
+      "t": 42.91,
+      "kind": "whoosh",
+      "gain_db": -15.0,
+      "file": null
+    },
+    {
+      "t": 71.66,
+      "kind": "whoosh",
+      "gain_db": -15.0,
+      "file": null
+    },
+    {
+      "t": 108.173,
+      "kind": "whoosh",
+      "gain_db": -15.0,
+      "file": null
+    },
+    {
+      "t": 132.253,
+      "kind": "whoosh",
+      "gain_db": -15.0,
+      "file": null
+    },
+    {
+      "t": 135.823,
+      "kind": "ding",
+      "gain_db": -13.0,
+      "file": null
+    },
+    {
+      "t": 153.618,
+      "kind": "whoosh",
+      "gain_db": -15.0,
+      "file": null
+    },
+    {
+      "t": 168.468,
+      "kind": "whoosh",
+      "gain_db": -15.0,
+      "file": null
+    },
+    {
+      "t": 197.875,
+      "kind": "whoosh",
+      "gain_db": -15.0,
+      "file": null
+    },
+    {
+      "t": 214.325,
+      "kind": "pop",
+      "gain_db": -13.0,
+      "file": null
+    },
+    {
+      "t": 219.605,
+      "kind": "whoosh",
+      "gain_db": -15.0,
+      "file": null
+    }
+  ],
+  "brand": {
+    "channel": "Android Tamilan",
+    "handle": "@Android_Tamilan",
+    "banner": "work/brand_banner.jpg",
+    "primary": "#FF3D9A",
+    "glow": "rgba(255,61,154,0.6)"
+  },
+  "grade": {
+    "enabled": true,
+    "gamma": 1.25,
+    "contrast": 1.12,
+    "saturation": 1.0,
+    "vibrance": 0.0,
+    "warmth": 0.03,
+    "sharpen": 0.72,
+    "denoise": 0.0,
+    "reasons": [
+      "brightness 0.36 -> gamma 1.23",
+      "contrast 0.17 -> x1.12",
+      "sharpness 88 -> clarity 0.72 (survives YouTube compression)",
+      "calibration: before luma 0.330 sat 0.431; target luma 0.420 sat 0.431",
+      "  vib 0.000 sat x1.0 gamma 1.230 -> luma 0.388 sat 0.393",
+      "  vib 0.000 sat x1.0 gamma 1.250 -> luma 0.394 sat 0.388",
+      "  vib 0.000 sat x1.0 gamma 1.250 -> luma 0.394 sat 0.388",
+      "  vib 0.000 sat x1.0 gamma 1.250 -> luma 0.394 sat 0.388",
+      "  vib 0.000 sat x1.0 gamma 1.250 -> luma 0.394 sat 0.388"
+    ]
+  },
+  "music": {
+    "file": "music_lofi_04_766.mp3",
+    "gain_db": -11.0,
+    "duck_db": -8.0,
+    "fade_in": 0.3,
+    "fade_out": 0.8
+  },
+  "audio": {
+    "target_lufs": -14.0,
+    "true_peak_dbtp": -1.5,
+    "highpass_hz": 80,
+    "denoise": false,
+    "presence_db": 2.0,
+    "compressor_ratio": 3.0
+  },
+  "export": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "crf": 17,
+    "preset": "slow",
+    "audio_bitrate": "320k"
+  },
+  "report": {
+    "source_duration": 313.866667,
+    "output_duration": 234.605,
+    "removed_s": 79.26,
+    "jump_cuts": 72,
+    "layout_clips": 12,
+    "layout_share": {
+      "intro_card": 0.039,
+      "talking_head_full": 0.062,
+      "phone_demo": 0.836,
+      "end_screen": 0.064
+    },
+    "visual_events": 15,
+    "max_static_s": 4.6,
+    "captions": 85,
+    "titles": 2,
+    "sfx": 13,
+    "corrections": [
+      "'இப்ப உங்க phoneல' -> '': 1x",
+      "'Android YouTube Channel,' -> 'Android Tamilan YouTube Channel,': 1x",
+      "'ஜகதேசன்' -> 'ஜெகதீசன்': 1x",
+      "'அந்த விடியோல்' -> 'இந்த வீடியோல': 1x",
+      "'விடியோல' -> 'வீடியோல': 1x",
+      "'விடியோ,' -> 'வீடியோ,': 2x",
+      "'Appயுஸ்புனி,' -> 'App use பண்ணி,': 1x",
+      "'அடர் பண்டதுன்' -> 'order பண்றதுன்னு': 1x",
+      "'அப்போலோ 247' -> 'Apollo 247': 1x",
+      "'app உடல் link' -> 'app-ஓட link': 1x",
+      "'கொடுத்துருக்கே.' -> 'கொடுத்துருக்கேன்.': 1x",
+      "'பணிக்குங்க.' -> 'பண்ணிக்குங்க.': 1x",
+      "'பணுஙிகலா,' -> 'பண்ணீங்கனா,': 1x",
+      "'இருக் கும்.' -> 'இருக்கும்.': 1x",
+      "'பணங்ங் க.' -> 'பண்ணுங்க.': 1x",
+      "'கண்டிட்டு,' -> 'பண்ணிட்டு,': 1x",
+      "'கொருத்தீங்களா,' -> 'கொடுத்தீங்கனா,': 1x",
+      "'உங்ங்ளுக்கு' -> 'உங்களுக்கு': 1x",
+      "'பணுங்,' -> 'பண்ணுங்க,': 1x",
+      "'பன்னிங்ல,' -> 'பண்ணீங்கனா,': 1x",
+      "'உஙக் கிப்பு' -> 'உங்களுக்கு இப்ப': 1x",
+      "'ஆயிருச்சி.' -> 'ஆயிருச்சு.': 2x",
+      "'உஙுக ஓர்' -> 'உங்களுக்கு ஒரு': 1x",
+      "'கேட்றும்' -> 'கேட்கும்': 1x",
+      "'அலோ' -> 'Allow': 1x",
+      "'இப்ப ஒரு location ஆன்மணம் சொல்லோம் அதும் ஆனுமணிக்குஙுங்,' -> 'இப்ப location on பண்ண சொல்லும், அதையும் on பண்ணிக்குங்க,': 1x",
+      "'இபென்லாம் பணியாச்சி.' -> 'இதெல்லாம் பண்ணியாச்சு.': 1x",
+      "'இபப' -> 'இப்ப': 1x",
+      "'app உடை interface ரெடிய ஆயிர்ச் சி,' -> 'app-ஓட interface ready ஆயிருச்சு,': 1x",
+      "'பே!' -> '': 1x",
+      "'உங்களுக் கி என்ற' -> 'உங்களுக்கு என்ன': 1x",
+      "'பணிகியுங்க.' -> 'பண்ணிக்குங்க.': 1x",
+      "'Percito' -> '': 1x",
+      "'அப்படினே' -> 'அப்படின்னு': 1x",
+      "'For example I search for sunscreen like this.' -> '': 1x",
+      "'If you search for sunscreen cream, it will come down here.' -> '': 1x",
+      "\"Now you have Apollo Pharmacy's sunscreen.\" -> '': 1x",
+      "'If you want medicine or something like that...' -> '': 1x",
+      "'Sunscreen cream செய்து சென்று சொன்னால் கீழ வந்திருக்கிறீர்கள்.' -> 'Sunscreen cream search பண்ணா கீழ வந்துரும்.': 1x",
+      "'இப்பா உங்களுகில் அப் பொலோ ஃபார்மாசியின் செஞ்ஸ்க்ரீன் என்பது மாதியும் அந்நுமையிர்கும்.' -> 'இப்ப உங்களுக்கு Apollo Pharmacy-ஓட sunscreen இருக்கும்.': 1x",
+      "'இந்ன மாடி, உஙக்கள் மேடிசன் வேண்டாம் மெடிஸன் இல்லை யாதாவது...' -> 'இந்த மாதிரி உங்களுக்கு medicine வேணுமா, இல்ல வேற ஏதாவது...': 1x",
+      "'வணக்கம்!' -> '': 1x",
+      "'உஙக்கள்' -> 'உங்க': 1x",
+      "'உன்னுடைய doctor' -> 'உங்களுடைய doctor': 1x",
+      "'பணியிருப் பாங்க,' -> 'பண்ணியிருப்பாங்க,': 1x",
+      "'உனக் குற்ற' -> 'உங்களுக்கு': 1x",
+      "'வேனோ,' -> 'வேணுமோ,': 1x",
+      "'அன்த மார்ய் எதுய இருகும், உஙுளுகி,' -> 'அந்த மாதிரி எது இருக்கோ,': 1x",
+      "'வந் து add பணுயிறுங்ங்ய.' -> 'add பண்ணிக்குங்க.': 1x",
+      "'தருமாட்டாங்ங் க.' -> 'தரமாட்டாங்க.': 1x",
+      "'உஙக' -> 'உங்க': 1x",
+      "'நீஙக' -> 'நீங்க': 1x",
+      "'வருங்.' -> 'வரும்.': 1x",
+      "'வச்சுகுங்.' -> 'வச்சுக்குங்க.': 1x",
+      "'நா sunscreen தான் போர்துனால,' -> 'நான் sunscreen தான் போட்டதுனால,': 1x",
+      "'இதுகேதும், கேட்கமாண்ட்ணாங்.' -> 'இது கேக்க மாட்டாங்க.': 1x",
+      "'பணிட்னேன்.' -> 'பண்ணிட்டேன்.': 1x",
+      "'உஙளுகத் தேவையானதானா அட்பணித்டு,' -> 'உங்களுக்கு தேவையானதை add பண்ணிட்டு,': 1x",
+      "'கொடுங்,' -> 'கொடுங்க,': 1x",
+      "'view cartக் கொதுத்யங்ன்றா,' -> 'view cart கொடுத்தீங்கனா,': 1x",
+      "'போட்டுட் டே,' -> 'போட்டுருக்கு,': 1x",
+      "'December 12,' -> 'December 2,': 1x",
+      "'உங்லுக் கொண்டிருகிறேன்.' -> 'பாருங்க.': 1x",
+      "'ருபிஸ்' -> 'rupees': 1x",
+      "'அட்டர்ஸ் ஐட் பண்ணியாச்சி' -> 'address add பண்ணியாச்சு': 1x",
+      "'இங்கு எங்கு நேம் போட்டுருங்க' -> 'இங்க உங்க name போட்டுருங்க': 1x",
+      "'பிரசீடு' -> 'proceed': 1x",
+      "'பிரசீட்' -> 'proceed': 2x",
+      "'இங்க proceed 2 பேன் இருக்கு' -> 'இங்க proceed to pay இருக்கு': 1x",
+      "'லத்தகுக்கொள்ளலால் payment' -> '': 1x",
+      "'pay and delivery' -> 'pay on delivery': 2x",
+      "'அவபாப்பாக இல்லை' -> 'available-ஆ இல்ல': 1x",
+      "'செலக்கிப் பெய்வையுங்கள்' -> 'select பண்ணி pay பண்ணுங்க': 1x",
+      "'பெய்ப்பணிங்களா' -> 'pay பண்ணீங்கனா': 1x",
+      "'ஆயிறும்' -> 'ஆயிரும்': 1x",
+      "'இது அல்லதுடன் அல்லது அஜ்டினா' -> '': 1x",
+      "'பிடிச்சுத்தால் கண்ணிக்கவும்' -> 'பிடிச்சிருந்தா like பண்ணுங்க': 1x",
+      "'கூட வைப்போம்' -> 'அடுத்த வீடியோல சந்திப்போம்': 1x",
+      "'பார்த்யுங்கள்ல, பாருங்க.' -> 'பாருங்க.': 1x",
+      "'நீக' -> 'நீங்க': 1x",
+      "'சென்று கொள்குங்கள்,' -> 'பண்ணிக்குங்க,': 1x",
+      "'அவ்வளவு தான்து வீடியோ,' -> 'அவ்வளவு தான் இந்த வீடியோ,': 1x"
+    ],
+    "warnings": []
+  }
+}

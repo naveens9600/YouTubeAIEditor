@@ -61,5 +61,10 @@ def group_captions(words: list[Word], *, max_words: int = 4, max_chars: int = 22
             end = min(start + min_dur, nxt) if nxt else start + min_dur
         if nxt is not None and nxt - end < 0.15:   # avoid flicker between captions
             end = nxt
+        if end - start < 0.05:                      # degenerate (overlapping input): merge into previous
+            if caps:
+                caps[-1].words.extend(g)
+                caps[-1].end = max(caps[-1].end, round(start + 0.05, 3))
+            continue
         caps.append(Caption(start=start, end=round(end, 3), words=g))
     return caps

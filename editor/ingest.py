@@ -55,17 +55,24 @@ def ingest(proj: Project, force: bool = False) -> dict:
     cfg = proj.load()
     if not cfg["sources"]:
         raise ValueError("Project has no sources")
-    # Phase 1 handles a single primary source; multi-clip comes with the timeline.
-    src = proj.dir / cfg["sources"][0]
-    info = media_info(src)
     work = proj.work
+    work.mkdir(parents=True, exist_ok=True)
+    clips = None
+    if len(cfg["sources"]) == 1:
+        src_rel = cfg["sources"][0]
+    else:
+        # Several takes (e.g. Intro + Main): join them, in order, into one programme master.
+        src_rel, clips = "work/program.mov", build_program(proj, cfg["sources"], force)
+    src = proj.dir / src_rel
+    info = media_info(src)
 
     proxy = work / "proxy.mp4"
+    scale = f"{PROXY_HEIGHT}:-2" if info.width > info.height else f"-2:{PROXY_HEIGHT}"
     if force or not proxy.exists():
         console.print(f"[cyan]Building proxy[/] ({PROXY_HEIGHT}p @ {PROXY_FPS}fps)...")
         run([
             "ffmpeg", "-y", "-i", str(src),
-            "-vf", f"scale=-2:{PROXY_HEIGHT}:flags=bicubic,fps={PROXY_FPS},format=yuv420p",
+            "-vf", f"scale={scale}:flags=bicubic,fps={PROXY_FPS},format=yuv420p",
             "-c:v", "libx264", "-preset", "veryfast", "-crf", "26", "-g", str(PROXY_FPS),
             "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", str(proxy),
         ])
@@ -76,7 +83,37 @@ def ingest(proj: Project, force: bool = False) -> dict:
         run(["ffmpeg", "-y", "-i", str(src), "-vn", "-ac", "2", "-ar", "48000", "-c:a", "pcm_s24le", str(a48)])
         run(["ffmpeg", "-y", "-i", str(src), "-vn", "-ac", "1", "-ar", "16000", "-c:a", "pcm_s16le", str(a16)])
 
-    meta = {"source": cfg["sources"][0], **info.to_dict(),
+    meta = {"source": src_rel, **info.to_dict(),
             "proxy": {"path": "work/proxy.mp4", "height": PROXY_HEIGHT, "fps": PROXY_FPS}}
+    if clips:
+        meta["clips"] = clips
     write_json(work / "media.json", meta)
     return meta
+
+
+def build_program(proj: Project, sources: list[str], force: bool = False) -> list[dict]:
+    """Concatenate takes into work/program.mp4: upright, CFR 30, limited-range BT.709, 48 kHz stereo.
+
+    Returns [{source, start, end}] so edits can refer back to the original takes."""
+    out = proj.work / "program.mov"
+    infos = [media_info(proj.dir / s) for s in sources]
+    clips, t = [], 0.0
+    for s, i in zip(sources, infos):
+        clips.append({"source": s, "start": round(t, 3), "end": round(t + i.duration, 3)})
+        t += i.duration
+    if out.exists() and not force:
+        return clips
+    w, h = infos[0].width, infos[0].height
+    inputs, f = [], []
+    for k, s in enumerate(sources):
+        inputs += ["-i", str(proj.dir / s)]
+        f.append(f"[{k}:v]fps={PROXY_FPS},scale={w}:{h}:flags=lanczos:in_range=auto:out_range=tv,"
+                 f"format=yuv420p,setsar=1[v{k}]")
+        f.append(f"[{k}:a]aresample=48000,aformat=sample_rates=48000:channel_layouts=stereo[a{k}]")
+    f.append("".join(f"[v{k}][a{k}]" for k in range(len(sources))) + f"concat=n={len(sources)}:v=1:a=1[v][a]")
+    console.print(f"[cyan]Joining {len(sources)} takes[/] into work/program.mov ({t:.1f}s)...")
+    run(["ffmpeg", "-y", *inputs, "-filter_complex", ";".join(f), "-map", "[v]", "-map", "[a]",
+         "-c:v", "libx264", "-preset", "fast", "-crf", "14", "-g", "15", "-pix_fmt", "yuv420p",
+         "-color_range", "tv", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709",
+         "-c:a", "pcm_s24le", str(out)])   # .mov keeps the audio uncompressed
+    return clips

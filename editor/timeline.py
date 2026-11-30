@@ -11,7 +11,8 @@ from typing import Literal
 
 from pydantic import BaseModel, Field, model_validator
 
-LayoutKind = Literal["talking_head_full", "split_proof", "fullscreen_proof", "proof_with_bubble", "graphic_card"]
+LayoutKind = Literal["talking_head_full", "split_proof", "fullscreen_proof", "proof_with_bubble", "graphic_card",
+                     "phone_demo", "topic_split", "intro_card", "end_screen"]
 SfxKind = Literal["whoosh", "pop", "click", "ding", "swoosh_up", "impact"]
 TitleVariant = Literal["default", "success", "warning", "brand"]
 Rect = tuple[float, float, float, float]  # x, y, w, h (normalized)
@@ -34,6 +35,8 @@ class Segment(BaseModel):
     src_end: float
     out_start: float
     out_end: float
+    speed: float = 1.0          # >1 = sped-up demo stretch
+    mute: bool = False          # voice muted in this segment (sped-up silence)
 
 
 class Word(TimeRange):
@@ -56,6 +59,22 @@ class Highlight(BaseModel):
     label: str | None = None
 
 
+class Blur(BaseModel):
+    """Privacy blur on a video/image asset: rect in asset-normalized coords, times in ASSET seconds."""
+    rect: Rect
+    start: float = 0.0
+    end: float = 1e9
+    label: str | None = None
+
+
+class AssetPiece(BaseModel):
+    """One continuous run of a video asset on the output timeline (split at every jump cut)."""
+    start: float               # output seconds
+    end: float
+    asset_in: float            # asset seconds at `start`
+    rate: float = 1.0
+
+
 class LayoutClip(TimeRange):
     layout: LayoutKind
     asset: str | None = None              # project-relative image/video path
@@ -67,9 +86,16 @@ class LayoutClip(TimeRange):
     video_crop: Rect | None = None        # source-video crop shown in this layout
     bubble: Rect | None = None            # canvas rect for face bubble (circle inscribed)
     highlights: list[Highlight] = []
-    transition_in: Literal["cut", "whip_blur", "slide_up", "zoom_through"] = "cut"
+    transition_in: Literal["cut", "whip_blur", "slide_up", "zoom_through", "slide_left"] = "cut"
     card_bg: str | None = None
     note: str | None = None
+    asset_kind: Literal["image", "video"] = "image"
+    pieces: list[AssetPiece] = []         # video assets only
+    blurs: list[Blur] = []
+    panel_title: str | None = None        # full-format split panels / cards
+    panel_subtitle: str | None = None
+    panel_kicker: str | None = None
+    still: str | None = None              # image used where no live video exists (end screen)
 
 
 class Zoom(TimeRange):
@@ -137,17 +163,20 @@ class SourceInfo(BaseModel):
 
 class Timeline(BaseModel):
     version: int = 1
+    format: Literal["short", "full"] = "short"
     project: str
     style: str
     canvas: Canvas
     source: SourceInfo
     duration: float
+    content_end: float | None = None   # end of programme video (end screen follows)
     segments: list[Segment]
     captions: list[Caption] = []
     layouts: list[LayoutClip] = []
     zooms: list[Zoom] = []
     titles: list[Title] = []
     sfx: list[Sfx] = []
+    brand: dict = {}          # channel name/handle/colours/banner for cards (full format)
     grade: dict = {}          # editor.grade.Grade as dict (applied to camera footage only)
     music: Music = Music()
     audio: AudioSettings = AudioSettings()

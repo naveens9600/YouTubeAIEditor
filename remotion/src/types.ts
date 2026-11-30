@@ -10,7 +10,14 @@ export type LayoutKind =
   | "split_proof"
   | "fullscreen_proof"
   | "proof_with_bubble"
-  | "graphic_card";
+  | "graphic_card"
+  | "phone_demo"
+  | "topic_split"
+  | "intro_card"
+  | "end_screen";
+
+export type Blur = { rect: Rect; start: number; end: number; label?: string | null };
+export type AssetPiece = { start: number; end: number; asset_in: number; rate: number };
 
 export type LayoutClip = {
   start: number;
@@ -25,9 +32,16 @@ export type LayoutClip = {
   video_crop?: Rect | null;
   bubble?: Rect | null;
   highlights: Highlight[];
-  transition_in: "cut" | "whip_blur" | "slide_up" | "zoom_through";
+  transition_in: "cut" | "whip_blur" | "slide_up" | "zoom_through" | "slide_left";
   card_bg?: string | null;
   note?: string | null;
+  asset_kind: "image" | "video";
+  pieces: AssetPiece[];
+  blurs: Blur[];
+  panel_title?: string | null;
+  panel_subtitle?: string | null;
+  panel_kicker?: string | null;
+  still?: string | null;
 };
 
 export type Zoom = {
@@ -49,6 +63,9 @@ export type Title = {
 };
 
 export type TimelineProps = {
+  format?: "short" | "full";
+  content_end?: number | null;
+  brand?: { channel?: string | null; handle?: string | null; banner?: string | null; primary?: string; glow?: string };
   project: string;
   style: string;
   canvas: { width: number; height: number; fps: number };

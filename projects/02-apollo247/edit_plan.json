@@ -1,0 +1,390 @@
+{
+  "style": "tamil-tech-long",
+  "author": "Claude Code (draft 1) - times are SOURCE seconds in work/program.mov (Intro 0-20.05, Main 20.05-313.84)",
+  "summary": "Apollo 24|7 app review: login, search sunscreen, add to cart, bill ₹339 → ₹203.22 (save ₹150), address, payment options, past orders.",
+  "sync": {
+    "input/broll/mobile Screen record.mp4": 19.0
+  },
+  "sync_note": "Content-matched (6 anchors: bill ₹220 @176.4↔157, apply coupon @183↔164, add address @205.7↔186, proceed @246↔227, payment apps @263↔245, profile @283↔265): asset_t = src_t - 19.0. File timestamps were misleading.",
+  "asset_limit": {
+    "input/broll/mobile Screen record.mp4": 346
+  },
+  "blurs": {
+    "input/broll/mobile Screen record.mp4": [
+      {
+        "rect": [
+          0,
+          0.27,
+          1,
+          0.41
+        ],
+        "start": 13,
+        "end": 25.5,
+        "label": "login phone number field"
+      },
+      {
+        "rect": [
+          0,
+          0.7,
+          1,
+          0.22
+        ],
+        "start": 17,
+        "end": 22.5,
+        "label": "Google phone-number chooser"
+      },
+      {
+        "rect": [
+          0,
+          0.24,
+          1,
+          0.07
+        ],
+        "start": 23,
+        "end": 32,
+        "label": "OTP sent to number"
+      },
+      {
+        "rect": [
+          0,
+          0.29,
+          1,
+          0.09
+        ],
+        "start": 25.5,
+        "end": 29,
+        "label": "OTP digits"
+      },
+      {
+        "rect": [
+          0,
+          0.0,
+          0.65,
+          0.105
+        ],
+        "start": 50,
+        "end": 66,
+        "label": "delivering-to pincode"
+      },
+      {
+        "rect": [
+          0,
+          0.81,
+          0.88,
+          0.08
+        ],
+        "start": 139,
+        "end": 152.5,
+        "label": "deliver-to footer (name, phone, address)"
+      },
+      {
+        "rect": [
+          0,
+          0.81,
+          0.88,
+          0.08
+        ],
+        "start": 161.5,
+        "end": 179.0,
+        "label": "deliver-to footer (name, phone, address)"
+      },
+      {
+        "rect": [
+          0,
+          0.81,
+          0.88,
+          0.08
+        ],
+        "start": 182.5,
+        "end": 235.5,
+        "label": "deliver-to footer (name, phone, address)"
+      },
+      {
+        "rect": [
+          0,
+          0.07,
+          1,
+          0.93
+        ],
+        "start": 184,
+        "end": 222.5,
+        "label": "whole address flow: map, address, house no., recipient name/phone, email suggestions"
+      },
+      {
+        "rect": [
+          0,
+          0.81,
+          0.88,
+          0.08
+        ],
+        "start": 236.5,
+        "end": 262,
+        "label": "deliver-to footer (name, phone, address)"
+      },
+      {
+        "rect": [
+          0,
+          0.0,
+          0.65,
+          0.105
+        ],
+        "start": 258,
+        "end": 265,
+        "label": "home pincode"
+      },
+      {
+        "rect": [
+          0.15,
+          0.09,
+          0.75,
+          0.07
+        ],
+        "start": 262,
+        "end": 268,
+        "label": "profile phone number"
+      },
+      {
+        "rect": [
+          0,
+          0.29,
+          1,
+          0.05
+        ],
+        "start": 266,
+        "end": 301,
+        "label": "bill number"
+      },
+      {
+        "rect": [
+          0,
+          0.015,
+          0.65,
+          0.05
+        ],
+        "start": 299,
+        "end": 346,
+        "label": "order id"
+      },
+      {
+        "rect": [
+          0,
+          0.29,
+          1,
+          0.05
+        ],
+        "start": 320,
+        "end": 327,
+        "label": "bill number"
+      }
+    ]
+  },
+  "end_screen": {
+    "title": "Subscribe",
+    "subtitle": "@Android_Tamilan"
+  },
+  "thumbnail": {
+    "kicker": "Apollo 24|7",
+    "line1": "₹339 → ₹203",
+    "line2": "Medicine Order",
+    "badge": "Full Review",
+    "accent": "#22C55E",
+    "proof_time": 157
+  },
+  "beats": [
+    {
+      "src": [
+        0.0,
+        9.62
+      ],
+      "layout": "intro_card",
+      "title": "Apollo 24|7",
+      "subtitle": "Medicine Order பண்றது எப்படி?",
+      "note": "opener"
+    },
+    {
+      "src": [
+        20.2,
+        50.0
+      ],
+      "layout": "phone_demo",
+      "asset": "input/broll/mobile Screen record.mp4",
+      "kicker": "STEP 1",
+      "title": "Login",
+      "subtitle": "Mobile number + OTP",
+      "note": "login"
+    },
+    {
+      "src": [
+        50.0,
+        84.0
+      ],
+      "layout": "phone_demo",
+      "asset": "input/broll/mobile Screen record.mp4",
+      "kicker": "STEP 2",
+      "title": "App Home",
+      "subtitle": "Location & notifications",
+      "note": "permissions, home"
+    },
+    {
+      "src": [
+        84.0,
+        144.0
+      ],
+      "layout": "phone_demo",
+      "asset": "input/broll/mobile Screen record.mp4",
+      "kicker": "STEP 3",
+      "title": "Search",
+      "subtitle": "Sunscreen cream",
+      "note": "search + results"
+    },
+    {
+      "src": [
+        144.0,
+        174.0
+      ],
+      "layout": "phone_demo",
+      "asset": "input/broll/mobile Screen record.mp4",
+      "kicker": "STEP 4",
+      "title": "Add to Cart",
+      "subtitle": "MRP ₹220 → ₹110",
+      "note": "cart"
+    },
+    {
+      "src": [
+        174.0,
+        204.0
+      ],
+      "layout": "phone_demo",
+      "asset": "input/broll/mobile Screen record.mp4",
+      "kicker": "STEP 5",
+      "title": "Bill & Coupon",
+      "subtitle": "₹339 → ₹203.22",
+      "note": "bill, coupons"
+    },
+    {
+      "src": [
+        204.0,
+        245.0
+      ],
+      "layout": "phone_demo",
+      "asset": "input/broll/mobile Screen record.mp4",
+      "kicker": "STEP 6",
+      "title": "Address",
+      "subtitle": "Delivery details",
+      "note": "address (blurred)"
+    },
+    {
+      "src": [
+        245.0,
+        282.0
+      ],
+      "layout": "phone_demo",
+      "asset": "input/broll/mobile Screen record.mp4",
+      "kicker": "STEP 7",
+      "title": "Payment",
+      "subtitle": "GPay / PhonePe / Paytm",
+      "note": "delivery + payment"
+    },
+    {
+      "src": [
+        282.0,
+        305.0
+      ],
+      "layout": "phone_demo",
+      "asset": "input/broll/mobile Screen record.mp4",
+      "kicker": "STEP 8",
+      "title": "My Orders",
+      "subtitle": "Order history",
+      "note": "orders"
+    }
+  ],
+  "titles": [
+    {
+      "src": [
+        12.32,
+        15.02
+      ],
+      "primary": "Subscribe",
+      "secondary": "Android Tamilan",
+      "variant": "warning"
+    },
+    {
+      "src": [
+        305.16,
+        310.9
+      ],
+      "primary": "Thanks for watching!",
+      "secondary": "Like · Share · Subscribe",
+      "variant": "default"
+    }
+  ],
+  "sfx": [
+    {
+      "src": 177.35,
+      "kind": "ding"
+    }
+  ],
+  "emphasis_words": [
+    "Apollo",
+    "Apollo247",
+    "free",
+    "coupon",
+    "discount",
+    "sunscreen",
+    "address",
+    "payment",
+    "order",
+    "Subscribe"
+  ],
+  "music": {
+    "file": "music_lofi_04_766.mp3",
+    "why": "relaxed lo-fi under a calm 5-min app walkthrough; loops cleanly"
+  },
+  "demos": [
+    {
+      "src": [
+        111.5,
+        117.0
+      ],
+      "speed": 3.0,
+      "mute": true,
+      "note": "search results loading"
+    },
+    {
+      "src": [
+        190.4,
+        200.5
+      ],
+      "speed": 4.0,
+      "mute": true,
+      "note": "trying coupons"
+    },
+    {
+      "src": [
+        209.0,
+        233.4
+      ],
+      "speed": 4.0,
+      "mute": true,
+      "note": "typing address (blurred)"
+    },
+    {
+      "src": [
+        234.5,
+        241.7
+      ],
+      "speed": 3.0,
+      "mute": true,
+      "note": "saving address"
+    },
+    {
+      "src": [
+        247.2,
+        253.4
+      ],
+      "speed": 3.0,
+      "mute": true,
+      "note": "delivery speed / proceed"
+    }
+  ]
+}

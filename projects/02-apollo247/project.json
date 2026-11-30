@@ -1,0 +1,14 @@
+{
+  "name": "02-apollo247",
+  "created": "2026-11-30T10:47:32",
+  "language": "ta",
+  "format": "full",
+  "sources": [
+    "input/Intro.mp4",
+    "input/Main.mp4"
+  ],
+  "broll": [
+    "input/broll/mobile Screen record.mp4"
+  ],
+  "style": "tamil-tech-long"
+}

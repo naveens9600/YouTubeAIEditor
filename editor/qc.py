@@ -103,9 +103,12 @@ def check(path: Path, tl: Timeline | None = None) -> dict:
     freezes = re.findall(r"freeze_start: ([\d.]+)", frz)
     add("no frozen picture > 1.5 s", not freezes, f"starts at {freezes}" if freezes else "none", warn=True)
 
-    # ---- Shorts constraints
-    add("Shorts: vertical", v["height"] > v["width"], f"{v['width']}x{v['height']}")
-    add("Shorts: ≤ 3 min", dur <= 180, f"{dur:.1f}s")
+    # ---- format constraints
+    if tl is not None and getattr(tl, "format", "short") == "full":
+        add("Full: 16:9 1920x1080", (v["width"], v["height"]) == (1920, 1080), f"{v['width']}x{v['height']}")
+    else:
+        add("Shorts: vertical", v["height"] > v["width"], f"{v['width']}x{v['height']}")
+        add("Shorts: ≤ 3 min", dur <= 180, f"{dur:.1f}s")
 
     if tl:
         warns = tl.report.get("warnings", [])
