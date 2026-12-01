@@ -12,8 +12,13 @@ from typing import Literal
 from pydantic import BaseModel, Field, model_validator
 
 LayoutKind = Literal["talking_head_full", "split_proof", "fullscreen_proof", "proof_with_bubble", "graphic_card",
-                     "phone_demo", "topic_split", "intro_card", "end_screen"]
-SfxKind = Literal["whoosh", "pop", "click", "ding", "swoosh_up", "impact"]
+                     "phone_demo", "topic_split", "intro_card", "end_screen",
+                     "spec_card", "grid_reveal", "compare_card", "glass_card", "montage"]
+SfxKind = Literal["whoosh", "pop", "click", "ding", "swoosh_up", "impact", "riser", "sweep", "glitch", "shutter",
+                  "typing", "notify", "coin", "error", "boing", "scratch", "sparkle", "crowd"]
+Transition = Literal["cut", "whip_blur", "slide_up", "zoom_through", "slide_left",
+                     "glitch", "smash_zoom", "flash", "bw_flash"]
+TitleStyle = Literal["pill", "pop3d", "glow"]
 TitleVariant = Literal["default", "success", "warning", "brand"]
 Rect = tuple[float, float, float, float]  # x, y, w, h (normalized)
 
@@ -86,7 +91,7 @@ class LayoutClip(TimeRange):
     video_crop: Rect | None = None        # source-video crop shown in this layout
     bubble: Rect | None = None            # canvas rect for face bubble (circle inscribed)
     highlights: list[Highlight] = []
-    transition_in: Literal["cut", "whip_blur", "slide_up", "zoom_through", "slide_left"] = "cut"
+    transition_in: Transition = "cut"
     card_bg: str | None = None
     note: str | None = None
     asset_kind: Literal["image", "video"] = "image"
@@ -96,6 +101,8 @@ class LayoutClip(TimeRange):
     panel_subtitle: str | None = None
     panel_kicker: str | None = None
     still: str | None = None              # image used where no live video exists (end screen)
+    card: dict = {}                       # data for card layouts (spec/grid/compare/glass/montage), see LIBRARY.md
+    pip: Rect | None = None               # canvas rect of a small presenter box on card layouts
 
 
 class Zoom(TimeRange):
@@ -111,6 +118,8 @@ class Title(TimeRange):
     secondary: str | None = None
     variant: TitleVariant = "default"
     y: float = 0.16
+    style: TitleStyle = "pill"            # pill = red box (default); pop3d = chunky 3D word; glow = neon glow word
+    x: float | None = None                # centre x for pop3d/glow (None = style default)
 
 
 class Sfx(BaseModel):

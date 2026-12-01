@@ -44,7 +44,7 @@ def download(url: str) -> tuple[Path, dict]:
         return target, json.loads(meta_path.read_text(encoding="utf-8"))
 
     opts = {
-        "format": "bv*[height<=1920][ext=mp4]+ba[ext=m4a]/b[ext=mp4]/b",
+        "format": "bv*[height<=1920][width<=1920][ext=mp4]+ba[ext=m4a]/b[ext=mp4]/b",
         "merge_output_format": "mp4",
         "outtmpl": str(out / "video.%(ext)s"),
         "quiet": True, "no_warnings": True, "noplaylist": True,
@@ -198,23 +198,36 @@ def analyze_reference(url: str, force: bool = False) -> dict:
     }
 
     console.print("  contact sheets...")
-    frames_mod.contact_sheets(proxy, out, every=0.5)
-    _shot_strip(proxy, shots, out / "shots.jpg")
+    long_form = info.duration > 120
+    frames_mod.contact_sheets(proxy, out, every=4.0 if long_form else 0.5)
+    if long_form:  # the hook decides retention: look at the first minute in detail
+        hook = out / "hook"
+        hook.mkdir(exist_ok=True)
+        clip = out / "hook.mp4"
+        run(["ffmpeg", "-y", "-t", "60", "-i", str(proxy), "-c", "copy", str(clip)])
+        frames_mod.contact_sheets(clip, hook, every=1.0)
+        clip.unlink(missing_ok=True)
+    _shot_strip(proxy, shots, out / "shots.jpg", landscape=info.width > info.height)
     write_json(out / "profile.json", profile)
     return profile
 
 
-def _shot_strip(video: Path, shots: list[tuple[float, float]], path: Path, cols: int = 8) -> None:
-    """One labelled thumbnail per shot (midpoint)."""
+def _shot_strip(video: Path, shots: list[tuple[float, float]], path: Path, cols: int = 8,
+                landscape: bool = False) -> None:
+    """One labelled thumbnail per shot (midpoint); at most 64, spread over the whole video."""
     from PIL import Image, ImageDraw
 
     cap = cv2.VideoCapture(str(video))
     thumbs = []
-    for s, e in shots[:64]:
+    tw, th = (320, 180) if landscape else (180, 320)
+    if len(shots) > 64:
+        idx = np.linspace(0, len(shots) - 1, 64).round().astype(int)
+        shots = [shots[i] for i in idx]
+    for s, e in shots:
         cap.set(cv2.CAP_PROP_POS_MSEC, (s + e) / 2 * 1000)
         ok, frame = cap.read()
         if ok:
-            img = Image.fromarray(cv2.cvtColor(cv2.resize(frame, (180, 320)), cv2.COLOR_BGR2RGB))
+            img = Image.fromarray(cv2.cvtColor(cv2.resize(frame, (tw, th)), cv2.COLOR_BGR2RGB))
             ImageDraw.Draw(img).rectangle([0, 0, 120, 20], fill="black")
             ImageDraw.Draw(img).text((3, 3), f"{s:.1f}s +{e - s:.1f}", fill=(255, 220, 0),
                                      font=frames_mod._font(14))
@@ -223,7 +236,7 @@ def _shot_strip(video: Path, shots: list[tuple[float, float]], path: Path, cols:
     if not thumbs:
         return
     rows = (len(thumbs) + cols - 1) // cols
-    sheet = Image.new("RGB", (cols * 180, rows * 320), "black")
+    sheet = Image.new("RGB", (cols * tw, rows * th), "black")
     for i, t in enumerate(thumbs):
-        sheet.paste(t, ((i % cols) * 180, (i // cols) * 320))
+        sheet.paste(t, ((i % cols) * tw, (i // cols) * th))
     sheet.save(path, quality=85)

@@ -1,160 +1,952 @@
 {
-  "items": [
-    {
-      "file": "whoosh_fast_1490.mp3",
-      "kind": "whoosh",
-      "title": "Fast whoosh transition",
-      "hit_offset": 0.708,
-      "gain_db": 0.0,
-      "source": "https://assets.mixkit.co/active_storage/sfx/1490/1490-preview.mp3",
-      "license": {
-        "name": "Mixkit Sound Effects Free License",
-        "url": "https://mixkit.co/license/#sfxFree"
-      },
-      "downloaded": "2026-11-28"
-    },
-    {
-      "file": "whoosh_cinematic_1492.mp3",
-      "kind": "whoosh",
-      "title": "Cinematic whoosh fast transition",
-      "hit_offset": 1.103,
-      "gain_db": 0.0,
-      "source": "https://assets.mixkit.co/active_storage/sfx/1492/1492-preview.mp3",
-      "license": {
-        "name": "Mixkit Sound Effects Free License",
-        "url": "https://mixkit.co/license/#sfxFree"
-      },
-      "downloaded": "2026-11-28"
-    },
-    {
-      "file": "pop_long_2358.mp3",
-      "kind": "pop",
-      "title": "Long pop",
-      "hit_offset": 0.058,
-      "gain_db": 0.0,
-      "source": "https://assets.mixkit.co/active_storage/sfx/2358/2358-preview.mp3",
-      "license": {
-        "name": "Mixkit Sound Effects Free License",
-        "url": "https://mixkit.co/license/#sfxFree"
-      },
-      "downloaded": "2026-11-28"
-    },
-    {
-      "file": "pop_message_2354.mp3",
-      "kind": "pop",
-      "title": "Message pop alert",
-      "hit_offset": 0.07,
-      "gain_db": 0.0,
-      "source": "https://assets.mixkit.co/active_storage/sfx/2354/2354-preview.mp3",
-      "license": {
-        "name": "Mixkit Sound Effects Free License",
-        "url": "https://mixkit.co/license/#sfxFree"
-      },
-      "downloaded": "2026-11-28"
-    },
-    {
-      "file": "click_interface_2568.mp3",
-      "kind": "click",
-      "title": "Cool interface click tone",
-      "hit_offset": 0.035,
-      "gain_db": 0.0,
-      "source": "https://assets.mixkit.co/active_storage/sfx/2568/2568-preview.mp3",
-      "license": {
-        "name": "Mixkit Sound Effects Free License",
-        "url": "https://mixkit.co/license/#sfxFree"
-      },
-      "downloaded": "2026-11-28"
-    },
-    {
-      "file": "click_select_1109.mp3",
-      "kind": "click",
-      "title": "Select click",
-      "hit_offset": 0.046,
-      "gain_db": 0.0,
-      "source": "https://assets.mixkit.co/active_storage/sfx/1109/1109-preview.mp3",
-      "license": {
-        "name": "Mixkit Sound Effects Free License",
-        "url": "https://mixkit.co/license/#sfxFree"
-      },
-      "downloaded": "2026-11-28"
-    },
-    {
-      "file": "ding_correct_2870.mp3",
-      "kind": "ding",
-      "title": "Correct answer tone",
-      "hit_offset": 0.046,
-      "gain_db": 0.0,
-      "source": "https://assets.mixkit.co/active_storage/sfx/2870/2870-preview.mp3",
-      "license": {
-        "name": "Mixkit Sound Effects Free License",
-        "url": "https://mixkit.co/license/#sfxFree"
-      },
-      "downloaded": "2026-11-28"
-    },
-    {
-      "file": "ding_positive_951.mp3",
-      "kind": "ding",
-      "title": "Positive notification",
-      "hit_offset": 0.209,
-      "gain_db": 0.0,
-      "source": "https://assets.mixkit.co/active_storage/sfx/951/951-preview.mp3",
-      "license": {
-        "name": "Mixkit Sound Effects Free License",
-        "url": "https://mixkit.co/license/#sfxFree"
-      },
-      "downloaded": "2026-11-28"
-    },
-    {
-      "file": "impact_blow_2655.mp3",
-      "kind": "impact",
-      "title": "Fast impact blow",
-      "hit_offset": 0.186,
-      "gain_db": 0.0,
-      "source": "https://assets.mixkit.co/active_storage/sfx/2655/2655-preview.mp3",
-      "license": {
-        "name": "Mixkit Sound Effects Free License",
-        "url": "https://mixkit.co/license/#sfxFree"
-      },
-      "downloaded": "2026-11-28"
-    },
-    {
-      "file": "impact_zoom_772.mp3",
-      "kind": "impact",
-      "title": "Quick zoom impact",
-      "hit_offset": 0.488,
-      "gain_db": 0.0,
-      "source": "https://assets.mixkit.co/active_storage/sfx/772/772-preview.mp3",
-      "license": {
-        "name": "Mixkit Sound Effects Free License",
-        "url": "https://mixkit.co/license/#sfxFree"
-      },
-      "downloaded": "2026-11-28"
-    },
-    {
-      "file": "riser_trailer_790.mp3",
-      "kind": "swoosh_up",
-      "title": "Cinematic trailer riser",
-      "hit_offset": 2.508,
-      "gain_db": 0.0,
-      "source": "https://assets.mixkit.co/active_storage/sfx/790/790-preview.mp3",
-      "license": {
-        "name": "Mixkit Sound Effects Free License",
-        "url": "https://mixkit.co/license/#sfxFree"
-      },
-      "downloaded": "2026-11-28"
-    },
-    {
-      "file": "sweep_futuristic_169.mp3",
-      "kind": "swoosh_up",
-      "title": "Futuristic sweep pass by",
-      "hit_offset": 0.778,
-      "gain_db": 0.0,
-      "source": "https://assets.mixkit.co/active_storage/sfx/169/169-preview.mp3",
-      "license": {
-        "name": "Mixkit Sound Effects Free License",
-        "url": "https://mixkit.co/license/#sfxFree"
-      },
-      "downloaded": "2026-11-28"
-    }
-  ]
+ "items": [
+  {
+   "file": "whoosh_fast_1490.mp3",
+   "kind": "whoosh",
+   "title": "Fast whoosh transition",
+   "hit_offset": 0.708,
+   "gain_db": 0.0,
+   "source": "https://assets.mixkit.co/active_storage/sfx/1490/1490-preview.mp3",
+   "license": {
+    "name": "Mixkit Sound Effects Free License",
+    "url": "https://mixkit.co/license/#sfxFree"
+   },
+   "downloaded": "2026-11-28"
+  },
+  {
+   "file": "whoosh_cinematic_1492.mp3",
+   "kind": "whoosh",
+   "title": "Cinematic whoosh fast transition",
+   "hit_offset": 1.103,
+   "gain_db": 0.0,
+   "source": "https://assets.mixkit.co/active_storage/sfx/1492/1492-preview.mp3",
+   "license": {
+    "name": "Mixkit Sound Effects Free License",
+    "url": "https://mixkit.co/license/#sfxFree"
+   },
+   "downloaded": "2026-11-28"
+  },
+  {
+   "file": "pop_long_2358.mp3",
+   "kind": "pop",
+   "title": "Long pop",
+   "hit_offset": 0.058,
+   "gain_db": 0.0,
+   "source": "https://assets.mixkit.co/active_storage/sfx/2358/2358-preview.mp3",
+   "license": {
+    "name": "Mixkit Sound Effects Free License",
+    "url": "https://mixkit.co/license/#sfxFree"
+   },
+   "downloaded": "2026-11-28"
+  },
+  {
+   "file": "pop_message_2354.mp3",
+   "kind": "pop",
+   "title": "Message pop alert",
+   "hit_offset": 0.07,
+   "gain_db": 0.0,
+   "source": "https://assets.mixkit.co/active_storage/sfx/2354/2354-preview.mp3",
+   "license": {
+    "name": "Mixkit Sound Effects Free License",
+    "url": "https://mixkit.co/license/#sfxFree"
+   },
+   "downloaded": "2026-11-28"
+  },
+  {
+   "file": "click_interface_2568.mp3",
+   "kind": "click",
+   "title": "Cool interface click tone",
+   "hit_offset": 0.035,
+   "gain_db": 0.0,
+   "source": "https://assets.mixkit.co/active_storage/sfx/2568/2568-preview.mp3",
+   "license": {
+    "name": "Mixkit Sound Effects Free License",
+    "url": "https://mixkit.co/license/#sfxFree"
+   },
+   "downloaded": "2026-11-28"
+  },
+  {
+   "file": "click_select_1109.mp3",
+   "kind": "click",
+   "title": "Select click",
+   "hit_offset": 0.046,
+   "gain_db": 0.0,
+   "source": "https://assets.mixkit.co/active_storage/sfx/1109/1109-preview.mp3",
+   "license": {
+    "name": "Mixkit Sound Effects Free License",
+    "url": "https://mixkit.co/license/#sfxFree"
+   },
+   "downloaded": "2026-11-28"
+  },
+  {
+   "file": "ding_correct_2870.mp3",
+   "kind": "ding",
+   "title": "Correct answer tone",
+   "hit_offset": 0.046,
+   "gain_db": 0.0,
+   "source": "https://assets.mixkit.co/active_storage/sfx/2870/2870-preview.mp3",
+   "license": {
+    "name": "Mixkit Sound Effects Free License",
+    "url": "https://mixkit.co/license/#sfxFree"
+   },
+   "downloaded": "2026-11-28"
+  },
+  {
+   "file": "ding_positive_951.mp3",
+   "kind": "ding",
+   "title": "Positive notification",
+   "hit_offset": 0.209,
+   "gain_db": 0.0,
+   "source": "https://assets.mixkit.co/active_storage/sfx/951/951-preview.mp3",
+   "license": {
+    "name": "Mixkit Sound Effects Free License",
+    "url": "https://mixkit.co/license/#sfxFree"
+   },
+   "downloaded": "2026-11-28"
+  },
+  {
+   "file": "impact_blow_2655.mp3",
+   "kind": "impact",
+   "title": "Fast impact blow",
+   "hit_offset": 0.186,
+   "gain_db": 0.0,
+   "source": "https://assets.mixkit.co/active_storage/sfx/2655/2655-preview.mp3",
+   "license": {
+    "name": "Mixkit Sound Effects Free License",
+    "url": "https://mixkit.co/license/#sfxFree"
+   },
+   "downloaded": "2026-11-28"
+  },
+  {
+   "file": "impact_zoom_772.mp3",
+   "kind": "impact",
+   "title": "Quick zoom impact",
+   "hit_offset": 0.488,
+   "gain_db": 0.0,
+   "source": "https://assets.mixkit.co/active_storage/sfx/772/772-preview.mp3",
+   "license": {
+    "name": "Mixkit Sound Effects Free License",
+    "url": "https://mixkit.co/license/#sfxFree"
+   },
+   "downloaded": "2026-11-28"
+  },
+  {
+   "file": "riser_trailer_790.mp3",
+   "kind": "swoosh_up",
+   "title": "Cinematic trailer riser",
+   "hit_offset": 2.508,
+   "gain_db": 0.0,
+   "source": "https://assets.mixkit.co/active_storage/sfx/790/790-preview.mp3",
+   "license": {
+    "name": "Mixkit Sound Effects Free License",
+    "url": "https://mixkit.co/license/#sfxFree"
+   },
+   "downloaded": "2026-11-28"
+  },
+  {
+   "file": "sweep_futuristic_169.mp3",
+   "kind": "swoosh_up",
+   "title": "Futuristic sweep pass by",
+   "hit_offset": 0.778,
+   "gain_db": 0.0,
+   "source": "https://assets.mixkit.co/active_storage/sfx/169/169-preview.mp3",
+   "license": {
+    "name": "Mixkit Sound Effects Free License",
+    "url": "https://mixkit.co/license/#sfxFree"
+   },
+   "downloaded": "2026-11-28"
+  },
+  {
+   "file": "px_whoosh_382724.mp3",
+   "kind": "whoosh",
+   "variant": "whoosh",
+   "title": "Simple Whoosh - DRAGON-STUDIO",
+   "hit_offset": 0.163,
+   "duration": 0.57,
+   "gain_db": 0.0,
+   "pack": "pixabay",
+   "source": "https://cdn.pixabay.com/download/audio/2025/07/30/audio_b3087a581e.mp3",
+   "page": "https://pixabay.com/sound-effects/film-special-effects-simple-whoosh-382724/",
+   "license": {
+    "name": "Pixabay Content License",
+    "url": "https://pixabay.com/service/license-summary/",
+    "notes": "Free commercial use incl. monetized YouTube, no attribution; no standalone redistribution"
+   },
+   "downloaded": "2026-11-30"
+  },
+  {
+   "file": "px_whoosh_376875.mp3",
+   "kind": "whoosh",
+   "variant": "whoosh",
+   "title": "Whoosh Cinematic - DRAGON-STUDIO",
+   "hit_offset": 0.882,
+   "duration": 2.12,
+   "gain_db": 0.0,
+   "pack": "pixabay",
+   "source": "https://cdn.pixabay.com/download/audio/2025/07/18/audio_f5a010a2d7.mp3",
+   "page": "https://pixabay.com/sound-effects/film-special-effects-whoosh-cinematic-376875/",
+   "license": {
+    "name": "Pixabay Content License",
+    "url": "https://pixabay.com/service/license-summary/",
+    "notes": "Free commercial use incl. monetized YouTube, no attribution; no standalone redistribution"
+   },
+   "downloaded": "2026-11-30"
+  },
+  {
+   "file": "px_swoosh_383769.mp3",
+   "kind": "whoosh",
+   "variant": "swoosh",
+   "title": "Swoosh 015 - Universfield",
+   "hit_offset": 0.488,
+   "duration": 1.06,
+   "gain_db": 0.0,
+   "pack": "pixabay",
+   "source": "https://cdn.pixabay.com/download/audio/2025/08/02/audio_6f4893deae.mp3",
+   "page": "https://pixabay.com/sound-effects/film-special-effects-swoosh-015-383769/",
+   "license": {
+    "name": "Pixabay Content License",
+    "url": "https://pixabay.com/service/license-summary/",
+    "notes": "Free commercial use incl. monetized YouTube, no attribution; no standalone redistribution"
+   },
+   "downloaded": "2026-11-30"
+  },
+  {
+   "file": "px_swoosh_390289.mp3",
+   "kind": "whoosh",
+   "variant": "swoosh",
+   "title": "Riser Swoosh Transition - DRAGON-STUDIO",
+   "hit_offset": 0.43,
+   "duration": 0.99,
+   "gain_db": 0.0,
+   "pack": "pixabay",
+   "source": "https://cdn.pixabay.com/download/audio/2025/08/15/audio_334183ece2.mp3",
+   "page": "https://pixabay.com/sound-effects/film-special-effects-riser-swoosh-transition-390289/",
+   "license": {
+    "name": "Pixabay Content License",
+    "url": "https://pixabay.com/service/license-summary/",
+    "notes": "Free commercial use incl. monetized YouTube, no attribution; no standalone redistribution"
+   },
+   "downloaded": "2026-11-30"
+  },
+  {
+   "file": "px_swoosh_454865.mp3",
+   "kind": "whoosh",
+   "variant": "swoosh",
+   "title": "Swoosh 027 - Universfield",
+   "hit_offset": 0.708,
+   "duration": 2.06,
+   "gain_db": 0.0,
+   "pack": "pixabay",
+   "source": "https://cdn.pixabay.com/download/audio/2025/12/21/audio_b3c34fd67b.mp3",
+   "page": "https://pixabay.com/sound-effects/swoosh-027-454865/",
+   "license": {
+    "name": "Pixabay Content License",
+    "url": "https://pixabay.com/service/license-summary/",
+    "notes": "Free commercial use incl. monetized YouTube, no attribution; no standalone redistribution"
+   },
+   "downloaded": "2026-11-30"
+  },
+  {
+   "file": "px_swoosh_454861.mp3",
+   "kind": "whoosh",
+   "variant": "swoosh",
+   "title": "Swoosh 026 - Universfield",
+   "hit_offset": 0.302,
+   "duration": 1.12,
+   "gain_db": 0.0,
+   "pack": "pixabay",
+   "source": "https://cdn.pixabay.com/download/audio/2025/12/21/audio_e3cf620dce.mp3",
+   "page": "https://pixabay.com/sound-effects/swoosh-026-454861/",
+   "license": {
+    "name": "Pixabay Content License",
+    "url": "https://pixabay.com/service/license-summary/",
+    "notes": "Free commercial use incl. monetized YouTube, no attribution; no standalone redistribution"
+   },
+   "downloaded": "2026-11-30"
+  },
+  {
+   "file": "px_swipe_405450.mp3",
+   "kind": "whoosh",
+   "variant": "swipe",
+   "title": "Quick Swipe - DRAGON-STUDIO",
+   "hit_offset": 0.197,
+   "duration": 1.03,
+   "gain_db": 0.0,
+   "pack": "pixabay",
+   "source": "https://cdn.pixabay.com/download/audio/2025/09/16/audio_5337b3b272.mp3",
+   "page": "https://pixabay.com/sound-effects/film-special-effects-quick-swipe-405450/",
+   "license": {
+    "name": "Pixabay Content License",
+    "url": "https://pixabay.com/service/license-summary/",
+    "notes": "Free commercial use incl. monetized YouTube, no attribution; no standalone redistribution"
+   },
+   "downloaded": "2026-11-30"
+  },
+  {
+   "file": "px_glitch_379466.mp3",
+   "kind": "glitch",
+   "variant": "glitch",
+   "title": "Glitch Sound Effect HD - Virtual_Vibes",
+   "hit_offset": 1.8,
+   "duration": 3.1,
+   "gain_db": 0.0,
+   "pack": "pixabay",
+   "source": "https://cdn.pixabay.com/download/audio/2025/07/24/audio_449f93605f.mp3",
+   "page": "https://pixabay.com/sound-effects/film-special-effects-glitch-sound-effect-hd-379466/",
+   "license": {
+    "name": "Pixabay Content License",
+    "url": "https://pixabay.com/service/license-summary/",
+    "notes": "Free commercial use incl. monetized YouTube, no attribution; no standalone redistribution"
+   },
+   "downloaded": "2026-11-30"
+  },
+  {
+   "file": "px_glitch_397982.mp3",
+   "kind": "glitch",
+   "variant": "glitch",
+   "title": "Glitch Effect 1 - DRAGON-STUDIO",
+   "hit_offset": 0.801,
+   "duration": 2.64,
+   "gain_db": 0.0,
+   "pack": "pixabay",
+   "source": "https://cdn.pixabay.com/download/audio/2025/09/01/audio_b5effe8cf7.mp3",
+   "page": "https://pixabay.com/sound-effects/film-special-effects-glitch-effect-1-397982/",
+   "license": {
+    "name": "Pixabay Content License",
+    "url": "https://pixabay.com/service/license-summary/",
+    "notes": "Free commercial use incl. monetized YouTube, no attribution; no standalone redistribution"
+   },
+   "downloaded": "2026-11-30"
+  },
+  {
+   "file": "px_riser_130957.mp3",
+   "kind": "riser",
+   "variant": "riser",
+   "title": "Riser (7)",
+   "hit_offset": 2.02,
+   "duration": 5.07,
+   "gain_db": 0.0,
+   "pack": "pixabay",
+   "source": "https://cdn.pixabay.com/download/audio/2022/12/24/audio_74f3679d6a.mp3",
+   "page": "https://pixabay.com/sound-effects/film-special-effects-riser-7-130957/",
+   "license": {
+    "name": "Pixabay Content License",
+    "url": "https://pixabay.com/service/license-summary/",
+    "notes": "Free commercial use incl. monetized YouTube, no attribution; no standalone redistribution"
+   },
+   "downloaded": "2026-11-30"
+  },
+  {
+   "file": "px_riser_414575.mp3",
+   "kind": "riser",
+   "variant": "riser",
+   "title": "Cinematic Riser 03 - DRAGON-STUDIO",
+   "hit_offset": 2.926,
+   "duration": 4.03,
+   "gain_db": 0.0,
+   "pack": "pixabay",
+   "source": "https://cdn.pixabay.com/download/audio/2025/10/10/audio_cda4228686.mp3",
+   "page": "https://pixabay.com/sound-effects/film-special-effects-cinematic-riser-03-414575/",
+   "license": {
+    "name": "Pixabay Content License",
+    "url": "https://pixabay.com/service/license-summary/",
+    "notes": "Free commercial use incl. monetized YouTube, no attribution; no standalone redistribution"
+   },
+   "downloaded": "2026-11-30"
+  },
+  {
+   "file": "px_riser_390309.mp3",
+   "kind": "riser",
+   "variant": "riser",
+   "title": "Swoosh Riser Reverb - DRAGON-STUDIO",
+   "hit_offset": 1.858,
+   "duration": 6.19,
+   "gain_db": 0.0,
+   "pack": "pixabay",
+   "source": "https://cdn.pixabay.com/download/audio/2025/08/15/audio_ef53277d11.mp3",
+   "page": "https://pixabay.com/sound-effects/film-special-effects-swoosh-riser-reverb-390309/",
+   "license": {
+    "name": "Pixabay Content License",
+    "url": "https://pixabay.com/service/license-summary/",
+    "notes": "Free commercial use incl. monetized YouTube, no attribution; no standalone redistribution"
+   },
+   "downloaded": "2026-11-30"
+  },
+  {
+   "file": "px_impact_352465.mp3",
+   "kind": "impact",
+   "variant": "impact",
+   "title": "Cinematic Impact Boom 05 - Universfield",
+   "hit_offset": 0.372,
+   "duration": 2.09,
+   "gain_db": 0.0,
+   "pack": "pixabay",
+   "source": "https://cdn.pixabay.com/download/audio/2025/05/31/audio_be1e4daf3e.mp3",
+   "page": "https://pixabay.com/sound-effects/film-special-effects-cinematic-impact-boom-05-352465/",
+   "license": {
+    "name": "Pixabay Content License",
+    "url": "https://pixabay.com/service/license-summary/",
+    "notes": "Free commercial use incl. monetized YouTube, no attribution; no standalone redistribution"
+   },
+   "downloaded": "2026-11-30"
+  },
+  {
+   "file": "px_impact_294435.mp3",
+   "kind": "impact",
+   "variant": "impact",
+   "title": "Cinematic Impact Boom 03 - Universfield",
+   "hit_offset": 0.743,
+   "duration": 2.78,
+   "gain_db": 0.0,
+   "pack": "pixabay",
+   "source": "https://cdn.pixabay.com/download/audio/2025/01/29/audio_3a40fcc997.mp3",
+   "page": "https://pixabay.com/sound-effects/film-special-effects-cinematic-impact-boom-03-294435/",
+   "license": {
+    "name": "Pixabay Content License",
+    "url": "https://pixabay.com/service/license-summary/",
+    "notes": "Free commercial use incl. monetized YouTube, no attribution; no standalone redistribution"
+   },
+   "downloaded": "2026-11-30"
+  },
+  {
+   "file": "px_impact_567240.mp3",
+   "kind": "impact",
+   "variant": "impact",
+   "title": "Impact Cinematic Boom 04 - Universfield",
+   "hit_offset": 0.325,
+   "duration": 4.1,
+   "gain_db": 0.0,
+   "pack": "pixabay",
+   "source": "https://cdn.pixabay.com/download/audio/2026/07/14/audio_08c6c0f57d.mp3",
+   "page": "https://pixabay.com/sound-effects/film-special-effects-impact-cinematic-boom-04-567240/",
+   "license": {
+    "name": "Pixabay Content License",
+    "url": "https://pixabay.com/service/license-summary/",
+    "notes": "Free commercial use incl. monetized YouTube, no attribution; no standalone redistribution"
+   },
+   "downloaded": "2026-11-30"
+  },
+  {
+   "file": "px_impact_487858.mp3",
+   "kind": "impact",
+   "variant": "impact",
+   "title": "Impact Cinematic Boom 02 - Universfield",
+   "hit_offset": 0.337,
+   "duration": 2.61,
+   "gain_db": 0.0,
+   "pack": "pixabay",
+   "source": "https://cdn.pixabay.com/download/audio/2026/02/20/audio_bc61563c9b.mp3",
+   "page": "https://pixabay.com/sound-effects/household-impact-cinematic-boom-02-487858/",
+   "license": {
+    "name": "Pixabay Content License",
+    "url": "https://pixabay.com/service/license-summary/",
+    "notes": "Free commercial use incl. monetized YouTube, no attribution; no standalone redistribution"
+   },
+   "downloaded": "2026-11-30"
+  },
+  {
+   "file": "px_shutter_199580.mp3",
+   "kind": "shutter",
+   "variant": "shutter",
+   "title": "Camera Shutter - Universfield",
+   "hit_offset": 0.197,
+   "duration": 0.99,
+   "gain_db": 0.0,
+   "pack": "pixabay",
+   "source": "https://cdn.pixabay.com/download/audio/2024/04/01/audio_33755565ea.mp3",
+   "page": "https://pixabay.com/sound-effects/film-special-effects-camera-shutter-199580/",
+   "license": {
+    "name": "Pixabay Content License",
+    "url": "https://pixabay.com/service/license-summary/",
+    "notes": "Free commercial use incl. monetized YouTube, no attribution; no standalone redistribution"
+   },
+   "downloaded": "2026-11-30"
+  },
+  {
+   "file": "px_shutter_6305.mp3",
+   "kind": "shutter",
+   "variant": "shutter",
+   "title": "Camera Shutter - freesound_community",
+   "hit_offset": 0.139,
+   "duration": 0.34,
+   "gain_db": 0.0,
+   "pack": "pixabay",
+   "source": "https://cdn.pixabay.com/download/audio/2021/08/04/audio_c61ad10486.mp3",
+   "page": "https://pixabay.com/sound-effects/technology-camera-shutter-6305/",
+   "license": {
+    "name": "Pixabay Content License",
+    "url": "https://pixabay.com/service/license-summary/",
+    "notes": "Free commercial use incl. monetized YouTube, no attribution; no standalone redistribution"
+   },
+   "downloaded": "2026-11-30"
+  },
+  {
+   "file": "px_typing_335503.mp3",
+   "kind": "typing",
+   "variant": "typing",
+   "title": "Keyboard Typing - DRAGON-STUDIO",
+   "hit_offset": 0.0,
+   "duration": 8.1,
+   "gain_db": 0.0,
+   "pack": "pixabay",
+   "source": "https://cdn.pixabay.com/download/audio/2025/05/01/audio_555697663f.mp3",
+   "page": "https://pixabay.com/sound-effects/film-special-effects-keyboard-typing-sound-effect-335503/",
+   "license": {
+    "name": "Pixabay Content License",
+    "url": "https://pixabay.com/service/license-summary/",
+    "notes": "Free commercial use incl. monetized YouTube, no attribution; no standalone redistribution"
+   },
+   "downloaded": "2026-11-30"
+  },
+  {
+   "file": "px_typing_356116.mp3",
+   "kind": "typing",
+   "variant": "typing",
+   "title": "Typing Keyboard ASMR - DRAGON-STUDIO",
+   "hit_offset": 0.0,
+   "duration": 8.1,
+   "gain_db": 0.0,
+   "pack": "pixabay",
+   "source": "https://cdn.pixabay.com/download/audio/2025/06/06/audio_1a8e296837.mp3",
+   "page": "https://pixabay.com/sound-effects/film-special-effects-typing-keyboard-asmr-356116/",
+   "license": {
+    "name": "Pixabay Content License",
+    "url": "https://pixabay.com/service/license-summary/",
+    "notes": "Free commercial use incl. monetized YouTube, no attribution; no standalone redistribution"
+   },
+   "downloaded": "2026-11-30"
+  },
+  {
+   "file": "px_pop_402324.mp3",
+   "kind": "pop",
+   "variant": "pop",
+   "title": "Pop - DRAGON-STUDIO",
+   "hit_offset": 0.209,
+   "duration": 0.72,
+   "gain_db": 0.0,
+   "pack": "pixabay",
+   "source": "https://cdn.pixabay.com/download/audio/2025/09/09/audio_3023b9bde2.mp3",
+   "page": "https://pixabay.com/sound-effects/film-special-effects-pop-402324/",
+   "license": {
+    "name": "Pixabay Content License",
+    "url": "https://pixabay.com/service/license-summary/",
+    "notes": "Free commercial use incl. monetized YouTube, no attribution; no standalone redistribution"
+   },
+   "downloaded": "2026-11-30"
+  },
+  {
+   "file": "px_pop_423717.mp3",
+   "kind": "pop",
+   "variant": "pop",
+   "title": "Pop - SoundReality",
+   "hit_offset": 0.174,
+   "duration": 1.97,
+   "gain_db": 0.0,
+   "pack": "pixabay",
+   "source": "https://cdn.pixabay.com/download/audio/2025/10/21/audio_3880ed67e2.mp3",
+   "page": "https://pixabay.com/sound-effects/film-special-effects-pop-423717/",
+   "license": {
+    "name": "Pixabay Content License",
+    "url": "https://pixabay.com/service/license-summary/",
+    "notes": "Free commercial use incl. monetized YouTube, no attribution; no standalone redistribution"
+   },
+   "downloaded": "2026-11-30"
+  },
+  {
+   "file": "px_pop_351337.mp3",
+   "kind": "pop",
+   "variant": "pop",
+   "title": "Bubble Pop 06 - Universfield",
+   "hit_offset": 0.139,
+   "duration": 1.06,
+   "gain_db": 0.0,
+   "pack": "pixabay",
+   "source": "https://cdn.pixabay.com/download/audio/2025/05/29/audio_145c0e7b22.mp3",
+   "page": "https://pixabay.com/sound-effects/film-special-effects-bubble-pop-06-351337/",
+   "license": {
+    "name": "Pixabay Content License",
+    "url": "https://pixabay.com/service/license-summary/",
+    "notes": "Free commercial use incl. monetized YouTube, no attribution; no standalone redistribution"
+   },
+   "downloaded": "2026-11-30"
+  },
+  {
+   "file": "px_pop_91931.mp3",
+   "kind": "pop",
+   "variant": "pop",
+   "title": "Pop! - freesound_community",
+   "hit_offset": 2.101,
+   "duration": 3.14,
+   "gain_db": 0.0,
+   "pack": "pixabay",
+   "source": "https://cdn.pixabay.com/download/audio/2022/03/15/audio_2271eb75c5.mp3",
+   "page": "https://pixabay.com/sound-effects/film-special-effects-pop-91931/",
+   "license": {
+    "name": "Pixabay Content License",
+    "url": "https://pixabay.com/service/license-summary/",
+    "notes": "Free commercial use incl. monetized YouTube, no attribution; no standalone redistribution"
+   },
+   "downloaded": "2026-11-30"
+  },
+  {
+   "file": "px_notify_494246.mp3",
+   "kind": "notify",
+   "variant": "notify",
+   "title": "New Notification 051 - Universfield",
+   "hit_offset": 0.244,
+   "duration": 2.46,
+   "gain_db": 0.0,
+   "pack": "pixabay",
+   "source": "https://cdn.pixabay.com/download/audio/2026/03/02/audio_0ff77f8b5d.mp3",
+   "page": "https://pixabay.com/sound-effects/technology-new-notification-051-494246/",
+   "license": {
+    "name": "Pixabay Content License",
+    "url": "https://pixabay.com/service/license-summary/",
+    "notes": "Free commercial use incl. monetized YouTube, no attribution; no standalone redistribution"
+   },
+   "downloaded": "2026-11-30"
+  },
+  {
+   "file": "px_notify_398649.mp3",
+   "kind": "notify",
+   "variant": "notify",
+   "title": "New Notification 3 - DRAGON-STUDIO",
+   "hit_offset": 0.058,
+   "duration": 0.5,
+   "gain_db": 0.0,
+   "pack": "pixabay",
+   "source": "https://cdn.pixabay.com/download/audio/2025/09/02/audio_4e70a465f7.mp3",
+   "page": "https://pixabay.com/sound-effects/film-special-effects-new-notification-3-398649/",
+   "license": {
+    "name": "Pixabay Content License",
+    "url": "https://pixabay.com/service/license-summary/",
+    "notes": "Free commercial use incl. monetized YouTube, no attribution; no standalone redistribution"
+   },
+   "downloaded": "2026-11-30"
+  },
+  {
+   "file": "px_notify_493469.mp3",
+   "kind": "notify",
+   "variant": "notify",
+   "title": "New Notification 040 - Universfield",
+   "hit_offset": 0.151,
+   "duration": 1.07,
+   "gain_db": 0.0,
+   "pack": "pixabay",
+   "source": "https://cdn.pixabay.com/download/audio/2026/03/01/audio_4182fd0ce7.mp3",
+   "page": "https://pixabay.com/sound-effects/technology-new-notification-040-493469/",
+   "license": {
+    "name": "Pixabay Content License",
+    "url": "https://pixabay.com/service/license-summary/",
+    "notes": "Free commercial use incl. monetized YouTube, no attribution; no standalone redistribution"
+   },
+   "downloaded": "2026-11-30"
+  },
+  {
+   "file": "px_notify_372475.mp3",
+   "kind": "notify",
+   "variant": "notify",
+   "title": "Notification Sound Effect - DRAGON-STUDIO",
+   "hit_offset": 0.174,
+   "duration": 1.1,
+   "gain_db": 0.0,
+   "pack": "pixabay",
+   "source": "https://cdn.pixabay.com/download/audio/2025/07/09/audio_121db7b43f.mp3",
+   "page": "https://pixabay.com/sound-effects/film-special-effects-notification-sound-effect-372475/",
+   "license": {
+    "name": "Pixabay Content License",
+    "url": "https://pixabay.com/service/license-summary/",
+    "notes": "Free commercial use incl. monetized YouTube, no attribution; no standalone redistribution"
+   },
+   "downloaded": "2026-11-30"
+  },
+  {
+   "file": "px_coin_125042.mp3",
+   "kind": "coin",
+   "variant": "coin",
+   "title": "Cash Register Kaching - Modestas123123",
+   "hit_offset": 0.673,
+   "duration": 3.19,
+   "gain_db": 0.0,
+   "pack": "pixabay",
+   "source": "https://cdn.pixabay.com/download/audio/2022/11/04/audio_7650b73fdb.mp3",
+   "page": "https://pixabay.com/sound-effects/film-special-effects-cash-register-kaching-sound-effect-125042/",
+   "license": {
+    "name": "Pixabay Content License",
+    "url": "https://pixabay.com/service/license-summary/",
+    "notes": "Free commercial use incl. monetized YouTube, no attribution; no standalone redistribution"
+   },
+   "downloaded": "2026-11-30"
+  },
+  {
+   "file": "px_coin_376867.mp3",
+   "kind": "coin",
+   "variant": "coin",
+   "title": "Cash Register Kaching - DRAGON-STUDIO",
+   "hit_offset": 0.43,
+   "duration": 1.1,
+   "gain_db": 0.0,
+   "pack": "pixabay",
+   "source": "https://cdn.pixabay.com/download/audio/2025/07/18/audio_f1c1d0ad73.mp3",
+   "page": "https://pixabay.com/sound-effects/film-special-effects-cash-register-kaching-376867/",
+   "license": {
+    "name": "Pixabay Content License",
+    "url": "https://pixabay.com/service/license-summary/",
+    "notes": "Free commercial use incl. monetized YouTube, no attribution; no standalone redistribution"
+   },
+   "downloaded": "2026-11-30"
+  },
+  {
+   "file": "px_coin_559401.mp3",
+   "kind": "coin",
+   "variant": "coin",
+   "title": "Cash Register Open Ding - Universfield",
+   "hit_offset": 0.639,
+   "duration": 2.09,
+   "gain_db": 0.0,
+   "pack": "pixabay",
+   "source": "https://cdn.pixabay.com/download/audio/2026/06/29/audio_6c7ac4f1c5.mp3",
+   "page": "https://pixabay.com/sound-effects/film-special-effects-cash-register-open-ding-559401/",
+   "license": {
+    "name": "Pixabay Content License",
+    "url": "https://pixabay.com/service/license-summary/",
+    "notes": "Free commercial use incl. monetized YouTube, no attribution; no standalone redistribution"
+   },
+   "downloaded": "2026-11-30"
+  },
+  {
+   "file": "px_error_147336.mp3",
+   "kind": "error",
+   "variant": "error",
+   "title": "Incorrect buzzer",
+   "hit_offset": 1.312,
+   "duration": 3.13,
+   "gain_db": 0.0,
+   "pack": "pixabay",
+   "source": "https://cdn.pixabay.com/download/audio/2023/04/23/audio_65f312a7c6.mp3",
+   "page": "https://pixabay.com/sound-effects/film-special-effects-incorrect-buzzer-sound-147336/",
+   "license": {
+    "name": "Pixabay Content License",
+    "url": "https://pixabay.com/service/license-summary/",
+    "notes": "Free commercial use incl. monetized YouTube, no attribution; no standalone redistribution"
+   },
+   "downloaded": "2026-11-30"
+  },
+  {
+   "file": "px_error_126514.mp3",
+   "kind": "error",
+   "variant": "error",
+   "title": "Error Notification 02 - Universfield",
+   "hit_offset": 0.221,
+   "duration": 1.91,
+   "gain_db": 0.0,
+   "pack": "pixabay",
+   "source": "https://cdn.pixabay.com/download/audio/2022/11/20/audio_3371f818f5.mp3",
+   "page": "https://pixabay.com/sound-effects/film-special-effects-error-notification-02-126514/",
+   "license": {
+    "name": "Pixabay Content License",
+    "url": "https://pixabay.com/service/license-summary/",
+    "notes": "Free commercial use incl. monetized YouTube, no attribution; no standalone redistribution"
+   },
+   "downloaded": "2026-11-30"
+  },
+  {
+   "file": "px_error_83494.mp3",
+   "kind": "error",
+   "variant": "error",
+   "title": "error - freesound_community",
+   "hit_offset": 0.058,
+   "duration": 3.53,
+   "gain_db": 0.0,
+   "pack": "pixabay",
+   "source": "https://cdn.pixabay.com/download/audio/2022/03/15/audio_77ace632aa.mp3",
+   "page": "https://pixabay.com/sound-effects/film-special-effects-error-83494/",
+   "license": {
+    "name": "Pixabay Content License",
+    "url": "https://pixabay.com/service/license-summary/",
+    "notes": "Free commercial use incl. monetized YouTube, no attribution; no standalone redistribution"
+   },
+   "downloaded": "2026-11-30"
+  },
+  {
+   "file": "px_boing_140378.mp3",
+   "kind": "boing",
+   "variant": "boing",
+   "title": "Cartoon Spring Boing - Universfield",
+   "hit_offset": 0.244,
+   "duration": 2.17,
+   "gain_db": 0.0,
+   "pack": "pixabay",
+   "source": "https://cdn.pixabay.com/download/audio/2023/02/23/audio_be301496db.mp3",
+   "page": "https://pixabay.com/sound-effects/film-special-effects-cartoon-spring-boing-140378/",
+   "license": {
+    "name": "Pixabay Content License",
+    "url": "https://pixabay.com/service/license-summary/",
+    "notes": "Free commercial use incl. monetized YouTube, no attribution; no standalone redistribution"
+   },
+   "downloaded": "2026-11-30"
+  },
+  {
+   "file": "px_boing_352710.mp3",
+   "kind": "boing",
+   "variant": "boing",
+   "title": "Funny Boing Flexatone Wobble - Universfield",
+   "hit_offset": 0.139,
+   "duration": 3.14,
+   "gain_db": 0.0,
+   "pack": "pixabay",
+   "source": "https://cdn.pixabay.com/download/audio/2025/06/01/audio_57a8106e40.mp3",
+   "page": "https://pixabay.com/sound-effects/film-special-effects-funny-boing-flexatone-wobble-352710/",
+   "license": {
+    "name": "Pixabay Content License",
+    "url": "https://pixabay.com/service/license-summary/",
+    "notes": "Free commercial use incl. monetized YouTube, no attribution; no standalone redistribution"
+   },
+   "downloaded": "2026-11-30"
+  },
+  {
+   "file": "px_boing_229170.mp3",
+   "kind": "boing",
+   "variant": "boing",
+   "title": "Spring Boing - Universfield",
+   "hit_offset": 0.174,
+   "duration": 1.9,
+   "gain_db": 0.0,
+   "pack": "pixabay",
+   "source": "https://cdn.pixabay.com/download/audio/2024/08/02/audio_d983632c54.mp3",
+   "page": "https://pixabay.com/sound-effects/film-special-effects-spring-boing-229170/",
+   "license": {
+    "name": "Pixabay Content License",
+    "url": "https://pixabay.com/service/license-summary/",
+    "notes": "Free commercial use incl. monetized YouTube, no attribution; no standalone redistribution"
+   },
+   "downloaded": "2026-11-30"
+  },
+  {
+   "file": "px_scratch_108233.mp3",
+   "kind": "scratch",
+   "variant": "scratch",
+   "title": "record_scratch - freesound_community",
+   "hit_offset": 0.801,
+   "duration": 1.66,
+   "gain_db": 0.0,
+   "pack": "pixabay",
+   "source": "https://cdn.pixabay.com/download/audio/2022/03/26/audio_7d318dd030.mp3",
+   "page": "https://pixabay.com/sound-effects/film-special-effects-record-scratch-108233/",
+   "license": {
+    "name": "Pixabay Content License",
+    "url": "https://pixabay.com/service/license-summary/",
+    "notes": "Free commercial use incl. monetized YouTube, no attribution; no standalone redistribution"
+   },
+   "downloaded": "2026-11-30"
+  },
+  {
+   "file": "px_scratch_440923.mp3",
+   "kind": "scratch",
+   "variant": "scratch",
+   "title": "Reverse Backspin Record Scratch",
+   "hit_offset": 0.58,
+   "duration": 0.63,
+   "gain_db": 0.0,
+   "pack": "pixabay",
+   "source": "https://cdn.pixabay.com/download/audio/2025/11/22/audio_f9f76acee1.mp3",
+   "page": "https://pixabay.com/sound-effects/film-special-effects-reverse-backspin-record-scratch-440923/",
+   "license": {
+    "name": "Pixabay Content License",
+    "url": "https://pixabay.com/service/license-summary/",
+    "notes": "Free commercial use incl. monetized YouTube, no attribution; no standalone redistribution"
+   },
+   "downloaded": "2026-11-30"
+  },
+  {
+   "file": "px_sparkle_355937.mp3",
+   "kind": "sparkle",
+   "variant": "sparkle",
+   "title": "Sparkle - KoiRoylers",
+   "hit_offset": 0.348,
+   "duration": 2.12,
+   "gain_db": 0.0,
+   "pack": "pixabay",
+   "source": "https://cdn.pixabay.com/download/audio/2025/06/06/audio_7bbb2548a1.mp3",
+   "page": "https://pixabay.com/sound-effects/film-special-effects-sparkle-355937/",
+   "license": {
+    "name": "Pixabay Content License",
+    "url": "https://pixabay.com/service/license-summary/",
+    "notes": "Free commercial use incl. monetized YouTube, no attribution; no standalone redistribution"
+   },
+   "downloaded": "2026-11-30"
+  },
+  {
+   "file": "px_sparkle_451414.mp3",
+   "kind": "sparkle",
+   "variant": "sparkle",
+   "title": "Fairy Sparkle - humordome",
+   "hit_offset": 0.139,
+   "duration": 1.91,
+   "gain_db": 0.0,
+   "pack": "pixabay",
+   "source": "https://cdn.pixabay.com/download/audio/2025/12/14/audio_0057b0a77b.mp3",
+   "page": "https://pixabay.com/sound-effects/fairy-sparkle-451414/",
+   "license": {
+    "name": "Pixabay Content License",
+    "url": "https://pixabay.com/service/license-summary/",
+    "notes": "Free commercial use incl. monetized YouTube, no attribution; no standalone redistribution"
+   },
+   "downloaded": "2026-11-30"
+  },
+  {
+   "file": "px_crowd_423653.mp3",
+   "kind": "crowd",
+   "variant": "crowd",
+   "title": "Wow! - DRAGON-STUDIO",
+   "hit_offset": 0.29,
+   "duration": 1.9,
+   "gain_db": 0.0,
+   "pack": "pixabay",
+   "source": "https://cdn.pixabay.com/download/audio/2025/10/21/audio_dfe3997459.mp3",
+   "page": "https://pixabay.com/sound-effects/film-special-effects-wow-423653/",
+   "license": {
+    "name": "Pixabay Content License",
+    "url": "https://pixabay.com/service/license-summary/",
+    "notes": "Free commercial use incl. monetized YouTube, no attribution; no standalone redistribution"
+   },
+   "downloaded": "2026-11-30"
+  },
+  {
+   "file": "px_crowd_171498.mp3",
+   "kind": "crowd",
+   "variant": "crowd",
+   "title": "Wow - kaykay12",
+   "hit_offset": 0.267,
+   "duration": 1.87,
+   "gain_db": 0.0,
+   "pack": "pixabay",
+   "source": "https://cdn.pixabay.com/download/audio/2023/10/15/audio_8eba4db9d4.mp3",
+   "page": "https://pixabay.com/sound-effects/film-special-effects-wow-171498/",
+   "license": {
+    "name": "Pixabay Content License",
+    "url": "https://pixabay.com/service/license-summary/",
+    "notes": "Free commercial use incl. monetized YouTube, no attribution; no standalone redistribution"
+   },
+   "downloaded": "2026-11-30"
+  },
+  {
+   "file": "px_crowd_336400.mp3",
+   "kind": "crowd",
+   "variant": "crowd",
+   "title": "Applause and cheers - spinopel",
+   "hit_offset": 1.591,
+   "duration": 5.98,
+   "gain_db": 0.0,
+   "pack": "pixabay",
+   "source": "https://cdn.pixabay.com/download/audio/2025/05/03/audio_58c5363c66.mp3",
+   "page": "https://pixabay.com/sound-effects/people-applause-and-cheers-336400/",
+   "license": {
+    "name": "Pixabay Content License",
+    "url": "https://pixabay.com/service/license-summary/",
+    "notes": "Free commercial use incl. monetized YouTube, no attribution; no standalone redistribution"
+   },
+   "downloaded": "2026-11-30"
+  }
+ ]
 }

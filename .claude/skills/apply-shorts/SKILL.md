@@ -40,6 +40,10 @@ Whisper mishears Tamil and brand names. Fix with whole-word-sequence replacement
 ```
 Use the screenshots for brand spelling. Mark uncertain fixes with `"note": "please confirm"` and list them for the user at the end.
 
+## 3b. Pick a fresh recipe (variety rule)
+
+Read `styles/LIBRARY.md` and `styles/usage_log.json`. Choose the hook, layouts, card family, text family, transition accent, sound palette and music. These must differ from the previous video in at least 3 of those, and the music track must always change. Show the user the recipe as a short table and get an OK. After delivery, append the recipe to `usage_log.json`.
+
 ## 4. Write edit_plan.json (the creative pass)
 
 Template: `projects/01-short/edit_plan.json`. All times are SOURCE seconds (from the transcript).

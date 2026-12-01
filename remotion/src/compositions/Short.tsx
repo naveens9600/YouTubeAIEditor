@@ -22,7 +22,7 @@ export const Short: React.FC<TimelineProps> = (p) => {
       ))}
       {p.titles.map((t, i) => (
         <Sequence key={`t${i}`} from={f(t.start)} durationInFrames={Math.max(1, f(t.end) - f(t.start))} name={`title ${t.primary}`}>
-          {full ? <TitleFullView t={t} /> : <TitleView t={t} onLight={LIGHT_LAYOUTS.has(layoutAt(t.start + 0.01).layout) && t.y > 0.3} />}
+          {full ? <TitleFullView t={t} brand={p.brand} /> : <TitleView t={t} onLight={LIGHT_LAYOUTS.has(layoutAt(t.start + 0.01).layout) && t.y > 0.3} />}
         </Sequence>
       ))}
       {p.captions.map((c, i) => (

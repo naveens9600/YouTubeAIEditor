@@ -40,7 +40,13 @@ Set `"asset_limit"` so playback stops before lock screens, OTP notifications or 
 - Cover: phone numbers, OTP text and digits, addresses, names, emails (keyboard suggestions!), pincodes, bill/order IDs. Blur whole flows (e.g. address entry) rather than chasing fields.
 - Run `yte blur-audit NN-slug` (use `--start/--end` for a range) and LOOK at every sheet. Iterate until nothing personal is readable. Pause footer blurs while bill pop-ups are open so prices stay readable.
 
+## 5b. Pick a fresh recipe (variety rule)
+
+Read `styles/LIBRARY.md` and `styles/usage_log.json`. Choose the hook, layouts, card family, text family, transition accent, sound palette and music. These must differ from the previous video in at least 3 of those, and the music track must always change. Show the user the recipe as a short table and get an OK. Build any ⬜ module first, and say how long that adds. After delivery, append the recipe to `usage_log.json`.
+
 ## 6. Edit plan
+
+Card beats (`spec_card`, `grid_reveal`, `compare_card`, `glass_card`, `montage`), the transitions `glitch`, `smash_zoom`, `flash` and `bw_flash`, and the title styles `pop3d` and `glow` are documented with JSON examples in `styles/LIBRARY.md` ("How to use the built modules"). Preview new designs with `python -m editor.lab <project> <spec.json>` before a full render.
 
 - `beats` (SOURCE seconds):
   - `intro_card` (title + subtitle; kicker defaults to the channel name)

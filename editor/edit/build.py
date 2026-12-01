@@ -323,7 +323,9 @@ def build(proj: Project) -> Timeline:
         if e - s < 0.4:
             e = s + 0.8
         titles.append(Title(start=round(s, 3), end=round(min(e, dur), 3), primary=tt["primary"],
-                            secondary=tt.get("secondary"), variant=tt.get("variant", "default")))
+                            secondary=tt.get("secondary"), variant=tt.get("variant", "default"),
+                            style=tt.get("style", "pill"), x=tt.get("x"),
+                            y=tt.get("y", {"pop3d": 0.34, "glow": 0.24}.get(tt.get("style", "pill"), 0.16))))
 
     # ---- placement: titles & captions avoid face / highlights / bubble -------
     def clip_at(time: float) -> LayoutClip:
@@ -384,8 +386,8 @@ def build(proj: Project) -> Timeline:
         return [r for tm_ in times for r in protected(tm_)]
 
     for title in titles:
-        if full:      # full format: titles live in the top band over the presenter
-            title.y = style["keyword_title"]["position_y"]
+        if full:      # full format: pills live in the top band; pop3d/glow keep their planned spot
+            title.y = style["keyword_title"]["position_y"] if title.style == "pill" else title.y
             continue
         prot = protected_span(title.start, title.end)
         for y in (0.16, 0.42, 0.50, 0.30):
@@ -432,12 +434,16 @@ def build(proj: Project) -> Timeline:
         cand.append((0, Sfx(t=tm(s["src"]), kind=s["kind"], gain_db=s.get("gain_db", sfx_cfg["level_db"]))))
     for c in clips[1:]:
         if c.transition_in != "cut":
-            # Mixer aligns the whoosh's peak to this time, so cue it exactly on the cut.
-            cand.append((2, Sfx(t=round(c.start, 3), kind="whoosh", gain_db=sfx_cfg["level_db"] - 2)))
+            # Mixer aligns the sound's peak to this time, so cue it exactly on the cut.
+            cand.append((2, Sfx(t=round(c.start, 3), kind=TRANSITION_SFX.get(c.transition_in, "whoosh"),
+                                gain_db=sfx_cfg["level_db"] - 2)))
         for h in c.highlights:
             cand.append((3, Sfx(t=h.start, kind="pop", gain_db=sfx_cfg["level_db"] - 2)))
+    for c in clips:
+        for t_, k_ in card_sfx_events(c):
+            cand.append((3, Sfx(t=t_, kind=k_, gain_db=sfx_cfg["level_db"] - 4)))
     for title in titles:
-        cand.append((1, Sfx(t=title.start, kind="pop", gain_db=sfx_cfg["level_db"])))
+        cand.append((1, Sfx(t=title.start, kind=TITLE_SFX.get(title.style, "pop"), gain_db=sfx_cfg["level_db"])))
     sfx: list[Sfx] = []
     for prio, s in sorted(cand, key=lambda x: x[0]):
         if all(abs(s.t - o.t) >= sfx_cfg["min_gap_s"] for o in sfx):
@@ -447,7 +453,7 @@ def build(proj: Project) -> Timeline:
     # ---- report -----------------------------------------------------------------
     events = sorted({0.0, dur, *[c.start for c in clips], *[z.start for z in zooms],
                      *[t.start for t in titles], *[h.start for c in clips for h in c.highlights]})
-    moving = [(c.start, c.end) for c in clips if c.asset_kind == "video" or c.layout in ("end_screen", "intro_card")]
+    moving = [(c.start, c.end) for c in clips if c.asset_kind == "video" or c.layout in ("end_screen", "intro_card", *CARD_LAYOUTS)]
     gaps_ = [(a, b) for a, b in zip(events, events[1:])
              if not any(ms <= a and b <= me + 1e-6 for ms, me in moving)]   # playing video isn't static
     max_static = max((b - a for a, b in gaps_), default=0.0)
@@ -516,6 +522,16 @@ def _full_beat(clip: LayoutClip, b: dict, proj: Project, plan: dict, tm: TimeMap
         clip.video_crop = geo.face_crop_for_region(face, sw, sh, (1 - panel_w) * cw, ch, face_frac=0.30, face_y=0.36)
     elif clip.layout == "intro_card":
         clip.video_crop = geo.face_crop_for_region(face, sw, sh, 0.42 * cw, 0.62 * ch, face_frac=0.36, face_y=0.40)
+    if clip.layout in CARD_LAYOUTS:
+        card = dict(b.get("card", {}))
+        clip.card = _resolve_card(proj, card, plan)
+        pip = card.get("pip")
+        if pip:
+            rect = tuple(pip) if isinstance(pip, (list, tuple)) else DEFAULT_PIP
+            clip.pip = rect
+            clip.video_crop = geo.face_crop_for_region(face, sw, sh, rect[2] * cw, rect[3] * ch,
+                                                       face_frac=0.42, face_y=0.42)
+        return
     if not b.get("asset"):
         return
     p = proj.dir / b["asset"]
@@ -546,3 +562,77 @@ def _full_beat(clip: LayoutClip, b: dict, proj: Project, plan: dict, tm: TimeMap
                            label=x.get("label")) for x in plan.get("blurs", {}).get(b["asset"], [])]
     else:
         clip.asset_size = Image.open(p).size
+
+
+CARD_LAYOUTS = ("spec_card", "grid_reveal", "compare_card", "glass_card", "montage")
+DEFAULT_PIP = (0.755, 0.60, 0.215, 0.33)   # bottom-right presenter box (x, y, w, h)
+CARD_DELAY, CARD_STAGGER = 0.4, 0.35       # must match remotion/src/components/Cards.tsx defaults
+
+
+def _resolve_card(proj: Project, card: dict, plan: dict) -> dict:
+    """Validate image/video paths in card data (any key named image/asset/logo, at any depth) and
+    convert montage source-footage times from the audio clock to the video clock."""
+    from editor.media import av_offset, media_info
+
+    def walk(x):
+        if isinstance(x, dict):
+            out = {}
+            for k, v in x.items():
+                if k in ("image", "asset", "logo") and isinstance(v, str):
+                    if not (proj.dir / v).exists():
+                        raise FileNotFoundError(f"Card {k} missing: {proj.dir / v}")
+                out[k] = walk(v)
+            return out
+        if isinstance(x, list):
+            return [walk(v) for v in x]
+        return x
+
+    card = walk(card)
+    if "shots" in card:   # montage
+        src = read_json(proj.work / "media.json")["source"]
+        off = av_offset(proj.dir / src)
+        for sh_ in card["shots"]:
+            a = sh_.get("asset")
+            if a and Path(a).suffix.lower() in (".mp4", ".mov", ".mkv", ".webm", ".m4v"):
+                sh_["kind"] = "video"
+                if a == src:
+                    sh_["asset_in"] = round(float(sh_.get("asset_in", 0)) + off, 3)
+                sh_.setdefault("asset_in", 0.0)
+            elif a:
+                sh_["kind"] = "image"
+    card.setdefault("delay", CARD_DELAY)
+    card.setdefault("stagger", CARD_STAGGER)
+    return card
+
+
+def card_sfx_events(clip: LayoutClip) -> list[tuple[float, str]]:
+    """(time, sfx kind) for the animated reveals inside a card, mirroring Cards.tsx timing."""
+    c, t0 = clip.card, clip.start
+    d, st = float(c.get("delay", CARD_DELAY)), float(c.get("stagger", CARD_STAGGER))
+    ev: list[tuple[float, str]] = []
+    if clip.layout == "grid_reveal":
+        ev += [(t0 + d + i * st, "pop") for i in range(len(c.get("items", [])))]
+    elif clip.layout == "spec_card":
+        n = len(c.get("specs", []))
+        ev += [(t0 + d + (n + 1) * st, "ding")] if c.get("stamps") else []
+    elif clip.layout == "compare_card":
+        n = len(c.get("rows", []))
+        ev += [(t0 + d + 1.2 + i * st, "click") for i in range(n)]
+        if c.get("winner"):
+            ev.append((t0 + d + 1.2 + n * st + 0.2, "ding"))
+    elif clip.layout == "glass_card":
+        if c.get("variant") == "prompt" and c.get("text"):
+            ev.append((t0 + d + 0.3, "typing"))
+        else:
+            ev += [(t0 + d + i * st, "click") for i in range(len(c.get("items", [])))]
+    elif clip.layout == "montage":
+        t = t0
+        for sh_ in c.get("shots", [])[1:]:
+            t += float(c["shots"][c["shots"].index(sh_) - 1].get("dur", 0.8))
+            ev.append((t, "shutter" if c.get("flash", True) else "whoosh"))
+    return [(round(a, 3), k) for a, k in ev if a < clip.end - 0.05]
+
+
+TRANSITION_SFX = {"whip_blur": "whoosh", "slide_left": "whoosh", "slide_up": "whoosh", "zoom_through": "whoosh",
+                  "glitch": "glitch", "smash_zoom": "impact", "flash": "shutter", "bw_flash": "impact"}
+TITLE_SFX = {"pill": "pop", "pop3d": "pop", "glow": "sparkle"}

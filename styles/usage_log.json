@@ -1,0 +1,30 @@
+[
+  {
+    "project": "01-short",
+    "date": "2026-11-29",
+    "format": "short",
+    "recipe": {
+      "hook": "hook.result_first (proof screenshot bubble)",
+      "layouts": ["talking_head_full", "split bubble/card (tamil-tech-mix)"],
+      "card_family": "screenshot card",
+      "text_family": "word-pop Tamil captions (Shorts)",
+      "transition_accent": "tr.hard_cut + zoom cycle",
+      "sound_palette": "sound.news_energy (approx.)",
+      "music": "music_better_times_173.mp3"
+    }
+  },
+  {
+    "project": "02-apollo247",
+    "date": "2026-11-30",
+    "format": "full",
+    "recipe": {
+      "hook": "ident.logo_sting (intro_card)",
+      "layouts": ["talking_head_full", "layout.phone_demo"],
+      "card_family": "STEP-n white panels",
+      "text_family": "text.subtitle_box",
+      "transition_accent": "tr.slide",
+      "sound_palette": "sound.calm_tutorial",
+      "music": "music_lofi_04_766.mp3"
+    }
+  }
+]

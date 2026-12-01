@@ -3882,7 +3882,9 @@
       "panel_title": "Apollo 24|7",
       "panel_subtitle": "Medicine Order பண்றது எப்படி?",
       "panel_kicker": "ANDROID TAMILAN",
-      "still": null
+      "still": null,
+      "card": {},
+      "pip": null
     },
     {
       "start": 9.09,
@@ -3912,7 +3914,9 @@
       "panel_title": null,
       "panel_subtitle": null,
       "panel_kicker": null,
-      "still": null
+      "still": null,
+      "card": {},
+      "pip": null
     },
     {
       "start": 18.29,
@@ -4159,7 +4163,9 @@
       "panel_title": "Login",
       "panel_subtitle": "Mobile number + OTP",
       "panel_kicker": "STEP 1",
-      "still": null
+      "still": null,
+      "card": {},
+      "pip": null
     },
     {
       "start": 42.91,
@@ -4442,7 +4448,9 @@
       "panel_title": "App Home",
       "panel_subtitle": "Location & notifications",
       "panel_kicker": "STEP 2",
-      "still": null
+      "still": null,
+      "card": {},
+      "pip": null
     },
     {
       "start": 71.66,
@@ -4743,7 +4751,9 @@
       "panel_title": "Search",
       "panel_subtitle": "Sunscreen cream",
       "panel_kicker": "STEP 3",
-      "still": null
+      "still": null,
+      "card": {},
+      "pip": null
     },
     {
       "start": 108.173,
@@ -4990,7 +5000,9 @@
       "panel_title": "Add to Cart",
       "panel_subtitle": "MRP ₹220 → ₹110",
       "panel_kicker": "STEP 4",
-      "still": null
+      "still": null,
+      "card": {},
+      "pip": null
     },
     {
       "start": 132.253,
@@ -5225,7 +5237,9 @@
       "panel_title": "Bill & Coupon",
       "panel_subtitle": "₹339 → ₹203.22",
       "panel_kicker": "STEP 5",
-      "still": null
+      "still": null,
+      "card": {},
+      "pip": null
     },
     {
       "start": 153.618,
@@ -5472,7 +5486,9 @@
       "panel_title": "Address",
       "panel_subtitle": "Delivery details",
       "panel_kicker": "STEP 6",
-      "still": null
+      "still": null,
+      "card": {},
+      "pip": null
     },
     {
       "start": 168.468,
@@ -5737,7 +5753,9 @@
       "panel_title": "Payment",
       "panel_subtitle": "GPay / PhonePe / Paytm",
       "panel_kicker": "STEP 7",
-      "still": null
+      "still": null,
+      "card": {},
+      "pip": null
     },
     {
       "start": 197.875,
@@ -5972,7 +5990,9 @@
       "panel_title": "My Orders",
       "panel_subtitle": "Order history",
       "panel_kicker": "STEP 8",
-      "still": null
+      "still": null,
+      "card": {},
+      "pip": null
     },
     {
       "start": 214.325,
@@ -6002,7 +6022,9 @@
       "panel_title": null,
       "panel_subtitle": null,
       "panel_kicker": null,
-      "still": null
+      "still": null,
+      "card": {},
+      "pip": null
     },
     {
       "start": 219.605,
@@ -6032,7 +6054,9 @@
       "panel_title": "Subscribe",
       "panel_subtitle": "@Android_Tamilan",
       "panel_kicker": "Android Tamilan",
-      "still": "work/brand_logo.png"
+      "still": "work/brand_logo.png",
+      "card": {},
+      "pip": null
     }
   ],
   "zooms": [
@@ -6099,7 +6123,9 @@
       "primary": "Subscribe",
       "secondary": "Android Tamilan",
       "variant": "warning",
-      "y": 0.13
+      "y": 0.13,
+      "style": "pill",
+      "x": null
     },
     {
       "start": 214.325,
@@ -6107,7 +6133,9 @@
       "primary": "Thanks for watching!",
       "secondary": "Like · Share · Subscribe",
       "variant": "default",
-      "y": 0.13
+      "y": 0.13,
+      "style": "pill",
+      "x": null
     }
   ],
   "sfx": [

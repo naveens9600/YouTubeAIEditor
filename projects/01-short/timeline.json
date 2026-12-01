@@ -1043,7 +1043,9 @@
       "panel_title": null,
       "panel_subtitle": null,
       "panel_kicker": null,
-      "still": null
+      "still": null,
+      "card": {},
+      "pip": null
     },
     {
       "start": 3.44,
@@ -1073,7 +1075,9 @@
       "panel_title": null,
       "panel_subtitle": null,
       "panel_kicker": null,
-      "still": null
+      "still": null,
+      "card": {},
+      "pip": null
     },
     {
       "start": 4.69,
@@ -1134,7 +1138,9 @@
       "panel_title": null,
       "panel_subtitle": null,
       "panel_kicker": null,
-      "still": null
+      "still": null,
+      "card": {},
+      "pip": null
     },
     {
       "start": 8.33,
@@ -1190,7 +1196,9 @@
       "panel_title": null,
       "panel_subtitle": null,
       "panel_kicker": null,
-      "still": null
+      "still": null,
+      "card": {},
+      "pip": null
     },
     {
       "start": 9.4,
@@ -1268,7 +1276,9 @@
       "panel_title": null,
       "panel_subtitle": null,
       "panel_kicker": null,
-      "still": null
+      "still": null,
+      "card": {},
+      "pip": null
     },
     {
       "start": 12.62,
@@ -1324,7 +1334,9 @@
       "panel_title": null,
       "panel_subtitle": null,
       "panel_kicker": null,
-      "still": null
+      "still": null,
+      "card": {},
+      "pip": null
     },
     {
       "start": 14.31,
@@ -1354,7 +1366,9 @@
       "panel_title": null,
       "panel_subtitle": null,
       "panel_kicker": null,
-      "still": null
+      "still": null,
+      "card": {},
+      "pip": null
     },
     {
       "start": 16.53,
@@ -1394,7 +1408,9 @@
       "panel_title": null,
       "panel_subtitle": null,
       "panel_kicker": null,
-      "still": null
+      "still": null,
+      "card": {},
+      "pip": null
     },
     {
       "start": 20.95,
@@ -1424,7 +1440,9 @@
       "panel_title": null,
       "panel_subtitle": null,
       "panel_kicker": null,
-      "still": null
+      "still": null,
+      "card": {},
+      "pip": null
     }
   ],
   "zooms": [
@@ -1513,7 +1531,9 @@
       "primary": "JioGames Cloud",
       "secondary": "1 Month FREE",
       "variant": "brand",
-      "y": 0.16
+      "y": 0.16,
+      "style": "pill",
+      "x": null
     },
     {
       "start": 3.44,
@@ -1521,7 +1541,9 @@
       "primary": "Description-ல Link",
       "secondary": null,
       "variant": "default",
-      "y": 0.42
+      "y": 0.42,
+      "style": "pill",
+      "x": null
     },
     {
       "start": 14.31,
@@ -1529,7 +1551,9 @@
       "primary": "AutoPay Set பண்ணுங்க",
       "secondary": null,
       "variant": "default",
-      "y": 0.42
+      "y": 0.42,
+      "style": "pill",
+      "x": null
     },
     {
       "start": 16.53,
@@ -1537,7 +1561,9 @@
       "primary": "AutoPay Set பண்ணா",
       "secondary": "Automatic-ஆ",
       "variant": "default",
-      "y": 0.42
+      "y": 0.42,
+      "style": "pill",
+      "x": null
     },
     {
       "start": 19.69,
@@ -1545,7 +1571,9 @@
       "primary": "1 Month",
       "secondary": "FREE!",
       "variant": "success",
-      "y": 0.42
+      "y": 0.42,
+      "style": "pill",
+      "x": null
     },
     {
       "start": 20.95,
@@ -1553,7 +1581,9 @@
       "primary": "AutoPay-ஐ",
       "secondary": "DELETE பண்ணுங்க!",
       "variant": "warning",
-      "y": 0.42
+      "y": 0.42,
+      "style": "pill",
+      "x": null
     },
     {
       "start": 25.55,
@@ -1561,7 +1591,9 @@
       "primary": "Limited Offer",
       "secondary": "சீக்கிரம்!",
       "variant": "default",
-      "y": 0.42
+      "y": 0.42,
+      "style": "pill",
+      "x": null
     }
   ],
   "sfx": [
@@ -1638,6 +1670,7 @@
       "file": null
     }
   ],
+  "brand": {},
   "grade": {
     "enabled": true,
     "gamma": 1.001,

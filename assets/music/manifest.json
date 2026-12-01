@@ -1,68 +1,212 @@
 {
-  "items": [
-    {
-      "file": "music_better_times_173.mp3",
-      "title": "Better Times are Coming",
-      "artist": null,
-      "bpm": 117.5,
-      "mood": "upbeat tech, synthpop, confident",
-      "start": 0.0,
-      "gain_db": 0.0,
-      "source": "https://assets.mixkit.co/music/173/173.mp3",
-      "license": {
-        "name": "Mixkit Stock Music Free License",
-        "url": "https://mixkit.co/license/#musicFree",
-        "notes": "OK for YouTube; no CD/DVD/TV/radio/games; do not register with Content ID; forward any claim to Mixkit support"
-      },
-      "downloaded": "2026-11-28"
-    },
-    {
-      "file": "music_pop_track_03_729.mp3",
-      "title": "Pop Track 03",
-      "artist": "Lily J",
-      "bpm": 107.7,
-      "mood": "playful electronic, corporate, positive",
-      "start": 0.0,
-      "gain_db": 0.0,
-      "source": "https://assets.mixkit.co/music/729/729.mp3",
-      "license": {
-        "name": "Mixkit Stock Music Free License",
-        "url": "https://mixkit.co/license/#musicFree",
-        "notes": "OK for YouTube; no CD/DVD/TV/radio/games; do not register with Content ID; forward any claim to Mixkit support"
-      },
-      "downloaded": "2026-11-28"
-    },
-    {
-      "file": "music_digital_clouds_175.mp3",
-      "title": "Digital Clouds",
-      "artist": null,
-      "bpm": 129.2,
-      "mood": "chillout electronic, futuristic",
-      "start": 0.0,
-      "gain_db": 0.0,
-      "source": "https://assets.mixkit.co/music/175/175.mp3",
-      "license": {
-        "name": "Mixkit Stock Music Free License",
-        "url": "https://mixkit.co/license/#musicFree",
-        "notes": "OK for YouTube; no CD/DVD/TV/radio/games; do not register with Content ID; forward any claim to Mixkit support"
-      },
-      "downloaded": "2026-11-28"
-    },
-    {
-      "file": "music_lofi_04_766.mp3",
-      "title": "Lo-Fi 04",
-      "artist": null,
-      "bpm": 107.6,
-      "mood": "lo-fi, relaxed, chill",
-      "start": 0.0,
-      "gain_db": 0.0,
-      "source": "https://assets.mixkit.co/music/766/766.mp3",
-      "license": {
-        "name": "Mixkit Stock Music Free License",
-        "url": "https://mixkit.co/license/#musicFree",
-        "notes": "OK for YouTube; no CD/DVD/TV/radio/games; do not register with Content ID; forward any claim to Mixkit support"
-      },
-      "downloaded": "2026-11-28"
-    }
-  ]
+ "items": [
+  {
+   "file": "music_better_times_173.mp3",
+   "title": "Better Times are Coming",
+   "artist": null,
+   "bpm": 117.5,
+   "mood": "upbeat tech, synthpop, confident",
+   "start": 0.0,
+   "gain_db": 0.0,
+   "source": "https://assets.mixkit.co/music/173/173.mp3",
+   "license": {
+    "name": "Mixkit Stock Music Free License",
+    "url": "https://mixkit.co/license/#musicFree",
+    "notes": "OK for YouTube; no CD/DVD/TV/radio/games; do not register with Content ID; forward any claim to Mixkit support"
+   },
+   "downloaded": "2026-11-28"
+  },
+  {
+   "file": "music_pop_track_03_729.mp3",
+   "title": "Pop Track 03",
+   "artist": "Lily J",
+   "bpm": 107.7,
+   "mood": "playful electronic, corporate, positive",
+   "start": 0.0,
+   "gain_db": 0.0,
+   "source": "https://assets.mixkit.co/music/729/729.mp3",
+   "license": {
+    "name": "Mixkit Stock Music Free License",
+    "url": "https://mixkit.co/license/#musicFree",
+    "notes": "OK for YouTube; no CD/DVD/TV/radio/games; do not register with Content ID; forward any claim to Mixkit support"
+   },
+   "downloaded": "2026-11-28"
+  },
+  {
+   "file": "music_digital_clouds_175.mp3",
+   "title": "Digital Clouds",
+   "artist": null,
+   "bpm": 129.2,
+   "mood": "chillout electronic, futuristic",
+   "start": 0.0,
+   "gain_db": 0.0,
+   "source": "https://assets.mixkit.co/music/175/175.mp3",
+   "license": {
+    "name": "Mixkit Stock Music Free License",
+    "url": "https://mixkit.co/license/#musicFree",
+    "notes": "OK for YouTube; no CD/DVD/TV/radio/games; do not register with Content ID; forward any claim to Mixkit support"
+   },
+   "downloaded": "2026-11-28"
+  },
+  {
+   "file": "music_lofi_04_766.mp3",
+   "title": "Lo-Fi 04",
+   "artist": null,
+   "bpm": 107.6,
+   "mood": "lo-fi, relaxed, chill",
+   "start": 0.0,
+   "gain_db": 0.0,
+   "source": "https://assets.mixkit.co/music/766/766.mp3",
+   "license": {
+    "name": "Mixkit Stock Music Free License",
+    "url": "https://mixkit.co/license/#musicFree",
+    "notes": "OK for YouTube; no CD/DVD/TV/radio/games; do not register with Content ID; forward any claim to Mixkit support"
+   },
+   "downloaded": "2026-11-28"
+  },
+  {
+   "file": "music_close_up_1167.mp3",
+   "title": "Close Up",
+   "artist": "Michael Ramir C.",
+   "bpm": 103.4,
+   "mood": "corporate rhythmic, positive futuristic tech",
+   "start": 0.0,
+   "gain_db": 0.0,
+   "pack": "mixkit",
+   "source": "https://assets.mixkit.co/music/1167/1167.mp3",
+   "page": "https://mixkit.co/free-stock-music/",
+   "license": {
+    "name": "Mixkit Stock Music Free License",
+    "url": "https://mixkit.co/license/#musicFree",
+    "notes": "OK for YouTube; no CD/DVD/TV/radio/games; do not register with Content ID; forward any claim to Mixkit support"
+   },
+   "downloaded": "2026-11-30"
+  },
+  {
+   "file": "music_coffee_or_tea_1168.mp3",
+   "title": "Coffee or Tea",
+   "artist": "Michael Ramir C.",
+   "bpm": 103.4,
+   "mood": "electronica, positive futuristic tech",
+   "start": 0.0,
+   "gain_db": 0.0,
+   "pack": "mixkit",
+   "source": "https://assets.mixkit.co/music/1168/1168.mp3",
+   "page": "https://mixkit.co/free-stock-music/",
+   "license": {
+    "name": "Mixkit Stock Music Free License",
+    "url": "https://mixkit.co/license/#musicFree",
+    "notes": "OK for YouTube; no CD/DVD/TV/radio/games; do not register with Content ID; forward any claim to Mixkit support"
+   },
+   "downloaded": "2026-11-30"
+  },
+  {
+   "file": "music_your_breath_634.mp3",
+   "title": "Your Breath",
+   "artist": "Eugenio Mininni",
+   "bpm": 95.7,
+   "mood": "corporate electronica, positive futuristic, premium review",
+   "start": 0.0,
+   "gain_db": 0.0,
+   "pack": "mixkit",
+   "source": "https://assets.mixkit.co/music/634/634.mp3",
+   "page": "https://mixkit.co/free-stock-music/",
+   "license": {
+    "name": "Mixkit Stock Music Free License",
+    "url": "https://mixkit.co/license/#musicFree",
+    "notes": "OK for YouTube; no CD/DVD/TV/radio/games; do not register with Content ID; forward any claim to Mixkit support"
+   },
+   "downloaded": "2026-11-30"
+  },
+  {
+   "file": "music_vastness_184.mp3",
+   "title": "Vastness",
+   "artist": "Andrew Ev",
+   "bpm": 58.7,
+   "mood": "cinematic atmospheric electronica, explainer/space",
+   "start": 0.0,
+   "gain_db": 0.0,
+   "pack": "mixkit",
+   "source": "https://assets.mixkit.co/music/184/184.mp3",
+   "page": "https://mixkit.co/free-stock-music/",
+   "license": {
+    "name": "Mixkit Stock Music Free License",
+    "url": "https://mixkit.co/license/#musicFree",
+    "notes": "OK for YouTube; no CD/DVD/TV/radio/games; do not register with Content ID; forward any claim to Mixkit support"
+   },
+   "downloaded": "2026-11-30"
+  },
+  {
+   "file": "music_a_new_life_543.mp3",
+   "title": "A New Life",
+   "artist": "Eugenio Mininni",
+   "bpm": 129.2,
+   "mood": "hopeful documentary film score, explainer",
+   "start": 0.0,
+   "gain_db": 0.0,
+   "pack": "mixkit",
+   "source": "https://assets.mixkit.co/music/543/543.mp3",
+   "page": "https://mixkit.co/free-stock-music/",
+   "license": {
+    "name": "Mixkit Stock Music Free License",
+    "url": "https://mixkit.co/license/#musicFree",
+    "notes": "OK for YouTube; no CD/DVD/TV/radio/games; do not register with Content ID; forward any claim to Mixkit support"
+   },
+   "downloaded": "2026-11-30"
+  },
+  {
+   "file": "music_epical_drums_05_680.mp3",
+   "title": "Epical Drums 05",
+   "artist": "Grigoriy Nuzhny",
+   "bpm": 152.0,
+   "mood": "dramatic orchestral hybrid, reveals/trailer",
+   "start": 0.0,
+   "gain_db": 0.0,
+   "pack": "mixkit",
+   "source": "https://assets.mixkit.co/music/680/680.mp3",
+   "page": "https://mixkit.co/free-stock-music/",
+   "license": {
+    "name": "Mixkit Stock Music Free License",
+    "url": "https://mixkit.co/license/#musicFree",
+    "notes": "OK for YouTube; no CD/DVD/TV/radio/games; do not register with Content ID; forward any claim to Mixkit support"
+   },
+   "downloaded": "2026-11-30"
+  },
+  {
+   "file": "music_comical_2.mp3",
+   "title": "Comical",
+   "artist": "Ahjay Stelino",
+   "bpm": 143.6,
+   "mood": "humorous playful, comedy/reaction",
+   "start": 0.0,
+   "gain_db": 0.0,
+   "pack": "mixkit",
+   "source": "https://assets.mixkit.co/music/2/2.mp3",
+   "page": "https://mixkit.co/free-stock-music/",
+   "license": {
+    "name": "Mixkit Stock Music Free License",
+    "url": "https://mixkit.co/license/#musicFree",
+    "notes": "OK for YouTube; no CD/DVD/TV/radio/games; do not register with Content ID; forward any claim to Mixkit support"
+   },
+   "downloaded": "2026-11-30"
+  },
+  {
+   "file": "music_secret_garden_595.mp3",
+   "title": "Secret Garden",
+   "artist": "Eugenio Mininni",
+   "bpm": 99.4,
+   "mood": "humorous plucked strings, light comedy",
+   "start": 0.0,
+   "gain_db": 0.0,
+   "pack": "mixkit",
+   "source": "https://assets.mixkit.co/music/595/595.mp3",
+   "page": "https://mixkit.co/free-stock-music/",
+   "license": {
+    "name": "Mixkit Stock Music Free License",
+    "url": "https://mixkit.co/license/#musicFree",
+    "notes": "OK for YouTube; no CD/DVD/TV/radio/games; do not register with Content ID; forward any claim to Mixkit support"
+   },
+   "downloaded": "2026-11-30"
+  }
+ ]
 }

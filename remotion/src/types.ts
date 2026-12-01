@@ -14,7 +14,15 @@ export type LayoutKind =
   | "phone_demo"
   | "topic_split"
   | "intro_card"
-  | "end_screen";
+  | "end_screen"
+  | "spec_card"
+  | "grid_reveal"
+  | "compare_card"
+  | "glass_card"
+  | "montage";
+
+export type Transition = "cut" | "whip_blur" | "slide_up" | "zoom_through" | "slide_left"
+  | "glitch" | "smash_zoom" | "flash" | "bw_flash";
 
 export type Blur = { rect: Rect; start: number; end: number; label?: string | null };
 export type AssetPiece = { start: number; end: number; asset_in: number; rate: number };
@@ -32,7 +40,7 @@ export type LayoutClip = {
   video_crop?: Rect | null;
   bubble?: Rect | null;
   highlights: Highlight[];
-  transition_in: "cut" | "whip_blur" | "slide_up" | "zoom_through" | "slide_left";
+  transition_in: Transition;
   card_bg?: string | null;
   note?: string | null;
   asset_kind: "image" | "video";
@@ -42,6 +50,8 @@ export type LayoutClip = {
   panel_subtitle?: string | null;
   panel_kicker?: string | null;
   still?: string | null;
+  card: Record<string, any>;
+  pip?: Rect | null;
 };
 
 export type Zoom = {
@@ -60,6 +70,8 @@ export type Title = {
   secondary?: string | null;
   variant: "default" | "success" | "warning" | "brand";
   y: number;
+  style?: "pill" | "pop3d" | "glow";
+  x?: number | null;
 };
 
 export type TimelineProps = {

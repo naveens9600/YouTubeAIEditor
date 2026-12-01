@@ -55,12 +55,24 @@ def load_manifest(d: Path) -> list[dict]:
     return [i for i in items if (d / i["file"]).exists()]
 
 
-def pick_sfx(kind: str, n: int, lib: list[dict]) -> dict | None:
-    """Deterministic rotation through variants of a kind (n = occurrence index)."""
+FALLBACK = {"swoosh_up": "whoosh", "sweep": "whoosh", "glitch": "whoosh", "shutter": "click", "notify": "ding",
+            "coin": "ding", "sparkle": "ding", "typing": "click", "scratch": "whoosh", "boing": "pop",
+            "error": "click", "crowd": "pop", "riser": "whoosh"}
+
+
+def pick_sfx(kind: str, n: int, lib: list[dict], seed: str = "") -> dict | None:
+    """Deterministic rotation through variants of a kind (n = occurrence index). `seed` (the project
+    name) shifts the starting variant, so different videos don't open with the same sounds."""
+    import zlib
+
     pool = [i for i in lib if i["kind"] == kind]
-    if not pool and kind in ("swoosh_up",):
-        pool = [i for i in lib if i["kind"] == "whoosh"]
-    return pool[n % len(pool)] if pool else None
+    if not pool and kind in FALLBACK:
+        pool = [i for i in lib if i["kind"] == FALLBACK[kind]]
+    if not pool:
+        return None
+    pool.sort(key=lambda i: i["file"])
+    off = zlib.crc32(f"{seed}:{kind}".encode()) % len(pool) if seed else 0
+    return pool[(n + off) % len(pool)]
 
 
 def pick_music(tl: Timeline, lib: list[dict], mood: str | None = None) -> dict | None:
@@ -102,7 +114,7 @@ def mix(proj: Project, tl: Timeline, voice: Path, *, music_mood: str | None = No
     counts: dict[str, int] = {}
     sfx_labels = []
     for cue in tl.sfx:
-        item = pick_sfx(cue.kind, counts.get(cue.kind, 0), sfx_lib)
+        item = (next((i for i in sfx_lib if i["file"] == cue.file), None) if cue.file else None)             or pick_sfx(cue.kind, counts.get(cue.kind, 0), sfx_lib, seed=tl.project)
         counts[cue.kind] = counts.get(cue.kind, 0) + 1
         if not item:
             report["sfx_missing"].append(f"{cue.kind}@{cue.t:.2f}")
